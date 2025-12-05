@@ -84,6 +84,40 @@ class Hero < ApplicationRecord
   end
   
   # ==================
+  # Abilities Methods
+  # ==================
+  
+  # Get all starting abilities for this hero's class
+  def starting_abilities
+    return [] unless hero_class.present?
+    HeroAbilities.starting_abilities(hero_class)
+  end
+  
+  # Get starting skill options (choose one at character creation)
+  def starting_skill_options
+    return [] unless hero_class.present?
+    HeroAbilities.starting_skill_options(hero_class)
+  end
+  
+  # Get all skill trees for this hero's class
+  def skill_trees
+    return {} unless hero_class.present?
+    HeroAbilities.skill_trees(hero_class)
+  end
+  
+  # Get all future abilities (for level up selection)
+  def future_abilities
+    return [] unless hero_class.present?
+    HeroAbilities.all_future_abilities(hero_class)
+  end
+  
+  # Find a specific ability by ID
+  def ability_by_id(ability_id)
+    return nil unless hero_class.present?
+    HeroAbilities.ability_by_id(hero_class, ability_id)
+  end
+  
+  # ==================
   # Item/Equipment Methods
   # ==================
   

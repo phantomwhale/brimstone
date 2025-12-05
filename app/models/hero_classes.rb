@@ -2,7 +2,8 @@ require 'yaml'
 
 module HeroClasses
   def self.[](key)
-    @hero_classes ||= YAML.load_file('config/hero_classes.yml').each_with_object({}) do |(name, attributes), collection|
+    @hero_classes ||= YAML.load_file('config/hero_classes.yml').each_with_object({}) do |(name, data), collection|
+      attributes = data['attributes'] || {}
       collection[name] = Hero.new(attributes.merge(name:))
     end
     @hero_classes[key]
@@ -21,6 +22,7 @@ module HeroClasses
   end
 
   def self.attributes_for(class_name)
-    all[class_name.to_s] || all[class_name.to_sym]
+    data = all[class_name.to_s] || all[class_name.to_sym]
+    data&.dig('attributes')
   end
 end
