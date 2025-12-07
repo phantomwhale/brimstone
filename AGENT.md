@@ -110,6 +110,9 @@ Custom fonts:
 - Endpoint: `/up`
 - Returns 200 if app is healthy
 
+## Language & Spelling
+- All text in the app uses US English spelling (e.g., "traveling" not "travelling", "color" not "colour")
+
 ## Shadows of Brimstone
 - Shadows of Brimstone is a board game
 - This page https://github.com/akavel/awesome-shadows-of-brimstone has lots of links to various other pages with lots of information about the game
