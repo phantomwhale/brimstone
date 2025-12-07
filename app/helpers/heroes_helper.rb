@@ -7,7 +7,21 @@ module HeroesHelper
 
   def portrait_display_name(portrait)
     return "No Portrait" if portrait.blank?
-    portrait.titleize.gsub("_", " ")
+
+    # Parse portrait filename: "class_name_gender" -> class_key, gender
+    parts = portrait.split('_')
+    gender = parts.pop  # last part is gender (male/female)
+    class_key = parts.join('_')
+
+    # Look up display name from hero_classes config
+    hero_class = HeroClasses.all[class_key]
+    if hero_class
+      display_name = hero_class["#{gender}_display_name"]
+      return display_name if display_name.present?
+    end
+
+    # Fallback: titleize the class key
+    class_key.titleize
   end
   
   # Returns array of all available sidebag token names (without extension)

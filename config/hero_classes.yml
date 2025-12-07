@@ -276,6 +276,8 @@ assassin:
         - XD
         - OA
 bandido:
+  male_display_name: Bandido
+  female_display_name: Bandida
   attributes:
     health: 10
     defense: 4
@@ -1456,6 +1458,8 @@ gambler:
         tags:
         - XD
 geisha:
+  male_display_name: Kabuki
+  female_display_name: Geisha
   attributes:
     health: 10
     defense: 4
@@ -3223,6 +3227,8 @@ outlaw:
         - HL
         - LT
 preacher:
+  male_display_name: Preacher
+  female_display_name: Nun
   attributes:
     health: 10
     defense: 4
@@ -3876,6 +3882,8 @@ rancher:
         - BT
         - XD
 saloon_girl:
+  male_display_name: Piano Player
+  female_display_name: Saloon Girl
   attributes:
     health: 10
     defense: 4
@@ -4524,7 +4532,7 @@ templar:
     max_grit: 2
     corrupt_resist: 5
     side_bag_tokens: 5
-travelling_monk:
+traveling_monk:
   attributes:
     health: 10
     defense: 4
@@ -4778,6 +4786,8 @@ tribal_warrior:
     corrupt_resist: 5
     side_bag_tokens: 5
 us_marshal:
+  male_display_name: US Marshal
+  female_display_name: US Marshal
   attributes:
     health: 10
     defense: 4
@@ -5183,25 +5193,8 @@ witch_hunter:
     corrupt_resist: 5
     side_bag_tokens: 5
 sorceress:
-  attributes:
-    health: 10
-    defense: 4
-    sanity: 10
-    willpower: 4
-    agility: 2
-    cunning: 2
-    spirit: 2
-    strength: 2
-    lore: 2
-    luck: 2
-    initiative: 3
-    range_to_hit: 3
-    melee_to_hit: 4
-    combat: 2
-    max_grit: 2
-    corrupt_resist: 5
-    side_bag_tokens: 5
-sorcerer:
+  male_display_name: Sorcerer
+  female_display_name: Sorceress
   attributes:
     health: 10
     defense: 4
