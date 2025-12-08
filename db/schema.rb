@@ -10,7 +10,7 @@
 #
 # It's strongly recommended that you check this file into your version control system.
 
-ActiveRecord::Schema[8.0].define(version: 2025_12_02_034823) do
+ActiveRecord::Schema[8.0].define(version: 2025_12_07_233944) do
   create_table "adjustments", force: :cascade do |t|
     t.integer "hero_id", null: false
     t.string "title", null: false
@@ -57,6 +57,8 @@ ActiveRecord::Schema[8.0].define(version: 2025_12_02_034823) do
     t.string "portrait"
     t.integer "sidebag_capacity", default: 5
     t.text "sidebag_contents"
+    t.text "selected_abilities"
+    t.string "gender"
   end
 
   create_table "injuries", force: :cascade do |t|
