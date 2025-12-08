@@ -10,8 +10,15 @@ class Hero < ApplicationRecord
   # Sidebag tokens are stored as a JSON array of token names
   serialize :sidebag_contents, coder: JSON
   
+  # Selected abilities stored as JSON array of ability IDs
+  serialize :selected_abilities, coder: JSON
+  
   # Default number of hands a hero has
   DEFAULT_HANDS = 2
+  
+  # Validations
+  validates :gender, presence: true, inclusion: { in: %w[male female] }, on: :create
+  validates :portrait, presence: true, on: :create
   
   after_initialize :set_default_sidebag
   
@@ -87,7 +94,7 @@ class Hero < ApplicationRecord
   # Abilities Methods
   # ==================
   
-  # Get all starting abilities for this hero's class
+  # Get all starting abilities for this hero's class (always granted)
   def starting_abilities
     return [] unless hero_class.present?
     HeroAbilities.starting_abilities(hero_class)
@@ -115,6 +122,64 @@ class Hero < ApplicationRecord
   def ability_by_id(ability_id)
     return nil unless hero_class.present?
     HeroAbilities.ability_by_id(hero_class, ability_id)
+  end
+  
+  # Get array of ability IDs this hero has selected
+  def selected_ability_ids
+    selected_abilities || []
+  end
+  
+  # Get full ability data for all selected abilities
+  def acquired_abilities
+    selected_ability_ids.filter_map { |id| ability_by_id(id) }
+  end
+  
+  # Check if hero has a specific ability
+  def has_ability?(ability_id)
+    selected_ability_ids.include?(ability_id)
+  end
+  
+  # Add an ability by ID
+  def add_ability(ability_id)
+    return false if has_ability?(ability_id)
+    return false unless ability_by_id(ability_id) # Validate ability exists for this class
+    
+    self.selected_abilities = selected_ability_ids + [ability_id]
+    save
+  end
+  
+  # Remove an ability by ID
+  def remove_ability(ability_id)
+    return false unless has_ability?(ability_id)
+    
+    self.selected_abilities = selected_ability_ids - [ability_id]
+    save
+  end
+  
+  # Get all available abilities that haven't been selected yet
+  # Includes starting skill options and skill tree abilities
+  def available_abilities
+    all_choosable = starting_skill_options + future_abilities
+    all_choosable.reject { |a| has_ability?(a['id']) }
+  end
+  
+  # Categorize available abilities by section/tree
+  def available_abilities_by_category
+    available = available_abilities
+    
+    categories = {}
+    
+    # Starting skill options first
+    starting_opts = available.select { |a| a['section'] == 'FIRSTSKILL' || a['section'] == 'CLAN' }
+    categories['Starting Options'] = starting_opts if starting_opts.any?
+    
+    # Then skill tree abilities grouped by tree
+    skill_trees.each do |tree_name, abilities|
+      tree_available = abilities.select { |a| !has_ability?(a['id']) }
+      categories[tree_name.titleize] = tree_available if tree_available.any?
+    end
+    
+    categories
   end
   
   # ==================
@@ -171,5 +236,6 @@ class Hero < ApplicationRecord
   def set_default_sidebag
     self.sidebag_capacity ||= 5
     self.sidebag_contents ||= []
+    self.selected_abilities ||= []
   end
 end

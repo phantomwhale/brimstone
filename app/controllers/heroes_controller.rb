@@ -77,7 +77,7 @@ class HeroesController < ApplicationController
   # Only allow a list of trusted parameters through.
   def hero_params
     permitted = params.require(:hero).permit(:name, :hero_class, :health, :sanity, :agility, :cunning, :spirit, :strength, :lore, :luck, :initiative, :range_to_hit, :melee_to_hit, :combat,
-      :max_grit, :defense, :willpower, :corrupt_resist, :side_bag_tokens, :experience, :gold, :dark_stone, :portrait, :sidebag_capacity, :sidebag_contents)
+      :max_grit, :defense, :willpower, :corrupt_resist, :side_bag_tokens, :experience, :gold, :dark_stone, :portrait, :gender, :sidebag_capacity, :sidebag_contents)
     
     # Parse sidebag_contents from JSON string if present
     if permitted[:sidebag_contents].is_a?(String)

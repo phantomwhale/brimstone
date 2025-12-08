@@ -5,6 +5,44 @@ module HeroesHelper
     end.sort
   end
 
+  # Returns portraits for a specific hero class as a hash with :male and :female keys
+  # Each contains { filename: "class_name_gender", display_name: "Display Name" }
+  def portraits_for_class(hero_class)
+    return { male: nil, female: nil } if hero_class.blank?
+    
+    male_filename = "#{hero_class}_male"
+    female_filename = "#{hero_class}_female"
+    
+    male_exists = File.exist?(Rails.root.join("app/assets/images/portraits/#{male_filename}.jpg"))
+    female_exists = File.exist?(Rails.root.join("app/assets/images/portraits/#{female_filename}.jpg"))
+    
+    {
+      male: male_exists ? { filename: male_filename, display_name: portrait_display_name(male_filename) } : nil,
+      female: female_exists ? { filename: female_filename, display_name: portrait_display_name(female_filename) } : nil
+    }
+  end
+
+  # Returns all portraits grouped by class for use in JavaScript
+  def all_portraits_by_class
+    portraits_by_class = {}
+    
+    available_portraits.each do |portrait|
+      parts = portrait.split('_')
+      gender = parts.pop
+      class_key = parts.join('_')
+      
+      next unless %w[male female].include?(gender)
+      
+      portraits_by_class[class_key] ||= {}
+      portraits_by_class[class_key][gender] = {
+        filename: portrait,
+        display_name: portrait_display_name(portrait)
+      }
+    end
+    
+    portraits_by_class
+  end
+
   def portrait_display_name(portrait)
     return "No Portrait" if portrait.blank?
 

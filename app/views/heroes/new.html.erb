@@ -13,7 +13,7 @@
     </header>
 
     <div class="p-6">
-      <%= form_with(model: @hero, class: "new-hero-form") do |form| %>
+      <%= form_with(model: @hero, class: "new-hero-form", data: { controller: "hero-creation" }) do |form| %>
         <% if @hero.errors.any? %>
           <div class="bg-red-900/30 border-2 border-health rounded-lg p-4 mb-6">
             <h2 class="font-western text-health text-lg mb-2"><%= pluralize(@hero.errors.count, "error") %> prohibited this hero from being saved:</h2>
@@ -41,34 +41,74 @@
             <%= form.select :hero_class, 
                 options_for_select(HeroClasses.names.map { |name| [name.titleize.gsub('_', ' '), name] }, @hero.hero_class),
                 { include_blank: "Select a class..." },
-                { class: "w-full px-4 py-3 font-body text-lg bg-parchment-light border-3 border-wood rounded-lg focus:border-gold focus:outline-none focus:ring-2 focus:ring-gold/50 cursor-pointer" } %>
+                { class: "w-full px-4 py-3 font-body text-lg bg-parchment-light border-3 border-wood rounded-lg focus:border-gold focus:outline-none focus:ring-2 focus:ring-gold/50 cursor-pointer",
+                  data: { hero_creation_target: "classSelect", action: "change->hero-creation#classChanged" } } %>
             
             <p class="mt-2 font-body text-sm text-parchment-border italic">
               Choosing a class will set your hero's starting attributes
             </p>
           </div>
 
-          <%# Portrait Preview (optional enhancement) %>
-          <div class="form-group">
-            <div class="flex items-center gap-4 p-4 bg-white/30 rounded-lg border-2 border-parchment-border">
-              <div class="w-20 h-20 bg-parchment-dark rounded-lg flex items-center justify-center border-2 border-wood">
-                <span class="font-body text-xs text-parchment-border text-center">Portrait<br>selected<br>later</span>
-              </div>
-              <div class="flex-1">
-                <p class="font-body text-sm text-wood-dark">
-                  <strong>Tip:</strong> After creating your hero, you can select a portrait and customize their attributes on the edit page.
-                </p>
+          <%# Portrait Selection %>
+          <div class="form-group" data-hero-creation-target="portraitSection">
+            <label class="font-western text-lg text-wood-dark block mb-2">Select Portrait</label>
+            
+            <%# Hidden message when no class selected %>
+            <div data-hero-creation-target="noClassMessage" class="p-4 bg-white/30 rounded-lg border-2 border-parchment-border text-center">
+              <p class="font-body text-sm text-parchment-border italic">
+                Select a hero class above to choose a portrait
+              </p>
+            </div>
+            
+            <%# Portrait options (hidden until class selected) %>
+            <div data-hero-creation-target="portraitOptions" class="hidden">
+              <div class="grid grid-cols-2 gap-4">
+                <%# Male Portrait %>
+                <label data-hero-creation-target="maleOption" class="portrait-radio-option cursor-pointer">
+                  <%= form.radio_button :portrait, "", 
+                      class: "hidden", 
+                      data: { hero_creation_target: "maleRadio", gender: "male" } %>
+                  <div class="portrait-radio-card">
+                    <div class="portrait-radio-image-container">
+                      <img data-hero-creation-target="maleImage" src="" alt="" class="portrait-radio-image" />
+                    </div>
+                    <span data-hero-creation-target="maleName" class="portrait-radio-name"></span>
+                  </div>
+                </label>
+                
+                <%# Female Portrait %>
+                <label data-hero-creation-target="femaleOption" class="portrait-radio-option cursor-pointer">
+                  <%= form.radio_button :portrait, "",
+                      class: "hidden",
+                      data: { hero_creation_target: "femaleRadio", gender: "female" } %>
+                  <div class="portrait-radio-card">
+                    <div class="portrait-radio-image-container">
+                      <img data-hero-creation-target="femaleImage" src="" alt="" class="portrait-radio-image" />
+                    </div>
+                    <span data-hero-creation-target="femaleName" class="portrait-radio-name"></span>
+                  </div>
+                </label>
               </div>
             </div>
+            
+            <%# Hidden gender field %>
+            <%= form.hidden_field :gender, data: { hero_creation_target: "genderField" } %>
           </div>
         </div>
 
         <%# Form Actions %>
         <div class="mt-8 pt-6 border-t-2 border-parchment-border flex flex-wrap gap-4 justify-center">
-          <%= form.submit "Create Hero", class: "btn-save cursor-pointer" %>
+          <%= form.submit "Create Hero", 
+              class: "btn-save cursor-pointer disabled:opacity-50 disabled:cursor-not-allowed",
+              disabled: true,
+              data: { hero_creation_target: "submitButton" } %>
           <%= link_to "Cancel", heroes_path, class: "btn-secondary" %>
         </div>
       <% end %>
     </div>
   </div>
 </div>
+
+<script type="application/json" data-hero-creation-target="portraitsData">
+  <%= raw all_portraits_by_class.to_json %>
+</script>
