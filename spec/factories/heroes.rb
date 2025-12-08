@@ -1,7 +1,9 @@
 FactoryBot.define do
   factory :hero do
     sequence(:name) { |n| "Hero #{n}" }
-    hero_class { "Gunslinger" }
+    hero_class { "gunslinger" }
+    gender { "male" }
+    portrait { "gunslinger_male" }
     health { 12 }
     sanity { 8 }
     agility { 3 }

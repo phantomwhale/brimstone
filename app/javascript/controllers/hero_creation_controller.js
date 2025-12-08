@@ -64,7 +64,7 @@ export default class extends Controller {
     // Update male portrait
     if (classPortraits.male) {
       this.maleOptionTarget.classList.remove("hidden")
-      this.maleImageTarget.src = `/assets/portraits/${classPortraits.male.filename}.jpg`
+      this.maleImageTarget.src = classPortraits.male.url
       this.maleImageTarget.alt = classPortraits.male.display_name
       this.maleNameTarget.textContent = classPortraits.male.display_name
       this.maleRadioTarget.value = classPortraits.male.filename
@@ -75,7 +75,7 @@ export default class extends Controller {
     // Update female portrait
     if (classPortraits.female) {
       this.femaleOptionTarget.classList.remove("hidden")
-      this.femaleImageTarget.src = `/assets/portraits/${classPortraits.female.filename}.jpg`
+      this.femaleImageTarget.src = classPortraits.female.url
       this.femaleImageTarget.alt = classPortraits.female.display_name
       this.femaleNameTarget.textContent = classPortraits.female.display_name
       this.femaleRadioTarget.value = classPortraits.female.filename

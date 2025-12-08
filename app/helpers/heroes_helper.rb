@@ -23,6 +23,7 @@ module HeroesHelper
   end
 
   # Returns all portraits grouped by class for use in JavaScript
+  # Includes full asset URLs for use in dynamic image loading
   def all_portraits_by_class
     portraits_by_class = {}
     
@@ -36,7 +37,8 @@ module HeroesHelper
       portraits_by_class[class_key] ||= {}
       portraits_by_class[class_key][gender] = {
         filename: portrait,
-        display_name: portrait_display_name(portrait)
+        display_name: portrait_display_name(portrait),
+        url: image_path("portraits/#{portrait}.jpg")
       }
     end
     

@@ -15,6 +15,8 @@ one:
   melee_to_hit: 1
   combat: 1
   max_grit: 1
+  gender: male
+  portrait: gunslinger_male
 
 two:
   name: MyString
@@ -31,3 +33,5 @@ two:
   melee_to_hit: 1
   combat: 1
   max_grit: 1
+  gender: female
+  portrait: gunslinger_female

@@ -104,11 +104,11 @@
               data: { hero_creation_target: "submitButton" } %>
           <%= link_to "Cancel", heroes_path, class: "btn-secondary" %>
         </div>
+        
+        <script type="application/json" data-hero-creation-target="portraitsData">
+          <%= raw all_portraits_by_class.to_json %>
+        </script>
       <% end %>
     </div>
   </div>
 </div>
-
-<script type="application/json" data-hero-creation-target="portraitsData">
-  <%= raw all_portraits_by_class.to_json %>
-</script>

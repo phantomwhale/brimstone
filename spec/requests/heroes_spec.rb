@@ -53,7 +53,9 @@ RSpec.describe "Heroes", type: :request do
         {
           hero: {
             name: "New Hero",
-            hero_class: "Gunslinger",
+            hero_class: "gunslinger",
+            gender: "male",
+            portrait: "gunslinger_male",
             health: 12,
             sanity: 8,
             agility: 3,
@@ -96,7 +98,9 @@ RSpec.describe "Heroes", type: :request do
         {
           hero: {
             name: "Class Hero",
-            hero_class: "Gunslinger"
+            hero_class: "gunslinger",
+            gender: "male",
+            portrait: "gunslinger_male"
           }
         }
       end
@@ -104,7 +108,7 @@ RSpec.describe "Heroes", type: :request do
       it "creates hero with class attributes" do
         post heroes_path, params: params_with_class
         hero = Hero.last
-        expect(hero.hero_class).to eq("Gunslinger")
+        expect(hero.hero_class).to eq("gunslinger")
       end
     end
 
@@ -113,6 +117,8 @@ RSpec.describe "Heroes", type: :request do
         {
           hero: {
             name: "JSON Hero",
+            gender: "male",
+            portrait: "gunslinger_male",
             health: 12,
             sanity: 8
           }
