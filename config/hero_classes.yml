@@ -43,18 +43,10 @@ assassin:
         tags:
         - TT
         - AR
-      ruthless:
-        id: 488
-        name: Ruthless
-        section: CHARACTER SHEET
-        description: 'Any time you kill an Enemy, you may Heal 1 Sanity Damage. Extra Starting Gear: Pair of Sai (Replaces Ninjato)'
-        tags:
-        - BT
-        - HL
     starting_skill_options:
       running_assult:
         id: 489
-        name: Running Assult
+        name: Running Assault
         section: FIRSTSKILL
         description: Once per Fight, you may Ready an Exhausted Shuriken Item.
         effects:
@@ -71,15 +63,6 @@ assassin:
         - BT
         - BD
         - MV
-      from_the_shadows:
-        id: 491
-        name: From The Shadows
-        section: FIRSTSKILL
-        description: When assigning any Hit to a Target on the other side of a Barrier from you, that Hit is +1 Damage.
-        effects:
-          cunning: 1
-        tags:
-        - XD
       lotus_clan:
         id: 740
         name: Lotus Clan
@@ -112,6 +95,19 @@ assassin:
         - BT
         - XG
         - OA
+      ruthless:
+        id: 488
+        name: Ruthless
+        section: FIRSTSKILL
+        description: 'Any time you kill an Enemy, you may Heal 1 Sanity Damage. Extra Starting Gear: Pair of Sai (Replaces Ninjato)'
+        tags:
+        - BT
+        - HL
+      running_assault:
+        id: 1160
+        name: Running Assault
+        section: FIRSTSKILL
+        description: ''
     skill_trees:
       general:
       - id: 418
@@ -269,14 +265,7 @@ bandido:
     corrupt_resist: 5
     side_bag_tokens: 5
   abilities:
-    starting_abilities:
-      twin_guns:
-        id: 45
-        name: Twin Guns
-        section: CHARACTER SHEET
-        description: 'You may fire two one Handed Guns per turn with no penalty for the off-hand Gun. Extra Starting Gear: Additional Pistol'
-        tags:
-        - BT
+    starting_abilities: {}
     skill_trees:
       general:
       - id: 10
@@ -417,6 +406,29 @@ bandido:
         description: At the end of each turn, heal 1 Wound on a D6 roll of 4+. If KOd, instead you may recover on the D6 roll of 4+ (you must still roll for Injury/Madness).
         tags:
         - HL
+    starting_skill_options:
+      twin_guns:
+        id: 45
+        name: Twin Guns
+        section: FIRSTSKILL
+        description: 'You may fire two one Handed Guns per turn with no penalty for the off-hand Gun. Extra Starting Gear: Additional Pistol'
+        tags:
+        - BT
+      explosives_expert:
+        id: 1161
+        name: Explosives Expert
+        section: FIRSTSKILL
+        description: ''
+      swindler:
+        id: 1162
+        name: Swindler
+        section: FIRSTSKILL
+        description: ''
+      explosive_expert:
+        id: 1163
+        name: Explosive Expert
+        section: FIRSTSKILL
+        description: ''
 cowboy:
   attributes:
     health: 10
@@ -453,14 +465,6 @@ cowboy:
         tags:
         - TT
         - OA
-      watchman:
-        id: 824
-        name: Watchman
-        section: CHARACTER SHEET
-        description: You always Activate before Enemies at your Initiative level. Also, all Heroes in your Psse gain +2 Initiative during the first turn of an Ambush Attack. Extra Starting Gear Rider`s Rifle (Replaces the Pistol)
-        tags:
-        - BT
-        - MV
     skill_trees:
       general:
       - id: 755
@@ -561,6 +565,25 @@ cowboy:
         name: Show-off 4
         level: 4
         description: Unknown. Help Completing the Database by typing the effect into the Feedback field and I will add it. Thanks.
+    starting_skill_options:
+      watchman:
+        id: 824
+        name: Watchman
+        section: FIRSTSKILL
+        description: You always Activate before Enemies at your Initiative level. Also, all Heroes in your Psse gain +2 Initiative during the first turn of an Ambush Attack. Extra Starting Gear Rider`s Rifle (Replaces the Pistol)
+        tags:
+        - BT
+        - MV
+      trick_shooting:
+        id: 1164
+        name: Trick Shooting
+        section: FIRSTSKILL
+        description: ''
+      daredevil:
+        id: 1165
+        name: Daredevil
+        section: FIRSTSKILL
+        description: ''
 dark_stone_shaman:
   attributes:
     health: 10
@@ -597,16 +620,6 @@ dark_stone_shaman:
         tags:
         - BT
         - BD
-      spirit_hunter:
-        id: 760
-        name: Spirit Hunter
-        section: CHARACTER SHEET
-        description: When Casting Spirit Magik - Battle Spells, you may Re-roll one of your casting dice. Extra starting Gear Dark Stone Hatchet Warrior`s Speed (Spirit Magik - Battle).
-        effects:
-          initiative: 1
-        tags:
-        - BT
-        - TT
     skill_trees:
       general:
       - id: 2
@@ -737,6 +750,27 @@ dark_stone_shaman:
         name: Tribal Elder
         level: 4
         description: Once per turn, you may add an extra Power Level to a single Spell you are Casting. +1 Magik
+    starting_skill_options:
+      spirit_hunter:
+        id: 760
+        name: Spirit Hunter
+        section: FIRSTSKILL
+        description: When Casting Spirit Magik - Battle Spells, you may Re-roll one of your casting dice. Extra starting Gear Dark Stone Hatchet Warrior`s Speed (Spirit Magik - Battle).
+        effects:
+          initiative: 1
+        tags:
+        - BT
+        - TT
+      spirit_shaper:
+        id: 1166
+        name: Spirit Shaper
+        section: FIRSTSKILL
+        description: ''
+      sprit_guardian:
+        id: 1167
+        name: Sprit Guardian
+        section: FIRSTSKILL
+        description: ''
 drifter:
   attributes:
     health: 10
@@ -780,13 +814,6 @@ drifter:
         name: Drifters Secret II
         section: CHARACTER SHEET
         description: Any time the Hero is killed, he is considered dead until the next Adventure. At the start of the next Adventure, the Hero automatically returned to live. Roll on the Madness chart and start that Adventure without Grit.
-      resourceful:
-        id: 62
-        name: Resourceful
-        section: CHARACTER SHEET
-        description: Any time you draw one ore more Loot, Scavenge, Darkness, or Encounter cards, you may draw one extra card, then choose one of those cars to discard. (If used for an Encounter draw, the Hero must be on the Map Tile that the Encounter is drawn for).
-        tags:
-        - LT
     skill_trees:
       general:
       - id: 24
@@ -937,6 +964,29 @@ drifter:
         tags:
         - BT
         - XD
+    starting_skill_options:
+      resourceful:
+        id: 62
+        name: Resourceful
+        section: FIRSTSKILL
+        description: Any time you draw one ore more Loot, Scavenge, Darkness, or Encounter cards, you may draw one extra card, then choose one of those cars to discard. (If used for an Encounter draw, the Hero must be on the Map Tile that the Encounter is drawn for).
+        tags:
+        - LT
+      drifters_secret:
+        id: 1168
+        name: Drifter's Secret
+        section: FIRSTSKILL
+        description: ''
+      gunfighter:
+        id: 1169
+        name: Gunfighter
+        section: FIRSTSKILL
+        description: ''
+      no_name:
+        id: 1170
+        name: No Name
+        section: FIRSTSKILL
+        description: ''
 frontier_doc:
   attributes:
     health: 10
@@ -973,13 +1023,6 @@ frontier_doc:
         tags:
         - HL
         - OA
-      expert_surgeon:
-        id: 845
-        name: Expert Surgeon
-        section: CHARACTER SHEET
-        description: When using your Field Surgery ability, the Injury/Mutation is Healed on the D6 roll of 4+ now.Extra Starting Gear Surgeon`s Saw
-        tags:
-        - HL
     skill_trees:
       general:
       - id: 756
@@ -1105,6 +1148,24 @@ frontier_doc:
         effects:
           cunning: 1
           initiative: 1
+    starting_skill_options:
+      expert_surgeon:
+        id: 845
+        name: Expert Surgeon
+        section: FIRSTSKILL
+        description: When using your Field Surgery ability, the Injury/Mutation is Healed on the D6 roll of 4+ now.Extra Starting Gear Surgeon`s Saw
+        tags:
+        - HL
+      battlefield_experience:
+        id: 1171
+        name: Battlefield Experience
+        section: FIRSTSKILL
+        description: ''
+      field_research:
+        id: 1172
+        name: Field Research
+        section: FIRSTSKILL
+        description: ''
 gambler:
   attributes:
     health: 10
@@ -1140,13 +1201,6 @@ gambler:
         description: Whenever you collect Gold ($) from any Gambling in Town, you may collect an extra D6 x $50.
         tags:
         - LT
-      fancy_footwork:
-        id: 889
-        name: Fancy Footwork
-        section: CHARACTER SHEET
-        description: You may roll an extra die for Move each turn, and choose which to use. If doubles are rolled on your Move dice, also Recover 1 Fortune Token.
-        tags:
-        - MV
     skill_trees:
       general:
       - id: 886
@@ -1278,6 +1332,24 @@ gambler:
         description: If your Cunning is Higher than an Enemie's Initiative, you ar +1 on your To Hit rolls against that Enemy (6+ is a Critical Hit).
         tags:
         - XD
+    starting_skill_options:
+      fancy_footwork:
+        id: 889
+        name: Fancy Footwork
+        section: FIRSTSKILL
+        description: You may roll an extra die for Move each turn, and choose which to use. If doubles are rolled on your Move dice, also Recover 1 Fortune Token.
+        tags:
+        - MV
+      high_roller:
+        id: 1173
+        name: High Roller
+        section: FIRSTSKILL
+        description: ''
+      side_bet:
+        id: 1174
+        name: Side Bet
+        section: FIRSTSKILL
+        description: ''
 geisha:
   male_display_name: Kabuki
   female_display_name: Geisha
@@ -1314,14 +1386,6 @@ geisha:
           move: 1
         tags:
         - MV
-      comforting_laugh:
-        id: 452
-        name: Comforting Laugh
-        section: CHARACTER SHEET
-        description: Any Time you draw a Loot card, you may recover a Grit in the D6 Roll of 5 or 6. Once per Turn, use 1 Grit to Heal D6 Wounds from any mix of other Heroes on you Map Tile (Gain XP as normal).
-        tags:
-        - HL
-        - XG
     starting_skill_options:
       outwit:
         id: 453
@@ -1342,16 +1406,14 @@ geisha:
         tags:
         - BT
         - XD
-      twirl:
-        id: 571
-        name: Twirl
+      comforting_laugh:
+        id: 452
+        name: Comforting Laugh
         section: FIRSTSKILL
-        description: While you have a Parasol equipped, you may Re-roll one of your Melee To Hit rolls each turn.
-        effects:
-          agility: 1
+        description: Any Time you draw a Loot card, you may recover a Grit in the D6 Roll of 5 or 6. Once per Turn, use 1 Grit to Heal D6 Wounds from any mix of other Heroes on you Map Tile (Gain XP as normal).
         tags:
-        - BT
-        - TT
+        - HL
+        - XG
     skill_trees:
       general:
       - id: 436
@@ -1509,12 +1571,7 @@ gunslinger:
     corrupt_resist: 5
     side_bag_tokens: 5
   abilities:
-    starting_abilities:
-      reload:
-        id: 51
-        name: Reload
-        section: CHARACTER SHEET
-        description: Use 2 Grit to re-fill D6 Shots back into your Six Shooter.
+    starting_abilities: {}
     skill_trees:
       general:
       - id: 23
@@ -1650,6 +1707,22 @@ gunslinger:
         tags:
         - BT
         - XD
+    starting_skill_options:
+      reload:
+        id: 51
+        name: Reload
+        section: FIRSTSKILL
+        description: Use 2 Grit to re-fill D6 Shots back into your Six Shooter.
+      pistol_fanning:
+        id: 1175
+        name: Pistol Fanning
+        section: FIRSTSKILL
+        description: ''
+      quickdraw:
+        id: 1176
+        name: Quickdraw
+        section: FIRSTSKILL
+        description: ''
 indian_scout:
   attributes:
     health: 10
@@ -1671,14 +1744,6 @@ indian_scout:
     side_bag_tokens: 5
   abilities:
     starting_abilities:
-      savage_attack:
-        id: 160
-        name: Savage Attack
-        section: CHARACTER SHEET
-        description: Once per turn, you may use 1 Grit to gain +2 Combat until the end of the turn.
-        tags:
-        - BT
-        - BD
       this_way:
         id: 230
         name: This Way
@@ -1828,6 +1893,25 @@ indian_scout:
         tags:
         - BT
         - BD
+    starting_skill_options:
+      savage_attack:
+        id: 160
+        name: Savage Attack
+        section: FIRSTSKILL
+        description: Once per turn, you may use 1 Grit to gain +2 Combat until the end of the turn.
+        tags:
+        - BT
+        - BD
+      cavalry_scout:
+        id: 1177
+        name: Cavalry Scout
+        section: FIRSTSKILL
+        description: ''
+      heightened_senses:
+        id: 1178
+        name: Heightened Senses
+        section: FIRSTSKILL
+        description: ''
 jargono_native:
   attributes:
     health: 10
@@ -1864,16 +1948,6 @@ jargono_native:
         description: Starts with a Swamp of Jargono Personal Item instead of a normal Personal Item (Draw from your Cards. They are in the Personal Item shop of the Tracker). Also, Gain +3 Lore while in the Swamps of Jargono Other World.
         tags:
         - OW
-      treetop_hunter:
-        id: 803
-        name: Treetop Hunter
-        section: CHARACTER SHEET
-        description: 'Double Shoot (Bow) Once per turn, when you kill an Enemy with a Bow you gain +1 Shot with that Bow. Extra Starting Gear: Jargono Bow (Replaces Tribal Shield)'
-        effects:
-          ranged_to_hit: 4
-        tags:
-        - BT
-        - BD
     skill_trees:
       general:
       - id: 800
@@ -2034,6 +2108,27 @@ jargono_native:
         tags:
         - BT
         - BD
+    starting_skill_options:
+      treetop_hunter:
+        id: 803
+        name: Treetop Hunter
+        section: FIRSTSKILL
+        description: 'Double Shoot (Bow) Once per turn, when you kill an Enemy with a Bow you gain +1 Shot with that Bow. Extra Starting Gear: Jargono Bow (Replaces Tribal Shield)'
+        effects:
+          ranged_to_hit: 4
+        tags:
+        - BT
+        - BD
+      serpent_slayer:
+        id: 1179
+        name: Serpent Slayer
+        section: FIRSTSKILL
+        description: ''
+      pit_fighter:
+        id: 1180
+        name: Pit Fighter
+        section: FIRSTSKILL
+        description: ''
 lawman:
   attributes:
     health: 10
@@ -2054,14 +2149,7 @@ lawman:
     corrupt_resist: 5
     side_bag_tokens: 5
   abilities:
-    starting_abilities:
-      strong_leadership:
-        id: 172
-        name: Strong Leadership
-        section: CHARACTER SHEET
-        description: Use 1 Grit to heal 1 Wound and 1 Sanity from you and every other Hero on your Map Tile. Gain 5XP for every Wound/Sanity healed from another Hero this way.
-        tags:
-        - HL
+    starting_abilities: {}
     skill_trees:
       general:
       - id: 22
@@ -2193,6 +2281,24 @@ lawman:
         tags:
         - BT
         - CH
+    starting_skill_options:
+      strong_leadership:
+        id: 172
+        name: Strong Leadership
+        section: FIRSTSKILL
+        description: Use 1 Grit to heal 1 Wound and 1 Sanity from you and every other Hero on your Map Tile. Gain 5XP for every Wound/Sanity healed from another Hero this way.
+        tags:
+        - HL
+      frontier_justice:
+        id: 1181
+        name: Frontier Justice
+        section: FIRSTSKILL
+        description: ''
+      iron_will:
+        id: 1182
+        name: Iron Will
+        section: FIRSTSKILL
+        description: ''
 orphan:
   attributes:
     health: 10
@@ -2226,13 +2332,6 @@ orphan:
         name: On a Mission
         section: CHARACTER SHEET
         description: Starts with an Orphan Mission (draw 2 choose 1)
-      wiley:
-        id: 54
-        name: Wiley
-        section: CHARACTER SHEET
-        description: Armor 6+ and you may move through other models during your movement.
-        tags:
-        - MV
     skill_trees:
       general:
       - id: 30
@@ -2431,6 +2530,24 @@ orphan:
         tags:
         - BT
         - XD
+    starting_skill_options:
+      wiley:
+        id: 54
+        name: Wiley
+        section: FIRSTSKILL
+        description: Armor 6+ and you may move through other models during your movement.
+        tags:
+        - MV
+      rage:
+        id: 1183
+        name: Rage
+        section: FIRSTSKILL
+        description: ''
+      need_for_vengeance:
+        id: 1184
+        name: Need For Vengeance
+        section: FIRSTSKILL
+        description: ''
 outlaw:
   attributes:
     health: 10
@@ -2460,11 +2577,6 @@ outlaw:
         tags:
         - LT
         - OA
-      outlaw_charm:
-        id: 781
-        name: Outlaw Charm
-        section: CHARACTER SHEET
-        description: Once per turn, you may cause D3 Corruption Hits to an adjacent Hero to Recover 1 Grit. That Hero also gains 10XP for each Corruption Hit Rolled.
     skill_trees:
       general:
       - id: 779
@@ -2617,6 +2729,22 @@ outlaw:
         tags:
         - HL
         - LT
+    starting_skill_options:
+      outlaw_charm:
+        id: 781
+        name: Outlaw Charm
+        section: FIRSTSKILL
+        description: Once per turn, you may cause D3 Corruption Hits to an adjacent Hero to Recover 1 Grit. That Hero also gains 10XP for each Corruption Hit Rolled.
+      reckless:
+        id: 1185
+        name: Reckless
+        section: FIRSTSKILL
+        description: ''
+      hitman:
+        id: 1186
+        name: Hitman
+        section: FIRSTSKILL
+        description: ''
 preacher:
   male_display_name: Preacher
   female_display_name: Nun
@@ -2653,14 +2781,6 @@ preacher:
         tags:
         - BT
         - XD
-      missionary:
-        id: 166
-        name: Missionary
-        section: CHARACTER SHEET
-        description: Once per turn, when Performing a Blessing Sermon, you may Re-roll one of the Casting Dice.
-        tags:
-        - BT
-        - TT
     skill_trees:
       general:
       - id: 14
@@ -2856,6 +2976,25 @@ preacher:
         description: 'You may place a chain Hellfire marker in a number of spaces up to your Hero Level +1 within Range 8. They do 1 Hit with 2D6 Damage to Anyhing in their Space. You may not move this turn. Cost: 2 Faith 30XP'
         tags:
         - BT
+    starting_skill_options:
+      missionary:
+        id: 166
+        name: Missionary
+        section: FIRSTSKILL
+        description: Once per turn, when Performing a Blessing Sermon, you may Re-roll one of the Casting Dice.
+        tags:
+        - BT
+        - TT
+      redemptionist:
+        id: 1187
+        name: Redemptionist
+        section: FIRSTSKILL
+        description: ''
+      firebrand:
+        id: 1188
+        name: Firebrand
+        section: FIRSTSKILL
+        description: ''
 prospector:
   attributes:
     health: 10
@@ -2890,13 +3029,6 @@ prospector:
         tags:
         - XD
         - BT
-      eagle_eye:
-        id: 57
-        name: Eagle Eye
-        section: CHARACTER SHEET
-        description: You may Scavenge a Map Tile even if it already has a Scavenged marker on it (limit to one extra Scavenge per Map tile). Roll one extra die when Scavenging.
-        tags:
-        - LT
     skill_trees:
       general:
       - id: 27
@@ -3041,6 +3173,24 @@ prospector:
         description: While carrying Items of Weight 4 or more you are
         tags:
         - AR
+    starting_skill_options:
+      eagle_eye:
+        id: 57
+        name: Eagle Eye
+        section: FIRSTSKILL
+        description: You may Scavenge a Map Tile even if it already has a Scavenged marker on it (limit to one extra Scavenge per Map tile). Roll one extra die when Scavenging.
+        tags:
+        - LT
+      blast_miner:
+        id: 1189
+        name: Blast Miner
+        section: FIRSTSKILL
+        description: ''
+      speed_of_greed:
+        id: 1190
+        name: Speed of Greed
+        section: FIRSTSKILL
+        description: ''
 rancher:
   attributes:
     health: 10
@@ -3070,13 +3220,6 @@ rancher:
         tags:
         - MV
         - BD
-      farmstead_defender:
-        id: 163
-        name: Farmstead Defender
-        section: CHARACTER SHEET
-        description: If there are no Enemies adjacent to you, you may Re-roll one missed To Hit roll per turn.
-        tags:
-        - TT
     skill_trees:
       general:
       - id: 20
@@ -3209,6 +3352,24 @@ rancher:
         tags:
         - BT
         - XD
+    starting_skill_options:
+      farmstead_defender:
+        id: 163
+        name: Farmstead Defender
+        section: FIRSTSKILL
+        description: If there are no Enemies adjacent to you, you may Re-roll one missed To Hit roll per turn.
+        tags:
+        - TT
+      swinging_rifle:
+        id: 1191
+        name: Swinging rifle
+        section: FIRSTSKILL
+        description: ''
+      home_remedies:
+        id: 1192
+        name: Home Remedies
+        section: FIRSTSKILL
+        description: ''
 saloon_girl:
   male_display_name: Piano Player
   female_display_name: Saloon Girl
@@ -3245,14 +3406,6 @@ saloon_girl:
           move: 1
         tags:
         - MV
-      dirty_fighting:
-        id: 39
-        name: Dirty Fighting
-        section: CHARACTER SHEET
-        description: All of your Attacks are +1 Damage.
-        tags:
-        - XD
-        - BT
     skill_trees:
       ability_card:
       - id: 40
@@ -3395,6 +3548,30 @@ saloon_girl:
         description: Melee To Hit 3+.
         tags:
         - BT
+    starting_skill_options:
+      dirty_fighting:
+        id: 39
+        name: Dirty Fighting
+        section: FIRSTSKILL
+        description: All of your Attacks are +1 Damage.
+        tags:
+        - XD
+        - BT
+      acrobatic_dodge:
+        id: 1193
+        name: Acrobatic Dodge
+        section: FIRSTSKILL
+        description: ''
+      knockout_punch:
+        id: 1194
+        name: Knockout Punch
+        section: FIRSTSKILL
+        description: ''
+      dirty_fightin:
+        id: 1195
+        name: Dirty Fightin'
+        section: FIRSTSKILL
+        description: ''
 samurai_warrior:
   attributes:
     health: 10
@@ -3423,14 +3600,6 @@ samurai_warrior:
         description: Any time you do one or more Wounds to an Anemy with a Combat Hit, gain 1 Fury Token.
         tags:
         - BT
-      wall_of_steel:
-        id: 485
-        name: Wall of Steel
-        section: CHARACTER SHEET
-        description: Once per Turn, you may Re-roll all of your failed Armor rolls just rolled.
-        tags:
-        - TT
-        - AR
     starting_skill_options:
       determination:
         id: 486
@@ -3447,13 +3616,14 @@ samurai_warrior:
         tags:
         - XG
         - SD
-      battle_tested:
-        id: 507
-        name: Battle Tested
+      wall_of_steel:
+        id: 485
+        name: Wall of Steel
         section: FIRSTSKILL
-        description: New Warrior Samurai Battle Tactic.
-        effects:
-          luck: 1
+        description: Once per Turn, you may Re-roll all of your failed Armor rolls just rolled.
+        tags:
+        - TT
+        - AR
     skill_trees:
       general:
       - id: 422
@@ -3606,21 +3776,11 @@ soldier:
     starting_abilities:
       fire_disciplne:
         id: 435
-        name: Fire Disciplne
+        name: Fire Discipline
         section: CHARACTER SHEET
         description: You do not need to target adjacent Enemies first with your Ranged Attacks.
         tags:
         - BT
-      military_scout:
-        id: 475
-        name: Military Scout
-        section: CHARACTER SHEET
-        description: Once per turn, use 1 Grit to cancel and re-draw an Encounter, Thread card, Darkness, or Exploration Token. When you do, gain 15XP.
-        effects:
-          move: 1
-        tags:
-        - MV
-        - TT
     starting_skill_options:
       fall_back:
         id: 476
@@ -3638,16 +3798,16 @@ soldier:
         - BT
         - XG
         - XD
-      rifle_butt:
-        id: 555
-        name: Rifle Butt
+      military_scout:
+        id: 475
+        name: Military Scout
         section: FIRSTSKILL
-        description: While you have any two handed Gun equipped you are +2 Combat.
+        description: Once per turn, use 1 Grit to cancel and re-draw an Encounter, Thread card, Darkness, or Exploration Token. When you do, gain 15XP.
         effects:
-          initiative: 1
+          move: 1
         tags:
-        - BD
         - MV
+        - TT
     skill_trees:
       general:
       - id: 434
@@ -3809,14 +3969,6 @@ traveling_monk:
         tags:
         - BT
         - XD
-      defender_of_the_light:
-        id: 482
-        name: Defender of the Light
-        section: CHARACTER SHEET
-        description: +2 Max Ki Gain D3 Ki Tokens any time the Hold Back the Darkness roll is failed (not including Depth Events).
-        tags:
-        - XG
-        - SD
     starting_skill_options:
       acrobatic_flip:
         id: 483
@@ -3833,13 +3985,14 @@ traveling_monk:
         tags:
         - BT
         - BD
-      trained_from_birth:
-        id: 539
-        name: Trained from Birth
+      defender_of_the_light:
+        id: 482
+        name: Defender of the Light
         section: FIRSTSKILL
-        description: Once per turn, use 1 Grit to add +2 Damage to one of your Combat Hits (or +3 against a Demon Enemy)
+        description: +2 Max Ki Gain D3 Ki Tokens any time the Hold Back the Darkness roll is failed (not including Depth Events).
         tags:
-        - XD
+        - XG
+        - SD
     skill_trees:
       general:
       - id: 428
@@ -3985,14 +4138,7 @@ us_marshal:
     corrupt_resist: 5
     side_bag_tokens: 5
   abilities:
-    starting_abilities:
-      rolling_thunder:
-        id: 8
-        name: Rolling Thunder
-        section: CHARACTER SHEET
-        description: Anytime you kill an Enemy, you may recover a Grit on the D6 roll of 4, 5, or 6.
-        tags:
-        - XG
+    starting_abilities: {}
     skill_trees:
       general:
       - id: 7
@@ -4130,6 +4276,24 @@ us_marshal:
         tags:
         - BT
         - XD
+    starting_skill_options:
+      rolling_thunder:
+        id: 8
+        name: Rolling Thunder
+        section: FIRSTSKILL
+        description: Anytime you kill an Enemy, you may recover a Grit on the D6 roll of 4, 5, or 6.
+        tags:
+        - XG
+      cleaning_up_the_west:
+        id: 1196
+        name: Cleaning Up the West
+        section: FIRSTSKILL
+        description: ''
+      hardened_resolve:
+        id: 1197
+        name: Hardened Resolve
+        section: FIRSTSKILL
+        description: ''
 wandering_samurai:
   attributes:
     health: 10
@@ -4165,18 +4329,9 @@ wandering_samurai:
         - XG
       code_of_honer:
         id: 866
-        name: Code of Honer
+        name: Code of Honor
         section: CHARACTER SHEET
         description: You may not use Guns or Explosives, and may not voluntarily Flee from an Adventure (though the rest of the Hero Posse may Flee without you).
-      ronin:
-        id: 867
-        name: Ronin
-        section: CHARACTER SHEET
-        description: 'When drawing Loot cards you may draw one extra, then choose one to discard. You may not use Samurai Battle Tactics that are Keyword Healing +1 Max Fury Extra Starting Gear: Samurai Armor Ronin`s Helmet'
-        effects:
-          strength: 1
-        tags:
-        - LT
     skill_trees:
       general:
       - id: 757
@@ -4313,6 +4468,26 @@ wandering_samurai:
         name: Deth before Dishoner
         level: 4
         description: +2 Max Fury
+    starting_skill_options:
+      ronin:
+        id: 867
+        name: Ronin
+        section: FIRSTSKILL
+        description: 'When drawing Loot cards you may draw one extra, then choose one to discard. You may not use Samurai Battle Tactics that are Keyword Healing +1 Max Fury Extra Starting Gear: Samurai Armor Ronin`s Helmet'
+        effects:
+          strength: 1
+        tags:
+        - LT
+      sword_master:
+        id: 1198
+        name: Sword Master
+        section: FIRSTSKILL
+        description: ''
+      quiet_traveler:
+        id: 1199
+        name: Quiet Traveler
+        section: FIRSTSKILL
+        description: ''
 sorceress:
   male_display_name: Sorcerer
   female_display_name: Sorceress
@@ -4348,22 +4523,6 @@ sorceress:
         name: Ancient Arts
         section: CHARACTER SHEET
         description: May not use Guns.
-      elemental_blast:
-        id: 478
-        name: Elemental Blast
-        section: CHARACTER SHEET
-        description: Use 2 Mana to fire an Elemental Blast as your Ranged Attack. This counts a Spell,with the same Keyword as your Magik Focus Element, but no Casting roll is needed. Each Hit counts as D3 Hits, a critical Hit counts as D3 critical Hits.
-        effects:
-          shots: 1
-          range: 8
-      arcane_protection:
-        id: 479
-        name: Arcane Protection
-        section: CHARACTER SHEET
-        description: Once per Turn, you may Re-roll a single failed Defence or Willpower roll. Also you may ignore the effect of any Enemy Spell affecting you on the D6 roll of 4+.
-        tags:
-        - AR
-        - TT
     starting_skill_options:
       demon_fire_claw:
         id: 480
@@ -4382,11 +4541,22 @@ sorceress:
         tags:
         - HL
         - AR
-      conjuring:
-        id: 523
-        name: Conjuring
+      elemental_blast:
+        id: 478
+        name: Elemental Blast
         section: FIRSTSKILL
-        description: New Elemental Magik Spell.
+        description: Use 2 Mana to fire an Elemental Blast as your Ranged Attack. This counts a Spell,with the same Keyword as your Magik Focus Element, but no Casting roll is needed. Each Hit counts as D3 Hits, a critical Hit counts as D3 critical Hits.
+        effects:
+          shots: 1
+          range: 8
+      arcane_protection:
+        id: 479
+        name: Arcane Protection
+        section: FIRSTSKILL
+        description: Once per Turn, you may Re-roll a single failed Defence or Willpower roll. Also you may ignore the effect of any Enemy Spell affecting you on the D6 roll of 4+.
+        tags:
+        - AR
+        - TT
     skill_trees:
       general:
       - id: 425
@@ -4529,6 +4699,18 @@ viking_berserker:
     max_grit: 2
     corrupt_resist: 5
     side_bag_tokens: 5
+  abilities:
+    starting_skill_options:
+      frenzy:
+        id: 1200
+        name: Frenzy
+        section: FIRSTSKILL
+        description: ''
+      axeman:
+        id: 1201
+        name: Axeman
+        section: FIRSTSKILL
+        description: ''
 viking_huscarl:
   attributes:
     health: 10
@@ -4548,6 +4730,18 @@ viking_huscarl:
     max_grit: 2
     corrupt_resist: 5
     side_bag_tokens: 5
+  abilities:
+    starting_skill_options:
+      clan_defender:
+        id: 1202
+        name: Clan Defender
+        section: FIRSTSKILL
+        description: ''
+      honor_guard:
+        id: 1203
+        name: Honor Guard
+        section: FIRSTSKILL
+        description: ''
 viking_jarl:
   attributes:
     health: 10
@@ -4567,6 +4761,18 @@ viking_jarl:
     max_grit: 2
     corrupt_resist: 5
     side_bag_tokens: 5
+  abilities:
+    starting_skill_options:
+      chieftain:
+        id: 1204
+        name: Chieftain
+        section: FIRSTSKILL
+        description: ''
+      war_party:
+        id: 1205
+        name: War Party
+        section: FIRSTSKILL
+        description: ''
 viking_raider:
   attributes:
     health: 10
@@ -4586,6 +4792,18 @@ viking_raider:
     max_grit: 2
     corrupt_resist: 5
     side_bag_tokens: 5
+  abilities:
+    starting_skill_options:
+      plunder:
+        id: 1206
+        name: Plunder
+        section: FIRSTSKILL
+        description: ''
+      battle_roar:
+        id: 1207
+        name: Battle Roar
+        section: FIRSTSKILL
+        description: ''
 conquistador_duelist:
   attributes:
     health: 10
@@ -4605,6 +4823,18 @@ conquistador_duelist:
     max_grit: 2
     corrupt_resist: 5
     side_bag_tokens: 5
+  abilities:
+    starting_skill_options:
+      dance_of_death:
+        id: 1208
+        name: Dance of Death
+        section: FIRSTSKILL
+        description: ''
+      laughs_at_death:
+        id: 1209
+        name: Laughs at Death
+        section: FIRSTSKILL
+        description: ''
 conquistador_el_capitan:
   attributes:
     health: 10
@@ -4626,6 +4856,18 @@ conquistador_el_capitan:
     side_bag_tokens: 5
   male_display_name: El Capitan
   female_display_name: La Capitan
+  abilities:
+    starting_skill_options:
+      expedition_leader:
+        id: 1210
+        name: Expedition Leader
+        section: FIRSTSKILL
+        description: ''
+      boundless_ambition:
+        id: 1211
+        name: Boundless Ambition
+        section: FIRSTSKILL
+        description: ''
 conquistador_explorer:
   attributes:
     health: 10
@@ -4645,6 +4887,18 @@ conquistador_explorer:
     max_grit: 2
     corrupt_resist: 5
     side_bag_tokens: 5
+  abilities:
+    starting_skill_options:
+      dark_stone_hunter:
+        id: 1212
+        name: Dark Stone Hunter
+        section: FIRSTSKILL
+        description: ''
+      thirst_for_discovery:
+        id: 1213
+        name: Thirst for Discovery
+        section: FIRSTSKILL
+        description: ''
 conquistador_soldier:
   attributes:
     health: 10
@@ -4664,6 +4918,18 @@ conquistador_soldier:
     max_grit: 2
     corrupt_resist: 5
     side_bag_tokens: 5
+  abilities:
+    starting_skill_options:
+      mercenary:
+        id: 1214
+        name: Mercenary
+        section: FIRSTSKILL
+        description: ''
+      war_veteran:
+        id: 1215
+        name: War Veteran
+        section: FIRSTSKILL
+        description: ''
 blood_priestess:
   attributes:
     health: 10
@@ -4685,6 +4951,23 @@ blood_priestess:
     side_bag_tokens: 5
   male_display_name: Blood Priest
   female_display_name: Blood Priestess
+  abilities:
+    starting_skill_options:
+      skull_collector:
+        id: 1216
+        name: Skull Collector
+        section: FIRSTSKILL
+        description: ''
+      master_of_sacrifice:
+        id: 1217
+        name: Master of Sacrifice
+        section: FIRSTSKILL
+        description: ''
+      high_priest:
+        id: 1218
+        name: High Priest
+        section: FIRSTSKILL
+        description: ''
 jaguar_warrior:
   attributes:
     health: 10
@@ -4725,6 +5008,11 @@ jaguar_warrior:
         name: Brutal Combat
         section: FIRSTSKILL
         description: 'Once per Turn, during a Fight, you may do one of the following: Use 1 Grit to gain +2 Combat for an Attack. orBRecover a Grit on the D6 roll of 4+. Whenever you Catch your Breath, you may also Recover a Grit. You lose the Atztec Spear Starting Item.'
+      nimble_fighter:
+        id: 1219
+        name: Nimble Fighter
+        section: FIRSTSKILL
+        description: ''
     skill_trees:
       general:
       - id: 1139
@@ -4870,6 +5158,23 @@ norse_dwarf:
     max_grit: 2
     corrupt_resist: 5
     side_bag_tokens: 5
+  abilities:
+    starting_skill_options:
+      delving:
+        id: 1220
+        name: Delving
+        section: FIRSTSKILL
+        description: ''
+      forge_smith:
+        id: 1221
+        name: Forge Smith
+        section: FIRSTSKILL
+        description: ''
+      battle_master:
+        id: 1222
+        name: Battle Master
+        section: FIRSTSKILL
+        description: ''
 ulfsark_skinwalker:
   attributes:
     health: 10
@@ -4891,6 +5196,23 @@ ulfsark_skinwalker:
     side_bag_tokens: 5
   male_display_name: Ulfsark Skinwalker
   female_display_name: Ulfsark Skinwalker
+  abilities:
+    starting_skill_options:
+      bestial_speed:
+        id: 1223
+        name: Bestial Speed
+        section: FIRSTSKILL
+        description: ''
+      savage_instincts:
+        id: 1224
+        name: Savage Instincts
+        section: FIRSTSKILL
+        description: ''
+      forest_hunter:
+        id: 1225
+        name: Forest Hunter
+        section: FIRSTSKILL
+        description: ''
 daimyo:
   attributes:
     health: 10
@@ -4910,6 +5232,23 @@ daimyo:
     max_grit: 2
     corrupt_resist: 5
     side_bag_tokens: 5
+  abilities:
+    starting_skill_options:
+      battlefield_general:
+        id: 1226
+        name: Battlefield General
+        section: FIRSTSKILL
+        description: ''
+      strategist:
+        id: 1227
+        name: Strategist
+        section: FIRSTSKILL
+        description: ''
+      warlord:
+        id: 1228
+        name: Warlord
+        section: FIRSTSKILL
+        description: ''
 sumo:
   attributes:
     health: 10
@@ -4946,14 +5285,6 @@ sumo:
         tags:
         - BT
         - BD
-      multi_hand_slap:
-        id: 466
-        name: Multi-Hand Slap
-        section: CHARACTER SHEET
-        description: Once per Turn, if you did not Move during your Activation, use 1 Grit to automatically do D3+1 Basic Hits to an Adjacent Enemy or D6+1 instea if you use 2 Grit. To use this Ability, you must have a least two free hands.
-        tags:
-        - BT
-        - FA
     starting_skill_options:
       wrestling_champion:
         id: 467
@@ -4973,15 +5304,14 @@ sumo:
           agility: 1
         tags:
         - FA
-      smash:
-        id: 667
-        name: Smash
+      multi-hand_slap:
+        id: 466
+        name: Multi-Hand Slap
         section: FIRSTSKILL
-        description: Your Melee To Hit rolls of 6+ now do +1 Damage.
-        effects:
-          strength: 1
+        description: Once per Turn, if you did not Move during your Activation, use 1 Grit to automatically do D3+1 Basic Hits to an Adjacent Enemy or D6+1 instea if you use 2 Grit. To use this Ability, you must have a least two free hands.
         tags:
-        - XD
+        - BT
+        - FA
     skill_trees:
       general:
       - id: 431
@@ -5139,16 +5469,6 @@ trederran_veteran:
         tags:
         - BD
         - OW
-      tainted_by_war:
-        id: 469
-        name: Tainted by War
-        section: CHARACTER SHEET
-        description: Start with a Mutation. When rolling for a Mutation, always roll twice anc choose which one to keep.
-        effects:
-          max_grit: 1
-        tags:
-        - TT
-        - OA
     starting_skill_options:
       field_officer:
         id: 470
@@ -5160,22 +5480,28 @@ trederran_veteran:
         - XG
       from_the_front_line:
         id: 471
-        name: From the Front Line
+        name: From the Front Lines
         section: FIRSTSKILL
         description: 'Start every Adventure with D3 free Shatter Grenade Tokens in your Side Bag. You also gain: Free Attack (Once Per Fight) Throw Shatter Grenade Starting Gear: Replace Trusty Trench Pistole with Old Dark Stone Carbine'
         tags:
         - BT
         - FA
         - LT
-      trench_scout:
-        id: 651
-        name: Trench Scout
+      tainted_by_war:
+        id: 469
+        name: Tainted By War
         section: FIRSTSKILL
-        description: You may now roll 2 dice for Escape tests, and choose which to use.
+        description: Start with a Mutation. When rolling for a Mutation, always roll twice anc choose which one to keep.
         effects:
-          move: 2
+          max_grit: 1
         tags:
-        - MV
+        - TT
+        - OA
+      from_the_front_lines:
+        id: 1229
+        name: From the Front Lines
+        section: FIRSTSKILL
+        description: ''
     skill_trees:
       general:
       - id: 445
@@ -5359,23 +5685,6 @@ cursed_eternal:
         tags:
         - LT
         - OA
-      the_fountains_curse:
-        id: 1103
-        name: The Fountains Curse
-        section: CHARACTER SHEET
-        description: At the start of your Activation, each turn, take 1 Hit, 2 Hit if Darkness is ni the middle Stage or 3 Hits if it is in the Top Stag of the Depth Track. At the Start of Any turn, you may automatically Recover vron bein KOd by Wounds. Roll Injury and Healing as normal, then Recover 1 Grit. Any time you would be actually killed, you return to life, but must roll once on the Madness Chart.
-        tags:
-        - HL
-        - OA
-      touched_by_evil:
-        id: 1104
-        name: Touched by Evil
-        section: CHARACTER SHEET
-        description: 'At the Start of ecery turn, choose one of the following: You may choose one extra for each Darkness Card that currently Remains in Play. (limit once for each choice) &gt;+1 Combat this Turn. &gt;+2 Initiative &gt;Swap 1 Ambition for 1 Grit or vice Versa &gt;Roll Scavenging +2 dice &gt;Heal 1 Sanity'
-        effects:
-          strength: 1
-        tags:
-        - OA
     starting_skill_options:
       glorious_expedition:
         id: 1105
@@ -5389,19 +5698,33 @@ cursed_eternal:
         - OW
       ghost_blad_mastery:
         id: 1106
-        name: Ghost Blad Mastery
+        name: Ghost Blade Mastery
         section: FIRSTSKILL
         description: Whenecer you assign a Combat Hit to an adjacent Enemy using your Ghost Blade you may do a Combat Hit to every adjacent Enemy instead. Note that a critical Hit only counts as a Critical Hit against the initial target, and a normal Combat hit against each other adjacent Enemy.
         tags:
         - BT
-      rope_swing:
-        id: 1107
-        name: Rope Swing
+      the_fountains_curse:
+        id: 1103
+        name: The Fountain's Curse
         section: FIRSTSKILL
-        description: Whenever you roll a natural 6+ to move, gain +D6 move. You may spend 3 movement to move through other models and automatically pass Escape tests this turn (even after rolling).
+        description: At the start of your Activation, each turn, take 1 Hit, 2 Hit if Darkness is ni the middle Stage or 3 Hits if it is in the Top Stag of the Depth Track. At the Start of Any turn, you may automatically Recover vron bein KOd by Wounds. Roll Injury and Healing as normal, then Recover 1 Grit. Any time you would be actually killed, you return to life, but must roll once on the Madness Chart.
         tags:
-        - BT
-        - MV
+        - HL
+        - OA
+      touched_by_evil:
+        id: 1104
+        name: Touched by Evil
+        section: FIRSTSKILL
+        description: 'At the Start of ecery turn, choose one of the following: You may choose one extra for each Darkness Card that currently Remains in Play. (limit once for each choice) &gt;+1 Combat this Turn. &gt;+2 Initiative &gt;Swap 1 Ambition for 1 Grit or vice Versa &gt;Roll Scavenging +2 dice &gt;Heal 1 Sanity'
+        effects:
+          strength: 1
+        tags:
+        - OA
+      ghost_blade_mastery:
+        id: 1230
+        name: Ghost Blade Mastery
+        section: FIRSTSKILL
+        description: ''
     skill_trees:
       daring:
       - id: 1108
@@ -5534,6 +5857,23 @@ valkyrie_shield_maiden:
     side_bag_tokens: 5
   male_display_name: Valkyrie Avenger
   female_display_name: Valkyrie Shield Maiden
+  abilities:
+    starting_skill_options:
+      divine_defender:
+        id: 1231
+        name: Divine Defender
+        section: FIRSTSKILL
+        description: ''
+      bringer_of_death:
+        id: 1232
+        name: Bringer of Death
+        section: FIRSTSKILL
+        description: ''
+      treasures_of_valhalla:
+        id: 1233
+        name: Treasures of Valhalla
+        section: FIRSTSKILL
+        description: ''
 trederran_engineer:
   attributes:
     health: 10
@@ -5553,6 +5893,18 @@ trederran_engineer:
     max_grit: 2
     corrupt_resist: 5
     side_bag_tokens: 5
+  abilities:
+    starting_skill_options:
+      excavator:
+        id: 1234
+        name: Excavator
+        section: FIRSTSKILL
+        description: ''
+      genius:
+        id: 1235
+        name: Genius
+        section: FIRSTSKILL
+        description: ''
 trederran_legionnaire:
   attributes:
     health: 10
@@ -5572,6 +5924,18 @@ trederran_legionnaire:
     max_grit: 2
     corrupt_resist: 5
     side_bag_tokens: 5
+  abilities:
+    starting_skill_options:
+      demolitions:
+        id: 1236
+        name: Demolitions
+        section: FIRSTSKILL
+        description: ''
+      black_ops:
+        id: 1237
+        name: Black Ops
+        section: FIRSTSKILL
+        description: ''
 trederran_sergeant:
   attributes:
     health: 10
@@ -5591,6 +5955,18 @@ trederran_sergeant:
     max_grit: 2
     corrupt_resist: 5
     side_bag_tokens: 5
+  abilities:
+    starting_skill_options:
+      tactical_leadership:
+        id: 1238
+        name: Tactical Leadership
+        section: FIRSTSKILL
+        description: ''
+      hack_and_slash:
+        id: 1239
+        name: Hack and Slash
+        section: FIRSTSKILL
+        description: ''
 trederran_specialist:
   attributes:
     health: 10
@@ -5610,6 +5986,18 @@ trederran_specialist:
     max_grit: 2
     corrupt_resist: 5
     side_bag_tokens: 5
+  abilities:
+    starting_skill_options:
+      master_at_arms:
+        id: 1240
+        name: Master at Arms
+        section: FIRSTSKILL
+        description: ''
+      heavy_hitter:
+        id: 1241
+        name: Heavy Hitter
+        section: FIRSTSKILL
+        description: ''
 enforcer:
   attributes:
     health: 10
@@ -5636,20 +6024,7 @@ enforcer:
         name: Mercenary
         section: CHARACTER SHEET
         description: Always roll 1 extra die when Scavenging.
-      failure_is_no_option:
-        id: 458
-        name: Failure is No Option
-        section: CHARACTER SHEET
-        description: You Recover a Grit at the start of your Activation each turn. Make Note whenever you Fail a Mission, as you must cut off one finger for your failure. Add the 5/10 Missions Failed Ability when appropriate.
-        effects:
-          max_grit: 1
-        tags:
-        - XG
     starting_skill_options:
-      5_missions_failed:
-        id: 459
-        name: 5 Missions Failed
-        section: FIRSTSKILL
       finding_a_weakness:
         id: 462
         name: Finding a Weakness
@@ -5657,12 +6032,20 @@ enforcer:
         description: Once per Tunr, use 1 Grit to double one of your Damage rolls (before any other modifiers). This Damage also ignores Armor
         tags:
         - XD
-      stern_glare:
-        id: 619
-        name: Stern Glare
+      failure_is_no_option:
+        id: 458
+        name: Failure is No Option
         section: FIRSTSKILL
+        description: You Recover a Grit at the start of your Activation each turn. Make Note whenever you Fail a Mission, as you must cut off one finger for your failure. Add the 5/10 Missions Failed Ability when appropriate.
+        effects:
+          max_grit: 1
         tags:
-        - AR
+        - XG
+      a_hard_life:
+        id: 1242
+        name: A Hard Life
+        section: FIRSTSKILL
+        description: ''
     skill_trees:
       general:
       - id: 448
@@ -5816,15 +6199,6 @@ kitsune:
         name: Quick
         section: CHARACTER SHEET
         description: Always Activates before Enemies at Initiative level and automatically passes all Escape tests.
-      pounce:
-        id: 463
-        name: Pounce
-        section: CHARACTER SHEET
-        description: You may move through other models. Your Combat Hits are +1 Damage against Enemies that have not Activated yet this turn.
-        effects:
-          move: 1
-        tags:
-        - MV
     starting_skill_options:
       trickster:
         id: 464
@@ -5839,13 +6213,15 @@ kitsune:
         name: Elemental Spirit
         section: FIRSTSKILL
         description: Mana 3 Choose one Magik Element to become a Fox guardian (Fire Fox, Wind Fox, etc). Gain the Keyword Magik and get 1 Spell of that Element you can cast using Mana. Gain +1 Mana or a new Spell of your Element on Level 2,4,6 and 8.
-      foretell:
-        id: 603
-        name: Foretell
+      pounce:
+        id: 463
+        name: Pounce
         section: FIRSTSKILL
-        description: Whenever one or more Threat cards are drawn, every Hero on your Map Tile may Recover a Grit on the D6 roll of 5+ each.
+        description: You may move through other models. Your Combat Hits are +1 Damage against Enemies that have not Activated yet this turn.
+        effects:
+          move: 1
         tags:
-        - XG
+        - MV
     skill_trees:
       general:
       - id: 450
