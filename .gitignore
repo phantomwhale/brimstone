@@ -42,3 +42,16 @@
 # Ignore CI service files.
 /.buildpacks
 /.slugignore
+
+# macOS system files
+.DS_Store
+
+# Test output files
+playwright.output
+
+# Session notes (local development notes)
+session-*.md
+
+# Reference materials and utility scripts (large files, not needed in repo)
+/reference/
+/scripts/
