@@ -100,10 +100,10 @@ class Hero < ApplicationRecord
     HeroAbilities.starting_abilities(hero_class)
   end
   
-  # Get starting skill options (choose one at character creation)
-  def starting_skill_options
+  # Get starting upgrades (choose one at character creation)
+  def starting_upgrades
     return [] unless hero_class.present?
-    HeroAbilities.starting_skill_options(hero_class)
+    HeroAbilities.starting_upgrades(hero_class)
   end
   
   # Get all skill trees for this hero's class
@@ -157,9 +157,9 @@ class Hero < ApplicationRecord
   end
   
   # Get all available abilities that haven't been selected yet
-  # Includes starting skill options and skill tree abilities
+  # Includes starting upgrades and skill tree abilities
   def available_abilities
-    all_choosable = starting_skill_options + future_abilities
+    all_choosable = starting_upgrades + future_abilities
     all_choosable.reject { |a| has_ability?(a['id']) }
   end
   
@@ -169,9 +169,9 @@ class Hero < ApplicationRecord
     
     categories = {}
     
-    # Starting skill options first
+    # Starting upgrades first
     starting_opts = available.select { |a| a['section'] == 'FIRSTSKILL' || a['section'] == 'CLAN' }
-    categories['Starting Options'] = starting_opts if starting_opts.any?
+    categories['Starting Upgrades'] = starting_opts if starting_opts.any?
     
     # Then skill tree abilities grouped by tree
     skill_trees.each do |tree_name, abilities|

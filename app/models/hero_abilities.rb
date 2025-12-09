@@ -18,11 +18,11 @@ module HeroAbilities
       abilities['starting_abilities']&.values || []
     end
 
-    def starting_skill_options(class_name)
+    def starting_upgrades(class_name)
       abilities = for_class(class_name)
       return [] unless abilities
 
-      abilities['starting_skill_options']&.values || []
+      abilities['starting_upgrades']&.values || []
     end
 
     def skill_trees(class_name)
@@ -43,7 +43,7 @@ module HeroAbilities
       # Search through all abilities
       [
         abilities['starting_abilities']&.values,
-        abilities['starting_skill_options']&.values,
+        abilities['starting_upgrades']&.values,
         abilities['skill_trees']&.values&.flatten
       ].flatten.compact.find { |a| a['id'] == ability_id }
     end

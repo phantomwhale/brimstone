@@ -353,11 +353,11 @@ RSpec.describe Hero, type: :model do
       end
     end
 
-    describe '#starting_skill_options' do
-      it 'returns starting skill options for the hero class' do
-        options = hero.starting_skill_options
+    describe '#starting_upgrades' do
+      it 'returns starting upgrades for the hero class' do
+        options = hero.starting_upgrades
         expect(options).to be_an(Array)
-        # Assassin has starting skill options
+        # Assassin has starting upgrades
         expect(options).not_to be_empty
       end
     end
