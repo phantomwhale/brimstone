@@ -17,6 +17,7 @@ Rails.application.routes.draw do
     resources :injuries, only: [:create, :destroy]
     resources :madnesses, only: [:create, :destroy]
     resources :mutations, only: [:create, :destroy]
+    resources :hero_abilities, only: [:create, :destroy]
   end
 
   # Reveal health status on /up that returns 200 if the app boots with no exceptions, otherwise 500.

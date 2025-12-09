@@ -1,0 +1,63 @@
+<%# Add Ability Form - Picker Modal %>
+<button type="button" onclick="document.getElementById('ability-modal-<%= hero.id %>').showModal()" class="btn-add-ability">
+  + Add Ability
+</button>
+
+<dialog id="ability-modal-<%= hero.id %>" class="ability-modal">
+  <div class="ability-modal-content">
+    <div class="ability-modal-header">
+      <h2 class="font-western text-xl text-gold">Add Ability</h2>
+      <button type="button" onclick="document.getElementById('ability-modal-<%= hero.id %>').close()" class="ability-modal-close">&times;</button>
+    </div>
+    
+    <div class="ability-modal-body">
+      <% if hero.hero_class.blank? %>
+        <div class="text-center text-parchment-border italic py-8">
+          No hero class selected. Choose a class to see available abilities.
+        </div>
+      <% elsif hero.available_abilities.empty? %>
+        <div class="text-center text-parchment-border italic py-8">
+          All available abilities have been acquired!
+        </div>
+      <% else %>
+        <% hero.available_abilities_by_category.each do |category, abilities| %>
+          <div class="ability-category">
+            <h3 class="ability-category-title"><%= category %></h3>
+            <div class="ability-picker-grid">
+              <% abilities.each do |ability| %>
+                <div class="ability-picker-option">
+                  <div class="ability-picker-info">
+                    <div class="ability-picker-header">
+                      <span class="ability-picker-name"><%= ability['name'] %></span>
+                      <% if ability['level'].present? %>
+                        <span class="ability-picker-level">Lvl <%= ability['level'] %></span>
+                      <% end %>
+                    </div>
+                    <% if ability['description'].present? %>
+                      <p class="ability-picker-description"><%= truncate(ability['description'], length: 120) %></p>
+                    <% end %>
+                    <% if ability['effects'].present? && ability['effects'].any? %>
+                      <div class="ability-picker-effects">
+                        <% ability['effects'].each do |attr, value| %>
+                          <span class="ability-effect-mini <%= value.to_i > 0 ? 'effect-positive' : 'effect-negative' %>">
+                            <%= attr.to_s.titleize.gsub('_', ' ') %> <%= value.to_i > 0 ? '+' : '' %><%= value %>
+                          </span>
+                        <% end %>
+                      </div>
+                    <% end %>
+                  </div>
+                  <%= button_to hero_hero_abilities_path(hero, ability_id: ability['id']), 
+                      method: :post,
+                      class: "ability-picker-add-btn",
+                      form: { data: { turbo_frame: "_top" } } do %>
+                    Add
+                  <% end %>
+                </div>
+              <% end %>
+            </div>
+          </div>
+        <% end %>
+      <% end %>
+    </div>
+  </div>
+</dialog>

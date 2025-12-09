@@ -1,0 +1,43 @@
+<div id="ability-<%= ability['id'] %>" class="ability-card">
+  <div class="ability-header">
+    <div class="ability-info">
+      <span class="ability-name"><%= ability['name'] %></span>
+      <% if ability['level'].present? %>
+        <span class="ability-level">Lvl <%= ability['level'] %></span>
+      <% end %>
+    </div>
+    <% if removable %>
+      <div class="ability-actions">
+        <%= button_to hero_hero_ability_path(hero, ability['id']), 
+            method: :delete, 
+            class: "ability-remove-btn",
+            title: "Remove ability",
+            data: { turbo_confirm: "Remove ability '#{ability['name']}'?" } do %>
+          &times;
+        <% end %>
+      </div>
+    <% end %>
+  </div>
+  
+  <% if ability['description'].present? %>
+    <p class="ability-description"><%= ability['description'] %></p>
+  <% end %>
+  
+  <% if ability['effects'].present? && ability['effects'].any? %>
+    <div class="ability-effects">
+      <% ability['effects'].each do |attr, value| %>
+        <span class="ability-effect <%= value.to_i > 0 ? 'effect-positive' : 'effect-negative' %>">
+          <%= attr.to_s.titleize.gsub('_', ' ') %> <%= value.to_i > 0 ? '+' : '' %><%= value %>
+        </span>
+      <% end %>
+    </div>
+  <% end %>
+  
+  <% if ability['tags'].present? && ability['tags'].any? %>
+    <div class="ability-tags">
+      <% ability['tags'].each do |tag| %>
+        <span class="ability-tag"><%= tag %></span>
+      <% end %>
+    </div>
+  <% end %>
+</div>

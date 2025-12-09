@@ -363,15 +363,49 @@
     </section>
   </div>
 
-  <%# Bottom Sections: Abilities %>
+  <%# Abilities Section %>
   <div class="p-6 pt-0">
-    <div class="info-box">
-      <h3 class="font-western text-lg text-wood-dark text-center border-b-2 border-parchment-border pb-2 mb-4">Abilities</h3>
-      <div class="text-sm text-parchment-border mb-2 text-center">Starting Upgrades</div>
-      <div class="bg-white/50 border border-parchment-border rounded p-3 min-h-[80px]">
-        <div class="text-sm text-parchment-border italic text-center">No abilities assigned</div>
+    <section class="abilities-section">
+      <div class="flex items-center justify-between border-b-2 border-parchment-border pb-2 mb-4">
+        <h3 class="font-western text-lg text-wood-dark">Abilities</h3>
+        <span class="font-serif text-sm text-wood-dark">
+          <%= hero.starting_abilities.count %> starting, <%= hero.acquired_abilities.count %> acquired
+        </span>
       </div>
-    </div>
+      
+      <%# Starting Abilities (always shown, not removable) %>
+      <% if hero.starting_abilities.any? %>
+        <div class="mb-4">
+          <h4 class="font-serif text-sm font-bold text-wood-dark mb-2">Starting Abilities</h4>
+          <div class="abilities-list">
+            <% hero.starting_abilities.each do |ability| %>
+              <%= render "hero_abilities/ability", ability: ability, hero: hero, removable: false %>
+            <% end %>
+          </div>
+        </div>
+      <% end %>
+      
+      <%# Acquired Abilities (user selected, removable) %>
+      <div class="mb-4">
+        <h4 class="font-serif text-sm font-bold text-wood-dark mb-2">Acquired Abilities</h4>
+        <div id="acquired-abilities-list" class="abilities-list">
+          <% if hero.acquired_abilities.any? %>
+            <% hero.acquired_abilities.each do |ability| %>
+              <%= render "hero_abilities/ability", ability: ability, hero: hero, removable: true %>
+            <% end %>
+          <% else %>
+            <div class="text-center text-parchment-border italic py-4" id="no-abilities-message">
+              No abilities acquired yet
+            </div>
+          <% end %>
+        </div>
+      </div>
+      
+      <%# Add Ability Button and Modal %>
+      <div class="mt-4">
+        <%= render "hero_abilities/form", hero: hero %>
+      </div>
+    </section>
   </div>
 
   <%# Injuries/Madness/Mutations Section %>

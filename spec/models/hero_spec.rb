@@ -335,4 +335,60 @@ RSpec.describe Hero, type: :model do
       expect { original.dup }.to raise_error(NoMethodError, /max_hit_points/)
     end
   end
+
+  describe 'abilities' do
+    let(:hero) { create(:hero, hero_class: 'assassin') }
+
+    describe '#starting_abilities' do
+      it 'returns starting abilities for the hero class' do
+        abilities = hero.starting_abilities
+        expect(abilities).to be_an(Array)
+        expect(abilities).not_to be_empty
+        expect(abilities.first).to have_key('name')
+      end
+
+      it 'returns empty array when hero_class is nil' do
+        hero.hero_class = nil
+        expect(hero.starting_abilities).to eq([])
+      end
+    end
+
+    describe '#starting_skill_options' do
+      it 'returns starting skill options for the hero class' do
+        options = hero.starting_skill_options
+        expect(options).to be_an(Array)
+        # Assassin has starting skill options
+        expect(options).not_to be_empty
+      end
+    end
+
+    describe '#skill_trees' do
+      it 'returns skill trees for the hero class' do
+        trees = hero.skill_trees
+        expect(trees).to be_a(Hash)
+        expect(trees).not_to be_empty
+      end
+    end
+
+    describe '#future_abilities' do
+      it 'returns all future abilities for the hero class' do
+        abilities = hero.future_abilities
+        expect(abilities).to be_an(Array)
+        expect(abilities).not_to be_empty
+      end
+    end
+
+    describe '#ability_by_id' do
+      it 'finds an ability by its ID' do
+        # Assassin has ability with ID 419 (Nimble)
+        ability = hero.ability_by_id(419)
+        expect(ability).not_to be_nil
+        expect(ability['name']).to eq('Nimble')
+      end
+
+      it 'returns nil for non-existent ability ID' do
+        expect(hero.ability_by_id(99999)).to be_nil
+      end
+    end
+  end
 end
