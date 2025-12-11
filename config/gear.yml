@@ -1,0 +1,2401 @@
+# Gear Cards for Shadows of Brimstone
+# Extracted from official product list spreadsheet (V22)
+# Cross-referenced with TTS module for images
+#
+# Fields:
+#   name: Display name of the item
+#   set/sets: Which expansion(s) the item comes from
+#   category: Item category (guns, melee_weapons, clothing, etc.)
+#   keywords: Original keyword tags from the spreadsheet
+#   description: Card text (TODO - needs manual entry or OCR)
+
+# === GUNS (21 items) ===
+
+arquebus:
+  name: "Arquebus"
+  set: "Forbidden Fortress"
+  category: guns
+  keywords: "Gear - Gun - Rifle"
+  # TODO: Add card description
+
+barkeeps_shotgun:
+  name: "Barkeep's Shotgun"
+  set: "Promo - Barkeep's Shotgun"
+  category: guns
+  keywords: "Gear - Gun - Shotgun"
+  # TODO: Add card description
+
+beast_hunters_rifle:
+  name: "Beast Hunter's Rifle"
+  set: "Werewolf Feral Kin"
+  category: guns
+  keywords: "Gear - Gun - Rifle"
+  # TODO: Add card description
+
+coach_gun:
+  name: "Coach Gun"
+  set: "Deluxe Depth Track"
+  category: guns
+  keywords: "Gear - Gun - Shotgun"
+  # TODO: Add card description
+
+cult_rifle:
+  name: "Cult Rifle"
+  set: "Order of the Crimson Hand"
+  category: guns
+  keywords: "Gear - Gun - Rifle - Cult"
+  # TODO: Add card description
+
+executioner_pistol:
+  name: "Executioner Pistol"
+  sets:
+    - "City of the Ancients"
+    - "City of the Ancients - Revised Edition"
+    - "Swamps of Death"
+    - "Swamps of Death - Revised Edition"
+  category: guns
+  keywords: "Gear - Gun - Pistol"
+  # TODO: Add card description
+
+fallen_gunfighters_pistol:
+  name: "Fallen Gunfighter's Pistol"
+  set: "Undead Outlaws and Undead Gunslinger"
+  category: guns
+  keywords: "Gear - Gun - Pistol"
+  # TODO: Add card description
+
+flintlock_pistol:
+  name: "Flintlock Pistol"
+  set: "Forbidden Fortress"
+  category: guns
+  keywords: "Gear - Gun - Pistol"
+  # TODO: Add card description
+
+hunting_rifle:
+  name: "Hunting Rifle"
+  sets:
+    - "City of the Ancients"
+    - "City of the Ancients - Revised Edition"
+  category: guns
+  keywords: "Gear - Gun - Rifle"
+  # TODO: Add card description
+
+long_arm_of_the_law:
+  name: "Long Arm of the Law"
+  set: "Long Arm of the Law"
+  category: guns
+  keywords: "Gear - Gun - Shotgun - Law"
+  # TODO: Add card description
+
+outlaw_pistol:
+  name: "Outlaw Pistol"
+  set: "Promo - Outlaw Pistol"
+  category: guns
+  keywords: "Gear - Gun - Pistol"
+  # TODO: Add card description
+
+pistol:
+  name: "Pistol"
+  sets:
+    - "City of the Ancients"
+    - "City of the Ancients - Revised Edition"
+    - "Swamps of Death"
+    - "Swamps of Death - Revised Edition"
+  category: guns
+  keywords: "Gear - Gun - Pistol"
+  # TODO: Add card description
+
+repeating_holdout_pistol:
+  name: "Repeating Hold-Out Pistol"
+  sets:
+    - "City of the Ancients"
+    - "City of the Ancients - Revised Edition"
+  category: guns
+  keywords: "Gear - Gun - Pistol - Light"
+  # TODO: Add card description
+
+repeating_rifle:
+  name: "Repeating Rifle"
+  sets:
+    - "Swamps of Death"
+    - "Swamps of Death - Revised Edition"
+  category: guns
+  keywords: "Gear - Gun - Rifle"
+  # TODO: Add card description
+
+sawedoff_shotgun:
+  name: "Sawed-Off Shotgun"
+  set: "Dead Man's Bounty"
+  category: guns
+  keywords: "Gear - Gun - Shotgun"
+  # TODO: Add card description
+
+scafford_pistol:
+  name: "Scafford Pistol"
+  set: "The Scafford Gang"
+  category: guns
+  keywords: "Gear - Gun - Pistol"
+  # TODO: Add card description
+
+seamans_pistol:
+  name: "Seaman's Pistol"
+  set: "Tools of Conquest"
+  category: guns
+  keywords: "Gear - Gun - Pistol"
+  # TODO: Add card description
+
+shotgun:
+  name: "Shotgun"
+  sets:
+    - "Swamps of Death"
+    - "Swamps of Death - Revised Edition"
+  category: guns
+  keywords: "Gear - Gun - Shotgun"
+  # TODO: Add card description
+
+the_grave_digger:
+  name: "The Grave Digger"
+  set: "Ghosts of the Damned"
+  category: guns
+  keywords: "Gear - Gun - Shotgun"
+  # TODO: Add card description
+
+trusty_pistol:
+  name: "Trusty Pistol"
+  sets:
+    - "City of the Ancients"
+    - "City of the Ancients - Revised Edition"
+    - "Revised Edition - Upgrade Kit (CotA & SoD)"
+  category: guns
+  keywords: "Gear - Gun - Pistol"
+  # TODO: Add card description
+
+vampire_hunters_shotgun:
+  name: "Vampire Hunter's Shotgun"
+  set: "Feral Vampires"
+  category: guns
+  keywords: "Gear - Gun - Shotgun - Holy"
+  # TODO: Add card description
+
+# === MELEE WEAPONS (33 items) ===
+
+advisors_fan:
+  name: "Advisor's Fan"
+  set: "Court of the Fallen Shogun"
+  category: melee_weapons
+  keywords: "Gear - Fan"
+  # TODO: Add card description
+
+axe:
+  name: "Axe"
+  sets:
+    - "City of the Ancients - Revised Edition"
+    - "Swamps of Death"
+    - "Swamps of Death - Revised Edition"
+  category: melee_weapons
+  keywords: "Gear - Hand Weapon"
+  # TODO: Add card description
+
+bandit_sword:
+  name: "Bandit Sword"
+  set: "Promo - Bandit Sword"
+  category: melee_weapons
+  keywords: "Gear - Hand Weapon - Blade"
+  # TODO: Add card description
+
+cavalry_sabre:
+  name: "Cavalry Sabre"
+  sets:
+    - "Revised Edition - Upgrade Kit (CotA & SoD)"
+    - "Swamps of Death"
+    - "Swamps of Death - Revised Edition"
+  category: melee_weapons
+  keywords: "Gear - Hand Weapon - Blade"
+  # TODO: Add card description
+
+elegant_fan:
+  name: "Elegant Fan"
+  set: "Forbidden Fortress"
+  category: melee_weapons
+  keywords: "Gear - Hand Weapon - Fan"
+  # TODO: Add card description
+
+forge_hammer:
+  name: "Forge Hammer"
+  set: "Promo - Forge Hammer"
+  category: melee_weapons
+  keywords: "Gear - Hand Weapon - Forge"
+  # TODO: Add card description
+
+forgesmiths_hammer:
+  name: "Forgesmith's Hammer"
+  set: "Allies of the Old West"
+  category: melee_weapons
+  keywords: "Gear - Hand Weapon"
+  # TODO: Add card description
+
+golden_plume:
+  name: "Golden Plume"
+  set: "Promo - Golden Plume"
+  category: melee_weapons
+  keywords: "Gear - Hand Weapon - Upgrade"
+  # TODO: Add card description
+
+halberd:
+  name: "Halberd"
+  set: "Valley of the Serpent Kings"
+  category: melee_weapons
+  keywords: "Gear - Hand Weapon"
+  # TODO: Add card description
+
+hunting_axe:
+  name: "Hunting Axe"
+  set: "Raiding Gear"
+  category: melee_weapons
+  keywords: "Gear - Hand Weapon"
+  # TODO: Add card description
+
+hunting_knife:
+  name: "Hunting Knife"
+  sets:
+    - "City of the Ancients"
+    - "City of the Ancients - Revised Edition"
+    - "Revised Edition - Upgrade Kit (CotA & SoD)"
+    - "Swamps of Death"
+    - "Swamps of Death - Revised Edition"
+  category: melee_weapons
+  keywords: "Gear - Hand Weapon - Blade"
+  # TODO: Add card description
+
+iron_cross:
+  name: "Iron Cross"
+  sets:
+    - "Swamps of Death"
+    - "Swamps of Death - Revised Edition"
+  category: melee_weapons
+  keywords: "Gear - Hand Weapon - Holy"
+  # TODO: Add card description
+
+jailors_pike:
+  name: "Jailor's Pike"
+  set: "Stone Portals"
+  category: melee_weapons
+  keywords: "Gear - Hand Weapon"
+  # TODO: Add card description
+
+jingama:
+  name: "Jingama"
+  set: "Forbidden Fortress"
+  category: melee_weapons
+  keywords: "Gear - Hand Weapon"
+  # TODO: Add card description
+
+kasurigama:
+  name: "Kasurigama"
+  set: "Shadow Clan Ninja"
+  category: melee_weapons
+  keywords: "Gear - Hand Weapon"
+  # TODO: Add card description
+
+katana:
+  name: "Katana"
+  set: "Forbidden Fortress"
+  category: melee_weapons
+  keywords: "Gear - Hand Weapon - Blade"
+  # TODO: Add card description
+
+knuckle_dusters:
+  name: "Knuckle Dusters"
+  sets:
+    - "City of the Ancients"
+    - "City of the Ancients - Revised Edition"
+  category: melee_weapons
+  keywords: "Gear - Hand Weapon"
+  # TODO: Add card description
+
+mercenarys_rapier:
+  name: "Mercenary's Rapier"
+  set: "Tools of Conquest"
+  category: melee_weapons
+  keywords: "Gear - Hand Weapon - Blade"
+  # TODO: Add card description
+
+naginata:
+  name: "Naginata"
+  set: "Forbidden Fortress"
+  category: melee_weapons
+  keywords: "Gear - Hand Weapon - Blade"
+  # TODO: Add card description
+
+nunchaku:
+  name: "Nunchaku"
+  set: "Gateways into Madness"
+  category: melee_weapons
+  keywords: "Gear - Hand Weapon"
+  # TODO: Add card description
+
+oathbreakers_axe:
+  name: "Oathbreaker's Axe"
+  set: "Gates of Valhalla"
+  category: melee_weapons
+  keywords: "Gear - Hand Weapon - Cursed"
+  # TODO: Add card description
+
+pick_axe:
+  name: "Pick Axe"
+  sets:
+    - "City of the Ancients"
+    - "City of the Ancients - Revised Edition"
+    - "Revised Edition - Upgrade Kit (CotA & SoD)"
+    - "Swamps of Death"
+    - "Swamps of Death - Revised Edition"
+  category: melee_weapons
+  keywords: "Gear - Hand Weapon"
+  # TODO: Add card description
+
+poisoned_dagger:
+  name: "Poisoned Dagger"
+  set: "Order of the Crimson Hand"
+  category: melee_weapons
+  keywords: "Gear - Hand Weapon - Blade - Poison"
+  # TODO: Add card description
+
+spanish_dagger:
+  name: "Spanish Dagger"
+  set: "Tools of Conquest"
+  category: melee_weapons
+  keywords: "Gear - Hand Weapon - Blade"
+  # TODO: Add card description
+
+splintered_spear:
+  name: "Splintered Spear"
+  set: "Forest of the Dead"
+  category: melee_weapons
+  keywords: "Gear - Hand Weapon"
+  # TODO: Add card description
+
+straight_razor:
+  name: "Straight Razor"
+  sets:
+    - "City of the Ancients"
+    - "City of the Ancients - Revised Edition"
+  category: melee_weapons
+  keywords: "Gear - Hand Weapon - Blade"
+  # TODO: Add card description
+
+sword_cane:
+  name: "Sword Cane"
+  set: "Promo - Sword Cane"
+  category: melee_weapons
+  keywords: "Gear - Hand Weapon - Blade"
+  # TODO: Add card description
+
+sword_of_defiance:
+  name: "Sword of Defiance"
+  set: "Temple of Shadows"
+  category: melee_weapons
+  keywords: "Gear - Hand Weapon - Blade"
+  # TODO: Add card description
+
+tonfa:
+  name: "Tonfa"
+  set: "Shadow Clan Ninja"
+  category: melee_weapons
+  keywords: "Gear - Hand Weapon"
+  # TODO: Add card description
+
+trusty_axe:
+  name: "Trusty Axe"
+  sets:
+    - "City of the Ancients"
+    - "City of the Ancients - Revised Edition"
+  category: melee_weapons
+  keywords: "Gear - Hand Weapon"
+  # TODO: Add card description
+
+vicious_axe:
+  name: "Vicious Axe"
+  sets:
+    - "Swamps of Death"
+    - "Swamps of Death - Revised Edition"
+  category: melee_weapons
+  keywords: "Gear - Hand Weapon"
+  # TODO: Add card description
+
+warriors_blade:
+  name: "Warrior's Blade"
+  set: "Raiding Gear"
+  category: melee_weapons
+  keywords: "Gear - Hand Weapon - Blade"
+  # TODO: Add card description
+
+warriors_spear:
+  name: "Warrior's Spear"
+  set: "Gates of Valhalla"
+  category: melee_weapons
+  keywords: "Gear - Hand Weapon - Spear"
+  # TODO: Add card description
+
+# === AMMUNITION (2 items) ===
+
+burning_shot:
+  name: "Burning Shot"
+  set: "Onmorake Carrion Phoenix and Scourge Dead"
+  category: ammunition
+  keywords: "Gear - Ammo - Fire"
+  # TODO: Add card description
+
+fire_arrows:
+  name: "Fire Arrows"
+  set: "Gates of Valhalla"
+  category: ammunition
+  keywords: "Gear - Ammo - Fire"
+  # TODO: Add card description
+
+# === ARMOR (5 items) ===
+
+buckler:
+  name: "Buckler"
+  set: "Valley of the Serpent Kings"
+  category: armor
+  keywords: "Gear - Shield"
+  # TODO: Add card description
+
+cracked_shield:
+  name: "Cracked Shield"
+  set: "Into the Wild"
+  category: armor
+  keywords: "Gear - Shield"
+  # TODO: Add card description
+
+longboat_shield:
+  name: "Longboat Shield"
+  set: "Raiding Gear"
+  category: armor
+  keywords: "Gear - Shield"
+  # TODO: Add card description
+
+painted_shield:
+  name: "Painted Shield"
+  set: "Promo - Painted Shield"
+  category: armor
+  keywords: "Gear - Shield"
+  # TODO: Add card description
+
+warriors_shield:
+  name: "Warrior's Shield"
+  set: "Raiding Gear"
+  category: armor
+  keywords: "Gear - Shield"
+  # TODO: Add card description
+
+# === CLOTHING (65 items) ===
+
+akuma_mask:
+  name: "Akuma Mask"
+  set: "Forbidden Fortress"
+  category: clothing
+  keywords: "Gear - Clothing - Face - Mask"
+  # TODO: Add card description
+
+armored_gloves:
+  name: "Armored Gloves"
+  set: "Tools of Conquest"
+  category: clothing
+  keywords: "Gear - Clothing - Gloves"
+  # TODO: Add card description
+
+badlands_adventure_gear:
+  name: "Badlands Adventure Gear"
+  set: "Badlands Expedition"
+  category: clothing
+  keywords: "Gear - Clothing - Coat"
+  # TODO: Add card description
+
+bandana:
+  name: "Bandana"
+  sets:
+    - "Dead Man's Bounty"
+    - "Promo - Bandana"
+  category: clothing
+  keywords: "Gear - Clothing - Face"
+  # TODO: Add card description
+
+boot_spurs:
+  name: "Boot Spurs"
+  set: "Deluxe Depth Track"
+  category: clothing
+  keywords: "Gear - Clothing - Spurs"
+  # TODO: Add card description
+
+chain_helm:
+  name: "Chain Helm"
+  set: "Gates of Valhalla"
+  category: clothing
+  keywords: "Gear - Clothing - Hat"
+  # TODO: Add card description
+
+cracked_helmet:
+  name: "Cracked Helmet"
+  set: "Forest of the Dead"
+  category: clothing
+  keywords: "Gear - Clothing - Hat"
+  # TODO: Add card description
+
+crimson_hand_mask:
+  name: "Crimson Hand Mask"
+  set: "Order of the Crimson Hand"
+  category: clothing
+  keywords: "Gear - Clothing - Face - Cult"
+  # TODO: Add card description
+
+crimson_hand_robes:
+  name: "Crimson Hand Robes"
+  set: "Order of the Crimson Hand"
+  category: clothing
+  keywords: "Gear - Clothing - Shoulders - Cult"
+  # TODO: Add card description
+
+dead_mans_boots:
+  name: "Dead Man's Boots"
+  set: "Dead Man's Bounty"
+  category: clothing
+  keywords: "Gear - Clothing - Boots"
+  # TODO: Add card description
+
+dead_mans_buckle:
+  name: "Dead Man's Buckle"
+  set: "Dead Man's Bounty"
+  category: clothing
+  keywords: "Gear - Clothing - Belt"
+  # TODO: Add card description
+
+dead_mans_coat:
+  name: "Dead Man's Coat"
+  set: "Allies of the Old West"
+  category: clothing
+  keywords: "Gear - Clothing - Coat"
+  # TODO: Add card description
+
+dead_mans_poncho:
+  name: "Dead Man's Poncho"
+  set: "Undead Outlaws and Undead Gunslinger"
+  category: clothing
+  keywords: "Gear - Clothing - Shoulders"
+  # TODO: Add card description
+
+dead_mans_vest:
+  name: "Dead Man's Vest"
+  set: "Dead Man's Bounty"
+  category: clothing
+  keywords: "Gear - Clothing - Torso"
+  # TODO: Add card description
+
+defenders_hat:
+  name: "Defender's Hat"
+  set: "The Lost Army"
+  category: clothing
+  keywords: "Gear - Clothing - Hat"
+  # TODO: Add card description
+
+dragon_helmet:
+  name: "Dragon Helmet"
+  set: "Forbidden Fortress"
+  category: clothing
+  keywords: "Gear - Clothing - Hat"
+  # TODO: Add card description
+
+dusty_poncho:
+  name: "Dusty Poncho"
+  sets:
+    - "City of the Ancients"
+    - "City of the Ancients - Revised Edition"
+  category: clothing
+  keywords: "Gear - Clothing - Shoulders"
+  # TODO: Add card description
+
+elegant_shoulders:
+  name: "Elegant Shoulders"
+  set: "Tools of Conquest"
+  category: clothing
+  keywords: "Gear - Clothing - Shoulders"
+  # TODO: Add card description
+
+elegant_trousers:
+  name: "Elegant Trousers"
+  set: "Tools of Conquest"
+  category: clothing
+  keywords: "Gear - Clothing - Pants"
+  # TODO: Add card description
+
+expedition_boots:
+  name: "Expedition Boots"
+  set: "Badlands Expedition"
+  category: clothing
+  keywords: "Gear - Clothing - Boots"
+  # TODO: Add card description
+
+explorers_boots:
+  name: "Explorer's Boots"
+  set: "Valley of the Serpent Kings"
+  category: clothing
+  keywords: "Gear - Clothing - Boots"
+  # TODO: Add card description
+
+fallen_banner:
+  name: "Fallen Banner"
+  set: "Forest of the Dead"
+  category: clothing
+  keywords: "Gear - Clothing - Banner"
+  # TODO: Add card description
+
+followers_banner:
+  name: "Follower's Banner"
+  set: "Feudal Japan Allies"
+  category: clothing
+  keywords: "Gear - Clothing - Banner"
+  # TODO: Add card description
+
+followers_hat:
+  name: "Follower's Hat"
+  set: "Allies of the Old West"
+  category: clothing
+  keywords: "Gear - Clothing - Hat"
+  # TODO: Add card description
+
+fur_cloak:
+  name: "Fur Cloak"
+  set: "Gates of Valhalla"
+  category: clothing
+  keywords: "Gear - Clothing - Shoulders"
+  # TODO: Add card description
+
+gentlemans_vest:
+  name: "Gentleman's Vest"
+  set: "Promo - Gentleman's Vest"
+  category: clothing
+  keywords: "Gear - Clothing - Torso"
+  # TODO: Add card description
+
+gorget:
+  name: "Gorget"
+  set: "Tools of Conquest"
+  category: clothing
+  keywords: "Gear - Clothing - Collar"
+  # TODO: Add card description
+
+gravediggers_boots:
+  name: "Gravedigger's Boots"
+  set: "Promo - Gravedigger's Boots"
+  category: clothing
+  keywords: "Gear - Clothing - Boots"
+  # TODO: Add card description
+
+greaves:
+  name: "Greaves"
+  set: "Tools of Conquest"
+  category: clothing
+  keywords: "Gear - Clothing - Boots"
+  # TODO: Add card description
+
+heros_kimono:
+  name: "Hero’s Kimono"
+  set: "Forbidden Fortress"
+  category: clothing
+  keywords: "Gear - Clothing - Coat - Pants"
+  # TODO: Add card description
+
+high_court_robes:
+  name: "High Court Robes"
+  set: "Court of the Fallen Shogun"
+  category: clothing
+  keywords: "Gear - Clothing - Torso - Pants"
+  # TODO: Add card description
+
+hunting_boots:
+  name: "Hunting Boots"
+  set: "Raiding Gear"
+  category: clothing
+  keywords: "Gear - Clothing - Boots"
+  # TODO: Add card description
+
+iron_helm:
+  name: "Iron Helm"
+  set: "Raiding Gear"
+  category: clothing
+  keywords: "Gear - Clothing - Hat"
+  # TODO: Add card description
+
+kataginu:
+  name: "Kataginu"
+  set: "Temple of Shadows"
+  category: clothing
+  keywords: "Gear - Clothing - Coat - Shoulders"
+  # TODO: Add card description
+
+ladys_fancy_corset:
+  name: "Lady's Fancy Corset"
+  set: "Promo - Lady's Fancy Corset"
+  category: clothing
+  keywords: "Gear - Clothing - Torso"
+  # TODO: Add card description
+
+leather_bracers:
+  name: "Leather Bracers"
+  set: "Gates of Valhalla"
+  category: clothing
+  keywords: "Gear - Clothing - Arms"
+  # TODO: Add card description
+
+leg_armor:
+  name: "Leg Armor"
+  set: "Valley of the Serpent Kings"
+  category: clothing
+  keywords: "Gear - Clothing - Pants"
+  # TODO: Add card description
+
+lucky_hat:
+  name: "Lucky Hat"
+  sets:
+    - "Swamps of Death"
+    - "Swamps of Death - Revised Edition"
+  category: clothing
+  keywords: "Gear - Clothing - Hat"
+  # TODO: Add card description
+
+neck_ruff:
+  name: "Neck Ruff"
+  set: "Valley of the Serpent Kings"
+  category: clothing
+  keywords: "Gear - Clothing - Collar"
+  # TODO: Add card description
+
+norse_travelers_pants:
+  name: "Norse Traveler's Pants"
+  set: "Frozen Gates"
+  category: clothing
+  keywords: "Gear - Clothing - Pants"
+  # TODO: Add card description
+
+outlaw_armor:
+  name: "Outlaw Armor"
+  set: "Doorways into Darkness"
+  category: clothing
+  keywords: "Gear - Clothing - Torso - Face"
+  # TODO: Add card description
+
+outlaws_gun_belt:
+  name: "Outlaw's Gun Belt"
+  set: "Dead Man's Bounty"
+  category: clothing
+  keywords: "Gear - Clothing - Belt"
+  # TODO: Add card description
+
+padded_jacket:
+  name: "Padded Jacket"
+  set: "Valley of the Serpent Kings"
+  category: clothing
+  keywords: "Gear - Clothing - Coat"
+  # TODO: Add card description
+
+padded_trousers:
+  name: "Padded Trousers"
+  set: "Tools of Conquest"
+  category: clothing
+  keywords: "Gear - Clothing - Pants"
+  # TODO: Add card description
+
+plague_mask:
+  name: "Plague Mask"
+  set: "Onmorake Carrion Phoenix and Scourge Dead"
+  category: clothing
+  keywords: "Gear - Clothing - Face"
+  # TODO: Add card description
+
+raiders_belt:
+  name: "Raider's Belt"
+  set: "Raiding Gear"
+  category: clothing
+  keywords: "Gear - Clothing - Belt"
+  # TODO: Add card description
+
+rawhide_chaps:
+  name: "Rawhide Chaps"
+  sets:
+    - "Swamps of Death"
+    - "Swamps of Death - Revised Edition"
+  category: clothing
+  keywords: "Gear - Clothing - Pants"
+  # TODO: Add card description
+
+red_sash:
+  name: "Red Sash"
+  set: "Ghosts of the Damned"
+  category: clothing
+  keywords: "Gear - Clothing - Belt"
+  # TODO: Add card description
+
+regal_cape:
+  name: "Regal Cape"
+  set: "Promo - Regal Cape"
+  category: clothing
+  keywords: "Gear - Clothing - Shoulders"
+  # TODO: Add card description
+
+rusted_helm:
+  name: "Rusted Helm"
+  set: "Into the Wild"
+  category: clothing
+  keywords: "Gear - Clothing - Hat"
+  # TODO: Add card description
+
+scafford_bandana:
+  name: "Scafford Bandana"
+  set: "The Scafford Gang"
+  category: clothing
+  keywords: "Gear - Clothing - Face"
+  # TODO: Add card description
+
+scafford_buckle:
+  name: "Scafford Buckle"
+  set: "The Scafford Gang"
+  category: clothing
+  keywords: "Gear - Clothing - Belt"
+  # TODO: Add card description
+
+scafford_hat:
+  name: "Scafford Hat"
+  set: "The Scafford Gang"
+  category: clothing
+  keywords: "Gear - Clothing - Hat"
+  # TODO: Add card description
+
+shoulder_armor:
+  name: "Shoulder Armor"
+  set: "Forbidden Fortress"
+  category: clothing
+  keywords: "Gear - Clothing - Shoulders"
+  # TODO: Add card description
+
+silver_buckle:
+  name: "Silver Buckle"
+  sets:
+    - "City of the Ancients"
+    - "City of the Ancients - Revised Edition"
+  category: clothing
+  keywords: "Gear - Clothing - Belt"
+  # TODO: Add card description
+
+soldiers_belt:
+  name: "Soldier's Belt"
+  set: "Tools of Conquest"
+  category: clothing
+  keywords: "Gear - Clothing - Belt"
+  # TODO: Add card description
+
+spanish_cape:
+  name: "Spanish Cape"
+  set: "Valley of the Serpent Kings"
+  category: clothing
+  keywords: "Gear - Clothing - Shoulders"
+  # TODO: Add card description
+
+straw_hat:
+  name: "Straw Hat"
+  set: "Forbidden Fortress"
+  category: clothing
+  keywords: "Gear - Clothing - Hat"
+  # TODO: Add card description
+
+tattered_duster:
+  name: "Tattered Duster"
+  set: "Undead Outlaws and Undead Gunslinger"
+  category: clothing
+  keywords: "Gear - Clothing - Coat"
+  # TODO: Add card description
+
+tattered_kimono:
+  name: "Tattered Kimono"
+  set: "Forest of the Dead"
+  category: clothing
+  keywords: "Gear - Clothing - Coat - Pants"
+  # TODO: Add card description
+
+tekkokagi_claws:
+  name: "Tekko-Kagi Claws"
+  set: "Temple of Shadows"
+  category: clothing
+  keywords: "Gear - Clothing - Gloves"
+  # TODO: Add card description
+
+traveling_boots:
+  name: "Traveling Boots"
+  set: "Doorways into Darkness"
+  category: clothing
+  keywords: "Gear - Clothing - Boots"
+  # TODO: Add card description
+
+viking_pants:
+  name: "Viking Pants"
+  set: "Raiding Gear"
+  category: clothing
+  keywords: "Gear - Clothing - Pants"
+  # TODO: Add card description
+
+well_worn_belt:
+  name: "Well Worn Belt"
+  set: "Promo - Well Worn Belt"
+  category: clothing
+  keywords: "Gear - Clothing - Belt"
+  # TODO: Add card description
+
+wrapped_leggings:
+  name: "Wrapped Leggings"
+  set: "Gates of Valhalla"
+  category: clothing
+  keywords: "Gear - Clothing - Pants"
+  # TODO: Add card description
+
+# === ACCESSORIES (17 items) ===
+
+cursed_coin:
+  name: "Cursed Coin"
+  set: "Undead Outlaws and Undead Gunslinger"
+  category: accessories
+  keywords: "Gear - Charm - Curse"
+  # TODO: Add card description
+
+dark_stone_bracelet:
+  name: "Dark Stone Bracelet"
+  set: "Promo - Dark Stone Bracelet"
+  category: accessories
+  keywords: "Gear - Charm"
+  # TODO: Add card description
+
+dead_mans_cards:
+  name: "Dead Man's Cards"
+  set: "Promo - Dead Man's Cards"
+  category: accessories
+  keywords: "Gear - Charm - Cursed"
+  # TODO: Add card description
+
+deadeyes_gunbelt:
+  name: "Deadeye's Gunbelt"
+  set: "Promo - Deadeye's Gunbelt"
+  category: accessories
+  keywords: "Gear - Charm - Clothing - Belt"
+  # TODO: Add card description
+
+elegant_top_hat:
+  name: "Elegant Top Hat"
+  sets:
+    - "Promo - Elegant Top Hat"
+    - "Promo Special - Elegant Top Hat"
+  category: accessories
+  keywords: "Gear - Charm - Clothing - Hat"
+  # TODO: Add card description
+
+elegant_veil:
+  name: "Elegant Veil"
+  sets:
+    - "Promo - Elegant Veil"
+    - "Promo Special - Elegant Veil"
+  category: accessories
+  keywords: "Gear - Charm - Clothing - Face"
+  # TODO: Add card description
+
+fashionable_top_hat:
+  name: "Fashionable Top Hat"
+  set: "Promo - Fashionable Top Hat"
+  category: accessories
+  keywords: "Gear - Charm - Clothing - Hat"
+  # TODO: Add card description
+
+garland:
+  name: "Garland"
+  set: "Feral Vampires"
+  category: accessories
+  keywords: "Gear - Charm - Herbs"
+  # TODO: Add card description
+
+holy_charm:
+  name: "Holy Charm"
+  set: "Ghosts of the Damned"
+  category: accessories
+  keywords: "Gear - Charm - Holy"
+  # TODO: Add card description
+
+honorable_frog:
+  name: "Honorable Frog"
+  set: "Promo - Honorable Frog"
+  category: accessories
+  keywords: "Gear - Charm - Frog"
+  # TODO: Add card description
+
+jack_of_hearts:
+  name: "Jack of Hearts"
+  set: "Dead Man's Bounty"
+  category: accessories
+  keywords: "Gear - Charm"
+  # TODO: Add card description
+
+lucky_bowler:
+  name: "Lucky Bowler"
+  set: "Promo - Lucky Bowler"
+  category: accessories
+  keywords: "Gear - Charm - Clothing - Hat"
+  # TODO: Add card description
+
+prospectors_hat:
+  name: "Prospector's Hat"
+  set: "Promo - Prospector's Hat"
+  category: accessories
+  keywords: "Gear - Charm - Clothing - Hat"
+  # TODO: Add card description
+
+saga_stone:
+  name: "Saga Stone"
+  set: "Raiding Gear"
+  category: accessories
+  keywords: "Gear - Charm"
+  # TODO: Add card description
+
+seafaring_talisman:
+  name: "Seafaring Talisman"
+  set: "Gates of Valhalla"
+  category: accessories
+  keywords: "Gear - Charm"
+  # TODO: Add card description
+
+wolfsbane:
+  name: "Wolfsbane"
+  set: "Werewolf Feral Kin"
+  category: accessories
+  keywords: "Gear - Charm - Plant"
+  # TODO: Add card description
+
+yamabushi_charm:
+  name: "Yamabushi Charm"
+  set: "Temple of Shadows"
+  category: accessories
+  keywords: "Gear - Charm - Holy"
+  # TODO: Add card description
+
+# === CONSUMABLES (9 items) ===
+
+bandages:
+  name: "Bandages"
+  sets:
+    - "City of the Ancients"
+    - "City of the Ancients - Revised Edition"
+    - "Forbidden Fortress"
+    - "Swamps of Death"
+    - "Swamps of Death - Revised Edition"
+  category: consumables
+  keywords: "Gear - Bandages - Tokens"
+  # TODO: Add card description
+
+cigar:
+  name: "Cigar"
+  sets:
+    - "City of the Ancients"
+    - "City of the Ancients - Revised Edition"
+    - "Revised Edition - Upgrade Kit (CotA & SoD)"
+  category: consumables
+  keywords: "Gear - Fire"
+  # TODO: Add card description
+
+exotic_herbs:
+  name: "Exotic Herbs"
+  sets:
+    - "Feudal Village"
+    - "Frontier Town"
+  category: consumables
+  keywords: "Gear - Herbs - Tokens"
+  # TODO: Add card description
+
+far_eastern_potion:
+  name: "Far Eastern Potion"
+  set: "Frontier Town"
+  category: consumables
+  keywords: "Gear - Potion - Tokens"
+  # TODO: Add card description
+
+flash_powder:
+  name: "Flash Powder"
+  sets:
+    - "City of the Ancients"
+    - "City of the Ancients - Revised Edition"
+    - "Swamps of Death"
+    - "Swamps of Death - Revised Edition"
+  category: consumables
+  keywords: "Gear - Flash - Tokens"
+  # TODO: Add card description
+
+lantern_oil:
+  name: "Lantern Oil"
+  sets:
+    - "Feudal Village"
+    - "Frontier Town"
+  category: consumables
+  keywords: "Gear - Oil - Tokens"
+  # TODO: Add card description
+
+matches:
+  name: "Matches"
+  sets:
+    - "City of the Ancients"
+    - "City of the Ancients - Revised Edition"
+    - "Revised Edition - Upgrade Kit (CotA & SoD)"
+    - "Swamps of Death"
+  category: consumables
+  keywords: "Gear - Fire"
+  # TODO: Add card description
+
+potion:
+  name: "Potion"
+  set: "Forbidden Fortress"
+  category: consumables
+  keywords: "Gear - Potion - Tokens"
+  # TODO: Add card description
+
+sake:
+  name: "Sake"
+  set: "Forbidden Fortress"
+  category: consumables
+  keywords: "Gear - Tokens - Sake"
+  # TODO: Add card description
+
+# === EXPLOSIVES (5 items) ===
+
+bomb:
+  name: "Bomb"
+  set: "Forbidden Fortress"
+  category: explosives
+  keywords: "Gear - Explosive - Tokens"
+  # TODO: Add card description
+
+bombs:
+  name: "Bombs"
+  set: "Valley of the Serpent Kings"
+  category: explosives
+  keywords: "Gear - Explosive - Tokens"
+  # TODO: Add card description
+
+dynamite:
+  name: "Dynamite"
+  sets:
+    - "City of the Ancients"
+    - "City of the Ancients - Revised Edition"
+    - "Swamps of Death"
+    - "Swamps of Death - Revised Edition"
+  category: explosives
+  keywords: "Gear - Explosive - Tokens"
+  # TODO: Add card description
+
+gunpowder_keg:
+  name: "Gunpowder Keg"
+  set: "Doorways into Darkness"
+  category: explosives
+  keywords: "Gear - Explosive"
+  # TODO: Add card description
+
+keg_of_dynamite:
+  name: "Keg of Dynamite"
+  set: "Promo - Keg of Dynamite"
+  category: explosives
+  keywords: "Gear - Explosive"
+  # TODO: Add card description
+
+# === EQUIPMENT (32 items) ===
+
+animal_hides:
+  name: "Animal Hides"
+  set: "Gates of Valhalla"
+  category: equipment
+  keywords: "Gear - Supplies - Camp"
+  # TODO: Add card description
+
+army_tent:
+  name: "Army Tent"
+  set: "The Lost Army"
+  category: equipment
+  keywords: "Gear - Survival - Military"
+  # TODO: Add card description
+
+blessed_torch:
+  name: "Blessed Torch"
+  set: "Promo - Blessed Torch"
+  category: equipment
+  keywords: "Gear - Light Source - Holy"
+  # TODO: Add card description
+
+bone_bag:
+  name: "Bone Bag"
+  set: "Forest of the Dead"
+  category: equipment
+  keywords: "Gear - Container"
+  # TODO: Add card description
+
+bugle:
+  name: "Bugle"
+  set: "The Lost Army"
+  category: equipment
+  keywords: "Gear - Music - Military"
+  # TODO: Add card description
+
+canteen:
+  name: "Canteen"
+  set: "Dead Man's Bounty"
+  category: equipment
+  keywords: "Gear - Container"
+  # TODO: Add card description
+
+critter_trap:
+  name: "Critter Trap"
+  set: "Promo - Critter Trap"
+  category: equipment
+  keywords: "Gear - Container"
+  # TODO: Add card description
+
+dead_mans_dice:
+  name: "Dead Man's Dice"
+  set: "Dead Man's Bounty"
+  category: equipment
+  keywords: "Gear - Dice - Charm"
+  # TODO: Add card description
+
+dungeon_lantern:
+  name: "Dungeon Lantern"
+  set: "Stone Portals"
+  category: equipment
+  keywords: "Gear - Light Source - Fire"
+  # TODO: Add card description
+
+explorers_lantern:
+  name: "Explorer's Lantern"
+  set: "Doorways into Darkness"
+  category: equipment
+  keywords: "Gear - Light Source - Fire"
+  # TODO: Add card description
+
+explorers_map:
+  name: "Explorer's Map"
+  set: "Valley of the Serpent Kings"
+  category: equipment
+  keywords: "Gear - Map"
+  # TODO: Add card description
+
+flag_of_conquest:
+  name: "Flag of Conquest"
+  set: "Tools of Conquest"
+  category: equipment
+  keywords: "Gear - Flag"
+  # TODO: Add card description
+
+flag_of_the_lion:
+  name: "Flag of the Lion"
+  set: "Cities of Gold"
+  category: equipment
+  keywords: "Gear - Flag"
+  # TODO: Add card description
+
+fortress_lantern:
+  name: "Fortress Lantern"
+  set: "Gateways into Madness"
+  category: equipment
+  keywords: "Gear - Light Source - Fire"
+  # TODO: Add card description
+
+grappling_hook:
+  name: "Grappling Hook"
+  set: "Forbidden Fortress"
+  category: equipment
+  keywords: "Gear - Rope"
+  # TODO: Add card description
+
+journal_pages:
+  name: "Journal Pages"
+  sets:
+    - "City of the Ancients"
+    - "City of the Ancients - Revised Edition"
+    - "Revised Edition - Upgrade Kit (CotA & SoD)"
+    - "Swamps of Death"
+    - "Swamps of Death - Revised Edition"
+  category: equipment
+  keywords: "Gear - Journal"
+  # TODO: Add card description
+
+local_map:
+  name: "Local Map"
+  set: "Cities of Gold"
+  category: equipment
+  keywords: "Gear - Map"
+  # TODO: Add card description
+
+lost_explorers_canteen:
+  name: "Lost Explorer's Canteen"
+  set: "Promo - Lost Explorer's Canteen"
+  category: equipment
+  keywords: "Gear - Container - Lost"
+  # TODO: Add card description
+
+map_to_curlys_gold:
+  name: "Map to Curly's Gold"
+  set: "Promo - Map to Curly's Gold"
+  category: equipment
+  keywords: "Gear - Map - Legendary"
+  # TODO: Add card description
+
+military_drum:
+  name: "Military Drum"
+  set: "The Lost Army"
+  category: equipment
+  keywords: "Gear - Music - Military"
+  # TODO: Add card description
+
+mining_lantern:
+  name: "Mining Lantern"
+  set: "Dead Man's Bounty"
+  category: equipment
+  keywords: "Gear - Light Source - Fire"
+  # TODO: Add card description
+
+mutants_satchel:
+  name: "Mutant's Satchel"
+  set: "The Scafford Gang # 2"
+  category: equipment
+  keywords: "Gear - Container"
+  # TODO: Add card description
+
+old_map:
+  name: "Old Map"
+  sets:
+    - "Swamps of Death"
+    - "Swamps of Death - Revised Edition"
+  category: equipment
+  keywords: "Gear - Map"
+  # TODO: Add card description
+
+rope:
+  name: "Rope"
+  sets:
+    - "Swamps of Death"
+    - "Swamps of Death - Revised Edition"
+  category: equipment
+  keywords: "Gear - Rope"
+  # TODO: Add card description
+
+rusty_mouth_harp:
+  name: "Rusty Mouth Harp"
+  set: "Promo - Rusty Mouth Harp"
+  category: equipment
+  keywords: "Gear - Music"
+  # TODO: Add card description
+
+satchel_of_exploration:
+  name: "Satchel of Exploration"
+  set: "Cities of Gold"
+  category: equipment
+  keywords: "Gear - Container"
+  # TODO: Add card description
+
+steel_lock_box:
+  name: "Steel Lock Box"
+  set: "Promo - Steel Lock Box"
+  category: equipment
+  keywords: "Gear - Container"
+  # TODO: Add card description
+
+tansu_chest:
+  name: "Tansu Chest"
+  set: "Forbidden Fortress"
+  category: equipment
+  keywords: "Gear - Container"
+  # TODO: Add card description
+
+tomb_chest:
+  name: "Tomb Chest"
+  set: "Promo - Tomb Chest"
+  category: equipment
+  keywords: "Gear - Container"
+  # TODO: Add card description
+
+travelers_pack:
+  name: "Traveler’s Pack"
+  set: "The Sacred Mountains"
+  category: equipment
+  keywords: "Gear - Container"
+  # TODO: Add card description
+
+water_flask:
+  name: "Water Flask"
+  set: "The Sacred Mountains"
+  category: equipment
+  keywords: "Gear - Container"
+  # TODO: Add card description
+
+worn_saddle_bag:
+  name: "Worn Saddle Bag"
+  set: "Allies of the Old West"
+  category: equipment
+  keywords: "Gear - Container"
+  # TODO: Add card description
+
+# === MAGICAL (6 items) ===
+
+forsaken_hammer:
+  name: "Forsaken Hammer"
+  set: "Into the Wild"
+  category: magical
+  keywords: "Gear - Relic"
+  # TODO: Add card description
+
+healing_salve:
+  name: "Healing Salve"
+  set: "Forest of the Dead"
+  category: magical
+  keywords: "Gear - Holy"
+  # TODO: Add card description
+
+holy_water:
+  name: "Holy Water"
+  set: "Feral Vampires"
+  category: magical
+  keywords: "Gear - Holy - Glass - Tokens"
+  # TODO: Add card description
+
+sacred_robes:
+  name: "Sacred Robes"
+  set: "Temple of Shadows"
+  category: magical
+  keywords: "Gear - Holy - Clothing - Pants"
+  # TODO: Add card description
+
+temple_defenders_banner:
+  name: "Temple Defender’s Banner"
+  set: "Temple of Shadows"
+  category: magical
+  keywords: "Gear - Holy - Clothing - Banner"
+  # TODO: Add card description
+
+wooden_stakes:
+  name: "Wooden Stakes"
+  set: "Feral Vampires"
+  category: magical
+  keywords: "Gear - Holy - Tokens"
+  # TODO: Add card description
+
+# === ALLIES (8 items) ===
+
+ally_ashigaru:
+  name: "Ally - Ashigaru"
+  set: "Feudal Japan Allies"
+  category: allies
+  keywords: "Gear - Ally"
+  # TODO: Add card description
+
+ally_banner_bearer:
+  name: "Ally - Banner Bearer"
+  set: "Feudal Japan Allies"
+  category: allies
+  keywords: "Gear - Ally"
+  # TODO: Add card description
+
+ally_blacksmith:
+  name: "Ally - Blacksmith"
+  set: "Allies of the Old West"
+  category: allies
+  keywords: "Gear - Ally"
+  # TODO: Add card description
+
+ally_curious_monkey:
+  name: "Ally - Curious Monkey"
+  set: "Feudal Japan Allies"
+  category: allies
+  keywords: "Gear - Ally"
+  # TODO: Add card description
+
+ally_faithful_dog:
+  name: "Ally - Faithful Dog"
+  set: "Allies of the Old West"
+  category: allies
+  keywords: "Gear - Ally"
+  # TODO: Add card description
+
+ally_henchman:
+  name: "Ally - Henchman"
+  set: "Allies of the Old West"
+  category: allies
+  keywords: "Gear - Ally"
+  # TODO: Add card description
+
+ally_pack_mule:
+  name: "Ally - Pack Mule"
+  set: "Allies of the Old West"
+  category: allies
+  keywords: "Gear - Ally"
+  # TODO: Add card description
+
+ally_ronin_bodyguard:
+  name: "Ally - Ronin Bodyguard"
+  set: "Feudal Japan Allies"
+  category: allies
+  keywords: "Gear - Ally"
+  # TODO: Add card description
+
+# === UPGRADES (59 items) ===
+
+blood_of_a_fallen_ally:
+  name: "Blood of a Fallen Ally"
+  set: "Forbidden Fortress Item Upgrades Pack # 1"
+  category: upgrades
+  keywords: "Gear - Upgrade"
+  # TODO: Add card description
+
+cavalry_tassle:
+  name: "Cavalry Tassle"
+  set: "Old West Item Upgrades Pack # 1"
+  category: upgrades
+  keywords: "Gear - Upgrade - Military"
+  # TODO: Add card description
+
+climbing_claws:
+  name: "Climbing Claws"
+  set: "Forbidden Fortress Item Upgrades Pack # 1"
+  category: upgrades
+  keywords: "Gear - Upgrade"
+  # TODO: Add card description
+
+crimson_plume:
+  name: "Crimson Plume"
+  set: "Tools of Conquest"
+  category: upgrades
+  keywords: "Gear - Upgrade - Plume"
+  # TODO: Add card description
+
+crisp_rose:
+  name: "Crisp Rose"
+  sets:
+    - "City of the Ancients"
+    - "City of the Ancients - Revised Edition"
+  category: upgrades
+  keywords: "Gear - Upgrade - Plant"
+  # TODO: Add card description
+
+cured_leather_strap:
+  name: "Cured Leather Strap"
+  set: "Old West Item Upgrades Pack # 1"
+  category: upgrades
+  keywords: "Gear - Upgrade - Side Bag"
+  # TODO: Add card description
+
+dragon_rune:
+  name: "Dragon Rune"
+  set: "Raiding Gear"
+  category: upgrades
+  keywords: "Gear - Upgrade - Rune"
+  # TODO: Add card description
+
+dragon_scales:
+  name: "Dragon Scales"
+  set: "Forbidden Fortress Item Upgrades Pack # 1"
+  category: upgrades
+  keywords: "Gear - Upgrade"
+  # TODO: Add card description
+
+eagle_feather:
+  name: "Eagle Feather"
+  sets:
+    - "City of the Ancients"
+    - "Swamps of Death - Revised Edition"
+  category: upgrades
+  keywords: "Gear - Upgrade - Tribal"
+  # TODO: Add card description
+
+earth_emblem:
+  name: "Earth Emblem"
+  set: "Forbidden Fortress"
+  category: upgrades
+  keywords: "Gear - Upgrade - Magik - Emblem"
+  # TODO: Add card description
+
+expendable_gear:
+  name: "Expendable Gear"
+  set: "Old West Item Upgrades Pack # 1"
+  category: upgrades
+  keywords: "Gear - Upgrade"
+  # TODO: Add card description
+
+fire_emblem:
+  name: "Fire Emblem"
+  set: "Forbidden Fortress"
+  category: upgrades
+  keywords: "Gear - Upgrade - Magik - Emblem"
+  # TODO: Add card description
+
+fur_lining:
+  name: "Fur Lining"
+  set: "Old West Item Upgrades Pack # 1"
+  category: upgrades
+  keywords: "Gear - Upgrade"
+  # TODO: Add card description
+
+ghost_eagle_feather:
+  name: "Ghost Eagle Feather"
+  set: "Old West Item Upgrades Pack # 1"
+  category: upgrades
+  keywords: "Gear - Upgrade - Tribal"
+  # TODO: Add card description
+
+gold_inlay:
+  name: "Gold Inlay"
+  set: "Valley of the Serpent Kings"
+  category: upgrades
+  keywords: "Gear - Upgrade"
+  # TODO: Add card description
+
+hanging_cross:
+  name: "Hanging Cross"
+  sets:
+    - "Swamps of Death"
+    - "Swamps of Death - Revised Edition"
+  category: upgrades
+  keywords: "Gear - Upgrade - Holy"
+  # TODO: Add card description
+
+holy_blessing:
+  name: "Holy Blessing"
+  set: "Old West Item Upgrades Pack # 1"
+  category: upgrades
+  keywords: "Gear - Upgrade - Holy"
+  # TODO: Add card description
+
+horse_hair_mustache:
+  name: "Horse Hair Mustache"
+  set: "Forbidden Fortress Item Upgrades Pack # 1"
+  category: upgrades
+  keywords: "Gear - Upgrade"
+  # TODO: Add card description
+
+indigo_plume:
+  name: "Indigo Plume"
+  set: "Tools of Conquest"
+  category: upgrades
+  keywords: "Gear - Upgrade - Plume"
+  # TODO: Add card description
+
+iron_wood:
+  name: "Iron Wood"
+  set: "Raiding Gear"
+  category: upgrades
+  keywords: "Gear - Upgrade"
+  # TODO: Add card description
+
+lotus_pattern:
+  name: "Lotus Pattern"
+  set: "Forbidden Fortress Item Upgrades Pack # 1"
+  category: upgrades
+  keywords: "Gear - Upgrade"
+  # TODO: Add card description
+
+mark_of_divine_protection:
+  name: "Mark of Divine Protection"
+  set: "Old West Item Upgrades Pack # 1"
+  category: upgrades
+  keywords: "Gear - Upgrade - Mark - Holy"
+  # TODO: Add card description
+
+mark_of_divine_redemption:
+  name: "Mark of Divine Redemption"
+  set: "Old West Item Upgrades Pack # 1"
+  category: upgrades
+  keywords: "Gear - Upgrade - Mark - Holy"
+  # TODO: Add card description
+
+mark_of_frontier_justice:
+  name: "Mark of Frontier Justice"
+  set: "Old West Item Upgrades Pack # 1"
+  category: upgrades
+  keywords: "Gear - Upgrade - Mark - Law"
+  # TODO: Add card description
+
+mark_of_fury:
+  name: "Mark of Fury"
+  set: "Forbidden Fortress Item Upgrades Pack # 1"
+  category: upgrades
+  keywords: "Gear - Upgrade - Mark"
+  # TODO: Add card description
+
+mark_of_justice:
+  name: "Mark of Justice"
+  set: "Forbidden Fortress Item Upgrades Pack # 1"
+  category: upgrades
+  keywords: "Gear - Upgrade - Mark"
+  # TODO: Add card description
+
+mark_of_the_damned:
+  name: "Mark of the Damned"
+  sets:
+    - "Swamps of Death"
+    - "Swamps of Death - Revised Edition"
+  category: upgrades
+  keywords: "Gear - Upgrade - Mark"
+  # TODO: Add card description
+
+mark_of_the_dead:
+  name: "Mark of the Dead"
+  sets:
+    - "Swamps of Death"
+    - "Swamps of Death - Revised Edition"
+  category: upgrades
+  keywords: "Gear - Upgrade - Mark"
+  # TODO: Add card description
+
+mark_of_the_dragon:
+  name: "Mark of the Dragon"
+  set: "Forbidden Fortress Item Upgrades Pack # 1"
+  category: upgrades
+  keywords: "Gear - Upgrade"
+  # TODO: Add card description
+
+mark_of_the_faithful:
+  name: "Mark of the Faithful"
+  set: "Ghosts of the Damned"
+  category: upgrades
+  keywords: "Gear - Upgrade - Mark"
+  # TODO: Add card description
+
+mark_of_the_hunter:
+  name: "Mark of the Hunter"
+  sets:
+    - "Swamps of Death"
+    - "Swamps of Death - Revised Edition"
+  category: upgrades
+  keywords: "Gear - Upgrade - Mark"
+  # TODO: Add card description
+
+mark_of_the_merchant:
+  name: "Mark of the Merchant"
+  set: "Old West Item Upgrades Pack # 1"
+  category: upgrades
+  keywords: "Gear - Upgrade - Mark"
+  # TODO: Add card description
+
+mark_of_the_oni:
+  name: "Mark of the Oni"
+  set: "Temple of Shadows"
+  category: upgrades
+  keywords: "Gear - Upgrade - Mark"
+  # TODO: Add card description
+
+mark_of_the_takobake:
+  name: "Mark of the Takobake"
+  set: "Temple of Shadows"
+  category: upgrades
+  keywords: "Gear - Upgrade - Mark - Takobake"
+  # TODO: Add card description
+
+mark_of_the_void:
+  name: "Mark of the Void"
+  sets:
+    - "Swamps of Death"
+    - "Swamps of Death - Revised Edition"
+  category: upgrades
+  keywords: "Gear - Upgrade - Mark"
+  # TODO: Add card description
+
+oni_tooth:
+  name: "Oni Tooth"
+  set: "Forbidden Fortress Item Upgrades Pack # 1"
+  category: upgrades
+  keywords: "Gear - Upgrade"
+  # TODO: Add card description
+
+rattlesnake_fangs:
+  name: "Rattlesnake Fangs"
+  sets:
+    - "City of the Ancients"
+    - "City of the Ancients - Revised Edition"
+  category: upgrades
+  keywords: "Gear - Upgrade"
+  # TODO: Add card description
+
+raven_feather:
+  name: "Raven Feather"
+  set: "Gates of Valhalla"
+  category: upgrades
+  keywords: "Gear - Upgrade"
+  # TODO: Add card description
+
+reinforced_stitching:
+  name: "Reinforced Stitching"
+  set: "Old West Item Upgrades Pack # 1"
+  category: upgrades
+  keywords: "Gear - Upgrade - Side Bag"
+  # TODO: Add card description
+
+rune_of_darkness:
+  name: "Rune of Darkness"
+  sets:
+    - "City of the Ancients"
+    - "City of the Ancients - Revised Edition"
+  category: upgrades
+  keywords: "Gear - Upgrade - Rune - Darkness"
+  # TODO: Add card description
+
+rune_of_shadows:
+  name: "Rune of Shadows"
+  sets:
+    - "City of the Ancients"
+    - "City of the Ancients - Revised Edition"
+  category: upgrades
+  keywords: "Gear - Upgrade - Rune"
+  # TODO: Add card description
+
+rune_of_stealth:
+  name: "Rune of Stealth"
+  set: "Forbidden Fortress Item Upgrades Pack # 1"
+  category: upgrades
+  keywords: "Gear - Upgrade - Rune"
+  # TODO: Add card description
+
+rune_of_the_elements:
+  name: "Rune of the Elements"
+  set: "Forbidden Fortress Item Upgrades Pack # 1"
+  category: upgrades
+  keywords: "Gear - Upgrade - Rune - Magik"
+  # TODO: Add card description
+
+rune_of_the_traveler:
+  name: "Rune of the Traveler"
+  sets:
+    - "City of the Ancients"
+    - "City of the Ancients - Revised Edition"
+  category: upgrades
+  keywords: "Gear - Upgrade - Rune"
+  # TODO: Add card description
+
+rune_of_the_void:
+  name: "Rune of the Void"
+  sets:
+    - "City of the Ancients"
+    - "City of the Ancients - Revised Edition"
+  category: upgrades
+  keywords: "Gear - Upgrade - Rune - Void"
+  # TODO: Add card description
+
+rune_of_the_yamabushi:
+  name: "Rune of the Yamabushi"
+  set: "Temple of Shadows"
+  category: upgrades
+  keywords: "Gear - Upgrade - Rune - Holy"
+  # TODO: Add card description
+
+rune_of_vengeance:
+  name: "Rune of Vengeance"
+  set: "Forbidden Fortress Item Upgrades Pack # 1"
+  category: upgrades
+  keywords: "Gear - Upgrade - Rune"
+  # TODO: Add card description
+
+runic_charm:
+  name: "Runic Charm"
+  set: "Gates of Valhalla"
+  category: upgrades
+  keywords: "Gear - Upgrade - Rune - Charm"
+  # TODO: Add card description
+
+serpent_fang_charm:
+  name: "Serpent Fang Charm"
+  set: "Valley of the Serpent Kings"
+  category: upgrades
+  keywords: "Gear - Upgrade - Charm"
+  # TODO: Add card description
+
+shadow_ribbon:
+  name: "Shadow Ribbon"
+  set: "Promo - Shadow Ribbon"
+  category: upgrades
+  keywords: "Gear - Upgrade - Charm"
+  # TODO: Add card description
+
+shield_straps:
+  name: "Shield Straps"
+  set: "Raiding Gear"
+  category: upgrades
+  keywords: "Gear - Upgrade"
+  # TODO: Add card description
+
+soldiers_chin_strap:
+  name: "Soldier's Chin Strap"
+  set: "Valley of the Serpent Kings"
+  category: upgrades
+  keywords: "Gear - Upgrade - Chin"
+  # TODO: Add card description
+
+tengu_feather:
+  name: "Tengu Feather"
+  set: "Forbidden Fortress"
+  category: upgrades
+  keywords: "Gear - Upgrade"
+  # TODO: Add card description
+
+troll_tooth:
+  name: "Troll Tooth"
+  set: "Gates of Valhalla"
+  category: upgrades
+  keywords: "Gear - Upgrade"
+  # TODO: Add card description
+
+void_oil:
+  name: "Void Oil"
+  set: "Old West Item Upgrades Pack # 1"
+  category: upgrades
+  keywords: "Gear - Upgrade - Light Source"
+  # TODO: Add card description
+
+vulture_feather:
+  name: "Vulture Feather"
+  set: "Black Fang Tribe"
+  category: upgrades
+  keywords: "Gear - Upgrade - Tribal"
+  # TODO: Add card description
+
+water_emblem:
+  name: "Water Emblem"
+  set: "Forbidden Fortress"
+  category: upgrades
+  keywords: "Gear - Upgrade - Magik - Emblem"
+  # TODO: Add card description
+
+weapon_poison:
+  name: "Weapon Poison"
+  set: "Forbidden Fortress"
+  category: upgrades
+  keywords: "Gear - Upgrade"
+  # TODO: Add card description
+
+wind_emblem:
+  name: "Wind Emblem"
+  set: "Forbidden Fortress"
+  category: upgrades
+  keywords: "Gear - Upgrade - Magik - Emblem"
+  # TODO: Add card description
+
+# === OTHER (56 items) ===
+
+a_cunning_disguise:
+  name: "A Cunning Disguise"
+  set: "Promo - A Cunning Disguise"
+  category: other
+  keywords: "Gear - Trick"
+  # TODO: Add card description
+
+a_trick_up_your_sleeve:
+  name: "A Trick up your Sleeve"
+  set: "Promo - A Trick up your Sleeve"
+  category: other
+  keywords: "Gear - Trick"
+  # TODO: Add card description
+
+bandolier_strap:
+  name: "Bandolier Strap"
+  sets:
+    - "Swamps of Death"
+    - "Swamps of Death - Revised Edition"
+  category: other
+  keywords: "Gear"
+  # TODO: Add card description
+
+dark_fragment:
+  name: "Dark Fragment"
+  set: "Dark Fragments & Remnants of Evil"
+  category: other
+  keywords: "Gear - Cynder - Magik - Darkness"
+  # TODO: Add card description
+
+fine_cigar:
+  name: "Fine Cigar"
+  set: "Frontier Town"
+  category: other
+  keywords: "Gear - Fine Cigar - Tokens"
+  # TODO: Add card description
+
+fine_wine:
+  name: "Fine Wine"
+  set: "Valley of the Serpent Kings"
+  category: other
+  keywords: "Gear - Glass - Wine"
+  # TODO: Add card description
+
+frontier_deputy_badge:
+  name: "Frontier Deputy Badge"
+  set: "Long Arm of the Law"
+  category: other
+  keywords: "Gear - Law - Icon"
+  # TODO: Add card description
+
+gold_teeth:
+  name: "Gold Teeth"
+  set: "Dead Man's Bounty"
+  category: other
+  keywords: "Gear - Gold"
+  # TODO: Add card description
+
+golden_mead_bowl:
+  name: "Golden Mead Bowl"
+  set: "Frozen Gates"
+  category: other
+  keywords: "Gear"
+  # TODO: Add card description
+
+headline_news:
+  name: "Headline News"
+  sets:
+    - "Promo - Headline News"
+    - "Promo Special - Headline News"
+  category: other
+  keywords: "Gear - Paper - News"
+  # TODO: Add card description
+
+healing_herbs:
+  name: "Healing Herbs"
+  sets:
+    - "City of the Ancients"
+    - "City of the Ancients - Revised Edition"
+    - "Swamps of Death"
+    - "Swamps of Death - Revised Edition"
+  category: other
+  keywords: "Gear - Plant - Tokens"
+  # TODO: Add card description
+
+looking_glass:
+  name: "Looking Glass"
+  sets:
+    - "City of the Ancients"
+    - "City of the Ancients - Revised Edition"
+    - "Revised Edition - Upgrade Kit (CotA & SoD)"
+  category: other
+  keywords: "Gear - Glass"
+  # TODO: Add card description
+
+magik_tonic:
+  name: "Magik Tonic"
+  set: "Feudal Village"
+  category: other
+  keywords: "Gear - Tonic - Tokens"
+  # TODO: Add card description
+
+mark_of_the_conqueror:
+  name: "Mark of the Conqueror"
+  set: "Valley of the Serpent Kings"
+  category: other
+  keywords: "Upgrade - Mark"
+  # TODO: Add card description
+
+mark_of_the_explorer:
+  name: "Mark of the Explorer"
+  set: "Valley of the Serpent Kings"
+  category: other
+  keywords: "Upgrade - Mark"
+  # TODO: Add card description
+
+mead_jug:
+  name: "Mead Jug"
+  set: "Gates of Valhalla"
+  category: other
+  keywords: "Gear"
+  # TODO: Add card description
+
+mining_shovel:
+  name: "Mining Shovel"
+  set: "Promo - Mining Shovel"
+  category: other
+  keywords: "Gear - Tool"
+  # TODO: Add card description
+
+naval_telescope:
+  name: "Naval Telescope"
+  set: "Valley of the Serpent Kings"
+  category: other
+  keywords: "Gear - Glass"
+  # TODO: Add card description
+
+old_keys:
+  name: "Old Keys"
+  set: "The Scafford Gang # 1"
+  category: other
+  keywords: "Gear - Key"
+  # TODO: Add card description
+
+outlaw_chackles:
+  name: "Outlaw Chackles"
+  set: "Long Arm of the Law"
+  category: other
+  keywords: "Gear - Law"
+  # TODO: Add card description
+
+pipe:
+  name: "Pipe"
+  sets:
+    - "Revised Edition - Upgrade Kit (CotA & SoD)"
+    - "Swamps of Death"
+    - "Swamps of Death - Revised Edition"
+  category: other
+  keywords: "Gear"
+  # TODO: Add card description
+
+railroad_spike:
+  name: "Railroad Spike"
+  set: "Deluxe Depth Track"
+  category: other
+  keywords: "Gear"
+  # TODO: Add card description
+
+rare_spices:
+  name: "Rare Spices"
+  set: "Frontier Town"
+  category: other
+  keywords: "Gear - Spice - Tokens"
+  # TODO: Add card description
+
+rusty_badge:
+  name: "Rusty Badge"
+  set: "Dead Man's Bounty"
+  category: other
+  keywords: "Gear - Law - Icon"
+  # TODO: Add card description
+
+rusty_shovel:
+  name: "Rusty Shovel"
+  set: "Promo - Rusty Shovel"
+  category: other
+  keywords: "Gear - Tool"
+  # TODO: Add card description
+
+salt:
+  name: "Salt"
+  set: "Forest of the Dead"
+  category: other
+  keywords: "Gear - Salt - Tokens"
+  # TODO: Add card description
+
+saxtons_fancy_tonic:
+  name: "Saxton's Fancy Tonic"
+  set: "Promo - Saxton's Fancy Tonic"
+  category: other
+  keywords: "Gear - Tonic"
+  # TODO: Add card description
+
+scafford_wanted_poster:
+  name: "Scafford Wanted Poster"
+  set: "The Scafford Gang"
+  category: other
+  keywords: "Gear - Poster"
+  # TODO: Add card description
+
+silver_bullets:
+  name: "Silver Bullets"
+  set: "Werewolf Feral Kin"
+  category: other
+  keywords: "Gear - Silver - Ammo"
+  # TODO: Add card description
+
+smoke_bombs:
+  name: "Smoke Bombs"
+  set: "Shadow Clan Ninja"
+  category: other
+  keywords: "Gear"
+  # TODO: Add card description
+
+song_of_the_north:
+  name: "Song of the North"
+  set: "Raiding Gear"
+  category: other
+  keywords: "Gear - Song - Norse"
+  # TODO: Add card description
+
+supply_cart:
+  name: "Supply Cart"
+  set: "Gates of Valhalla"
+  category: other
+  keywords: "Gear - Cart - Tokens"
+  # TODO: Add card description
+
+supply_crate:
+  name: "Supply Crate"
+  set: "Valley of the Serpent Kings"
+  category: other
+  keywords: "Gear - Crate - Tokens"
+  # TODO: Add card description
+
+sweet_perfume:
+  name: "Sweet Perfume"
+  set: "Promo - Sweet Perfume"
+  category: other
+  keywords: "Gear - Perfume"
+  # TODO: Add card description
+
+tea:
+  name: "Tea"
+  set: "Feudal Village"
+  category: other
+  keywords: "Gear - Tea - Tokens"
+  # TODO: Add card description
+
+telescope:
+  name: "Telescope"
+  set: "Badlands Expedition"
+  category: other
+  keywords: "Gear - Glass"
+  # TODO: Add card description
+
+tequila_bottle:
+  name: "Tequila Bottle"
+  set: "Frontier Town"
+  category: other
+  keywords: "Gear - Tequila - Tokens"
+  # TODO: Add card description
+
+throwing_axes:
+  name: "Throwing Axes"
+  set: "Gates of Valhalla"
+  category: other
+  keywords: "Gear - Throwing Axe - Tokens"
+  # TODO: Add card description
+
+throwing_hatchets:
+  name: "Throwing Hatchets"
+  set: "Frontier Town"
+  category: other
+  keywords: "Gear - Hatchet - Tokens"
+  # TODO: Add card description
+
+throwing_spear:
+  name: "Throwing Spear"
+  set: "Gates of Valhalla"
+  category: other
+  keywords: "Gear - Spear"
+  # TODO: Add card description
+
+tonic:
+  name: "Tonic"
+  sets:
+    - "City of the Ancients"
+    - "City of the Ancients - Revised Edition"
+    - "Forbidden Fortress"
+    - "Swamps of Death"
+    - "Swamps of Death - Revised Edition"
+  category: other
+  keywords: "Gear - Tonic - Tokens"
+  # TODO: Add card description
+
+transfusion_kit:
+  name: "Transfusion Kit"
+  set: "Feral Vampires"
+  category: other
+  keywords: "Gear - Medical"
+  # TODO: Add card description
+
+void_sake:
+  name: "Void Sake"
+  set: "Feudal Village"
+  category: other
+  keywords: "Gear - Void Sake - Tokens"
+  # TODO: Add card description
+
+walking_stick:
+  name: "Walking Stick"
+  set: "The Sacred Mountains"
+  category: other
+  keywords: "Gear"
+  # TODO: Add card description
+
+wanted_rampant_beasts:
+  name: "Wanted - Rampant Beasts"
+  set: "Wanted Poster"
+  category: other
+  keywords: "Gear - Poster"
+  # TODO: Add card description
+
+wanted_scafford_mutants:
+  name: "Wanted - Scafford Mutants"
+  set: "Wanted Poster"
+  category: other
+  keywords: "Gear - Poster"
+  # TODO: Add card description
+
+wanted_serpentmen_raiders:
+  name: "Wanted - Serpentmen Raiders"
+  set: "Wanted Poster"
+  category: other
+  keywords: "Gear - Poster"
+  # TODO: Add card description
+
+wanted_trederran_invaders:
+  name: "Wanted - Trederran Invaders"
+  set: "Wanted Poster"
+  category: other
+  keywords: "Gear - Poster"
+  # TODO: Add card description
+
+wanted_undead_horrors:
+  name: "Wanted - Undead Horrors"
+  set: "Wanted Poster"
+  category: other
+  keywords: "Gear - Poster"
+  # TODO: Add card description
+
+wanted_void_infestation:
+  name: "Wanted - Void Infestation"
+  set: "Wanted Poster"
+  category: other
+  keywords: "Gear - Poster"
+  # TODO: Add card description
+
+war_paint:
+  name: "War Paint"
+  set: "Black Fang Tribe"
+  category: other
+  keywords: "Gear - Tribal"
+  # TODO: Add card description
+
+wasteland_scrap_armor_junk_bomb_satchel:
+  name: "Wasteland Scrap Armor - Junk Bomb Satchel"
+  set: "Blasted Wastes"
+  category: other
+  keywords: "Blasted Wastes - Gear - Rust - Clothing - Torso / Container"
+  # TODO: Add card description
+
+watchmans_bow:
+  name: "Watchman’s Bow"
+  set: "Onmorake Carrion Phoenix and Scourge Dead"
+  category: other
+  keywords: "Gear - Bow"
+  # TODO: Add card description
+
+whiskey_bottle:
+  name: "Whiskey Bottle"
+  sets:
+    - "City of the Ancients"
+    - "City of the Ancients - Revised Edition"
+    - "Swamps of Death"
+    - "Swamps of Death - Revised Edition"
+  category: other
+  keywords: "Gear - Whiskey - Tokens"
+  # TODO: Add card description
+
+whiskey_stash:
+  name: "Whiskey Stash"
+  set: "Promo - Whiskey Stash"
+  category: other
+  keywords: "Gear - Whiskey - Tokens"
+  # TODO: Add card description
+
+zen_bow:
+  name: "Zen Bow"
+  set: "Temple of Shadows"
+  category: other
+  keywords: "Gear - Bow - Holy"
+  # TODO: Add card description
