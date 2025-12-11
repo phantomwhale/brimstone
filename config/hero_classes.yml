@@ -49,10 +49,18 @@ assassin:
         name: Ninja Clan
         description: Starts with an Ninja Clan card of your choice.
       shadow:
+      - id: 491
+        name: From the Shadows
+        level: 1
+        description: When assigning any Hit to a Target on the other side of a Barrier from you, that Hit is +1 Damage.
+        effects:
+          cunning: 1
+        tags:
+        - XD
       - id: 492
         name: Find the Weak Spot
         level: 2
-        description: Once per turn , you may ignore the Touth or Endurance Ability of an Enemy for a single Hit
+        description: Once per turn, you may ignore the Tough or Endurance Abilities of an Enemy for a single Hit.
         effects:
           health: 2
         tags:
@@ -60,7 +68,7 @@ assassin:
       - id: 493
         name: Shadow Dodge
         level: 3
-        description: Once per turn, you may Bounce yourself once (like a Bomb) in place of a Defence roll (even after rolled or if Defence is ignored). If moved to a difference space, that Defence is successful. If not moved take Damage as normal.
+        description: Once per turn, you may Bounce yourself once (like a Bomb) in place of a Defense roll (even after rolled or if Defense would be ignored). If moved to a different space, that Defense is successful. If not moved, take Damage as normal.
         tags:
         - AR
       - id: 494
@@ -76,7 +84,7 @@ assassin:
       - id: 495
         name: Acrobatic Strike
         level: 1
-        description: Once per Turn, when you move through an Enemy`s space, that Enemy takes 1 Wound, ignoring Defence on a D6 roll of 4+.
+        description: Once per turn, when you move through an Enemy's space, that Enemy takes 1 Wound, ignoring Defense, on the D6 roll of 4, 5, or 6.
         effects:
           move: 1
         tags:
@@ -85,16 +93,16 @@ assassin:
       - id: 496
         name: Wall Run
         level: 2
-        description: You may use 2 dice for Move each turn and choose which to use.
+        description: You may roll 2 dice for Move each turn and choose which to use.
         effects:
           move: 1
         tags:
         - BD
         - MV
       - id: 497
-        name: Dance of the Death
+        name: Dance of Death
         level: 3
-        description: For every 4 spaces you moved (may not count the same space twice), gain +1 Combat on a Molee Attack this turn. When used, your Combat Hits must be assigned to targets not adjacent to you at the start of your Activation.
+        description: For every 4 spaces you moved (may not count the same space twice), gain +1 Combat on a Melee Attack this turn. When used, your Combat Hits must be assigned to targets not adjacent to you at the start of your Activation.
         tags:
         - BT
         - FA
@@ -120,8 +128,9 @@ assassin:
         tags:
         - OA
       - id: 501
-        name: Light on your Feet
+        name: Light on Your Feet
         level: 3
+        description: +1 Agility, +1 Initiative, +1 Move.
         effects:
           agility: 1
           initiative: 1
@@ -146,23 +155,23 @@ assassin:
         tags:
         - LT
       - id: 504
-        name: Mini Bombs
+        name: Mini-Bombs
         level: 2
-        description: Gain 1 Bomb Sid Bag Token at the start of each Adventure. Once per Fight you may throw an Explosive as a Free Attack.
+        description: Gain 1 Bomb Side Bag Token at the start of each Adventure. Once per Fight, you may throw an Explosive (such as a Bomb) as a Free Attack.
         tags:
         - LT
         - FA
       - id: 505
         name: Chop Chop
         level: 3
-        description: While you have 2 one Handed Weapon or 1 two Handed Weapon Equipped, you gain +1 Combat.
+        description: While you have 2 one Handed Weapons or 1 two Handed Weapon Equipped, you gain +1 Combat.
         tags:
         - BT
         - BD
       - id: 506
-        name: Only a Ninja can Kill a N
+        name: Only a Ninja Can Kill a Ninja
         level: 4
-        description: You start every Adventure with a personal Revive Token, usable only by you. Gain 25Xp any time you use it.
+        description: You start every Adventure with a Revive Token, usable only by you. Gain 25 XP any time you use it.
         effects:
           spirit: 1
         tags:
@@ -295,7 +304,7 @@ bandido:
         - BT
         - BD
       - id: 113
-        name: Steel Nerve
+        name: Steel Nerves
         level: 2
         description: Once per turn, you may Re-roll a single failed Willpower save.
         effects:
@@ -345,7 +354,7 @@ bandido:
         - XD
       brawling:
       - id: 120
-        name: Swinging Fists
+        name: Swingin' Fists
         level: 1
         description: Instead of a normal Melee Attack, use 1 Grit to do a 3 Combat Melee Attack to every adjacent Model.
         tags:
@@ -376,7 +385,7 @@ bandido:
         - CH
       scoundrel:
       - id: 136
-        name: Sinister Lough
+        name: Sinister Laugh
         level: 1
         description: Any time you kill an Enemy, roll a D6. On the roll of 5 or 6 Recover 1 Grit.
         effects:
@@ -401,7 +410,7 @@ bandido:
         tags:
         - LT
       - id: 139
-        name: Wont Stay Dead
+        name: Won't Stay Dead
         level: 4
         description: At the end of each turn, heal 1 Wound on a D6 roll of 4+. If KOd, instead you may recover on the D6 roll of 4+ (you must still roll for Injury/Madness).
         tags:
@@ -466,10 +475,6 @@ cowboy:
         - TT
         - OA
     skill_trees:
-      general:
-      - id: 755
-        name: Not Complete
-        description: This class is not fully added to the database. Help complete it by typing the missing Skills/Items down into the Feedback or upload an image. Thanks.
       ability_card:
       - id: 825
         name: Trick Shooting
@@ -493,36 +498,44 @@ cowboy:
         - HL
         - LT
       - id: 828
-        name: On The Range 2
+        name: Frontier Rivals
         level: 2
-        description: Unknown. Help Completing the Database by typing the effect into the Feedback field and I will add it. Thanks.
+        description: You are now +1 Damage on all Attacks vs Tribal, Outlaw, or Beast Enemies, and gain +25 XP for each you kill.
+        effects:
+          max_grit: 1
       - id: 829
-        name: On the Range 3
+        name: Close Companion
         level: 3
-        description: Unknown. Help Completing the Database by typing the effect into the Feedback field and I will add it. Thanks.
+        description: While you have a Transport Animal (it must be named), you are Willpower 3+.
       - id: 830
-        name: On The Range 4
+        name: Wilderness Mastered
         level: 4
-        description: Unknown. Help Completing the Database by typing the effect into the Feedback field and I will add it. Thanks.
+        description: While you have 4 or more Clothing Items Equipped (including a Hat), you are Defense 3+.
       thrill_seeker:
       - id: 831
         name: Living on the Edge
         level: 1
-        description: While you are at half or less of either Health or Sanity, your Routh Rider Ability triggers on 3+ instead (or 2+ if both).
+        description: While you are at half or less of either your Health or Sanity, your Rough Rider ability triggers on 3+ instead (or 2+ if both).
         tags:
         - XG
       - id: 832
-        name: Thrill Seeker 2
+        name: Brash Heroics
         level: 2
-        description: Unknown. Help Completing the Database by typing the effect into the Feedback field and I will add it. Thanks.
+        description: Once per Fight, use 1 Grit to do D6 Wounds, ignoring Defense, to both yourself and one adjacent Enemy.
+        effects:
+          max_grit: 1
+          health: 3
       - id: 833
-        name: Thrill Seeker 3
+        name: The Deadlier the Better
         level: 3
-        description: Unknown. Help Completing the Database by typing the effect into the Feedback field and I will add it. Thanks.
+        description: +1 Max Grit and +1 Strength.
+        effects:
+          max_grit: 1
+          strength: 1
       - id: 834
-        name: Thrill Seeker 4
+        name: '"Who Wants to Live Forever?"'
         level: 4
-        description: Unknown. Help Completing the Database by typing the effect into the Feedback field and I will add it. Thanks.
+        description: You gain +2 Shots with a Gun or +2 Combat (you choose), during your Activation for every Horror Hit you took from Fear, Terror, or Unspeakable Terror this turn (max +3).
       fisticuffs:
       - id: 835
         name: Take A Swing
@@ -532,17 +545,23 @@ cowboy:
         - BT
         - FA
       - id: 836
-        name: Fisticuffs 2
+        name: Bar Fight Vet
         level: 2
-        description: Unknown. Help Completing the Database by typing the effect into the Feedback field and I will add it. Thanks.
+        description: +1 Combat and +1 Strength and +1 Move.
+        effects:
+          combat: 1
+          strength: 1
+          move: 1
       - id: 837
-        name: Fisticuffs 3
+        name: Sucker Punch
         level: 3
-        description: Unknown. Help Completing the Database by typing the effect into the Feedback field and I will add it. Thanks.
+        description: Once per turn, use 1 Grit to use your Strength value (instead of rolling) as Damage for a Combat Hit.
+        effects:
+          max_grit: 1
       - id: 838
-        name: Fisticuffs 4
+        name: Pale Rider
         level: 4
-        description: Unknown. Help Completing the Database by typing the effect into the Feedback field and I will add it. Thanks.
+        description: You may now use your Rough Rider ability to Recover Grit as long as you only have 0 or 1 Grit at the start of the turn, and it may be used even while KO'd.
       show_off:
       - id: 839
         name: Fancy Roping
@@ -554,17 +573,21 @@ cowboy:
         - BT
         - XG
       - id: 840
-        name: Show-off 2
+        name: Fast Return
         level: 2
-        description: Unknown. Help Completing the Database by typing the effect into the Feedback field and I will add it. Thanks.
+        description: You may now use the Lasso up to twice per Fight, but only one Enemy may be Roped at a time.
+        effects:
+          agility: 1
       - id: 841
-        name: Show-off 3
+        name: Shake it Off
         level: 3
-        description: Unknown. Help Completing the Database by typing the effect into the Feedback field and I will add it. Thanks.
+        description: At the end of any turn while KO'd, use 2 Grit to Recover without rolling for Injury/Madness. Heal 2D6 (any mix) as normal.
+        effects:
+          strength: 1
       - id: 842
-        name: Show-off 4
+        name: '"Giddy-Up!"'
         level: 4
-        description: Unknown. Help Completing the Database by typing the effect into the Feedback field and I will add it. Thanks.
+        description: Once per Fight, use 1 Grit to Mount an adjacent Large or bigger Enemy (sharing its full base). While Mounted, you may not be targeted by that Enemy and the Enemy is -1 Defense. At end of each turn, pass a Strength 6+ test (gaining 25XP) or dismount to an adjacent empty space.
     starting_upgrades:
       watchman:
         id: 824
@@ -645,30 +668,41 @@ dark_stone_shaman:
       - id: 763
         name: War Shaman
         level: 1
-        description: New Spirit Magik Battle od Protection Spell.
+        description: New Spirit Magik Battle or Protection Spell.
+        tags:
+        - SP
       - id: 764
-        name: Spirit Sacrifive
+        name: Spirit Sacrifice
         level: 2
-        description: Once per turn, when you kill an Enemy, you may use 2 Magik to Recover a Grit
+        description: Once per turn, when you kill an Enemy, you may use 2 Magik to Recover a Grit.
         effects:
           agility: 1
         tags:
-        - BT
-        - XG
+        - GR
       - id: 765
         name: Battle Chant
         level: 3
-        description: New Spirit Magik Battle od Protection Spell. +1 Magik
+        description: New Spirit Magik Battle or Protection Spell.
+        effects:
+          magik: 1
+        tags:
+        - SP
       - id: 766
         name: Spirit Champion
         level: 4
+        description: +1 Max Grit and Defense 3+.
         effects:
           max_grit: 1
+          defense: 3
+        tags:
+        - AR
       transformation:
       - id: 767
         name: Call of the Wild
         level: 1
         description: New Spirit Magik Shapeshifting Spell.
+        tags:
+        - SP
       - id: 768
         name: Tribal Dance
         level: 2
@@ -676,25 +710,28 @@ dark_stone_shaman:
         effects:
           initiative: 1
         tags:
-        - BT
-        - TT
+        - RR
       - id: 769
         name: Animal Nature
         level: 3
-        description: New Spirit Magik Shapeshifting Spell. +1 Magik
+        description: New Spirit Magik Shapeshifting Spell.
+        effects:
+          magik: 1
+        tags:
+        - SP
       - id: 770
-        name: One wuth the Spirits
+        name: One with the Spirits
         level: 4
-        description: You may not cast other Spirit Magik, even while in Animal Form.
+        description: You may now cast other Spirit Magik, even while in Animal Form.
         effects:
           combat: 1
         tags:
-        - BT
+        - SP
       dark_stone_mast:
       - id: 771
         name: Harmony
         level: 1
-        description: You no longer need to roll for Corruption at the end of each Adventure.
+        description: You no longer need to roll for Corruption from Dark Stone at the end of each Adventure.
         effects:
           max_grit: 1
         tags:
@@ -705,51 +742,59 @@ dark_stone_shaman:
         level: 2
         description: Dark Stone used to enhance your Spells now add 3 extra casting dice each instead.
         tags:
-        - BT
-        - BD
+        - SP
+        - DS
       - id: 773
         name: Void Strength
         level: 3
-        description: You are +1 Health for each unique Item you carry that has a Dark Stine icon on it.
+        description: You are +1 Health for each unique Item you carry that has a Dark Stone icon on it.
         effects:
           strength: 1
         tags:
-        - BT
-        - OA
+        - HL
+        - DS
       - id: 774
         name: Light as a Feather
         level: 4
-        description: Items you carry that have a Dark Stone icon on it count as having 1 less weight.
+        description: Items you carry that have a Dark Stone icon count as having 1 less Weight.
         effects:
           move: 1
         tags:
-        - LT
+        - DS
         - MV
       tribal_lore:
       - id: 775
         name: Storytelling
         level: 1
-        description: +1 Magik
+        description: +1 Magik and +1 Lore.
         effects:
+          magik: 1
           lore: 1
         tags:
-        - XG
+        - SP
       - id: 776
         name: Wisdom of Ages
         level: 2
-        description: New Spirit Magik Battle od Protection Spell.
+        description: New Spirit Magik Battle or Protection or Shapeshifting Spell.
         effects:
           cunning: 1
+        tags:
+        - SP
       - id: 777
         name: Ancestral Guide
         level: 3
         description: Once per turn, you may use 2 Dark Stone to prevent the Darkness from moving on the Depth Track on the D6 roll of 3+.
         tags:
         - SD
+        - DS
       - id: 778
         name: Tribal Elder
         level: 4
-        description: Once per turn, you may add an extra Power Level to a single Spell you are Casting. +1 Magik
+        description: Once per turn, you may add an extra Power Level to a single Spell you are casting.
+        effects:
+          magik: 1
+        tags:
+        - SP
     starting_upgrades:
       spirit_hunter:
         id: 760
@@ -864,11 +909,12 @@ drifter:
       - id: 313
         name: Spinning Guns
         level: 4
-        description: Use 2 Grit to immediatly do D6 Wounds to every adjacent Enemy, ignoring Defense.
+        description: Use 2 Grit to immediately do D6 Wounds to every adjacent Enemy, ignoring Defense.
+        effects:
+          max_grit: 2
         tags:
-        - BT
         - XD
-      relucant_hero:
+      reluctant_hero:
       - id: 314
         name: Sage Advice
         level: 1
@@ -889,7 +935,7 @@ drifter:
       - id: 316
         name: Weapon of Choice
         level: 3
-        description: 'Choose one: Hand Weapon, Pistol, Shotgun or Rifle. You now do +1Comabt/Shot to any Weapon you are using with that Keyword.'
+        description: 'Choose one - Hand Weapon, Pistol, Shotgun, or Rifle. You now add +1 Combat/+1 Shot to any Weapon you are using with that Keyword.'
         tags:
         - BT
         - BD
@@ -906,9 +952,10 @@ drifter:
       - id: 318
         name: Squint
         level: 1
-        description: While there are no other Heroes adjacent to you, you are
+        description: While there are no other Heroes adjacent to you, you are Defense 3+.
+        effects:
+          defense: 3
         tags:
-        - BT
         - AR
       - id: 319
         name: Bad Ass
@@ -930,17 +977,17 @@ drifter:
       - id: 321
         name: Long Stare
         level: 4
+        description: Range To Hit 2+.
         effects:
-          ranged_to_hit: 2
+          range_to_hit: 2
         tags:
-        - BT
+        - SH
       hunter:
       - id: 322
         name: Bitter Enemies
         level: 1
-        description: 'Choose one: Undead, Deamon, Mutant, or Beast. Your Hits are now +2 Damage vs those Enemies and when Gaining XP from them, you gain an extra 10XP'
+        description: 'Choose one - Undead, Demon, Mutant, or Beast. Your Hits are now +2 Damage vs those Enemies and when gaining XP from them, gain an extra 10 XP.'
         tags:
-        - BT
         - XD
       - id: 323
         name: Sneer
@@ -954,9 +1001,12 @@ drifter:
       - id: 324
         name: Skilled Fighter
         level: 3
+        description: +1 Combat and +1 Agility.
         effects:
-          agility: 1
           combat: 1
+          agility: 1
+        tags:
+        - BT
       - id: 325
         name: Feared by Evil
         level: 4
@@ -1024,10 +1074,6 @@ frontier_doc:
         - HL
         - OA
     skill_trees:
-      general:
-      - id: 756
-        name: Not Complete
-        description: This class is not fully added to the database. Help complete it by typing the missing Skills/Items down into the Feedback or upload an image. Thanks.
       ability_card:
       - id: 846
         name: Battlefield Experience
@@ -1055,17 +1101,17 @@ frontier_doc:
       - id: 849
         name: Treatment
         level: 2
-        description: You neo gain 10XP (instead of 5), for each Wound Healed from another Hero.Also once per turn, you may remove 1 status effect marker from youself or an adjacent Hero.
+        description: You now gain 10XP (instead of 5), for each Wound Healed from another Hero. Also, once per turn, you may remove 1 status effect marker (Burning, Poison, etc) from yourself or an adjacent Hero.
       - id: 850
         name: Dispassionate
         level: 3
-        description: You are imune to ehe enemy abilities, Fear and Terror.
+        description: You are immune to the Enemy abilities Fear and Terror.
         effects:
           combat: 1
       - id: 851
-        name: Heal thy Self
+        name: Heal Thy Self
         level: 4
-        description: You automatically Heal 2 Wounds at the start of every turn You may also use Field Surgery on yourself now.
+        description: You automatically Heal 2 Wounds at the start of every turn. You may also use Field Surgery on yourself now.
         effects:
           strength: 1
       science:
@@ -1075,21 +1121,24 @@ frontier_doc:
         description: Once per turn, when you use the effect of a Side Bag Token, you may use 1 Grit to roll a D6. On the roll of 4+ do not discard the Side Bag Token.
         tags:
         - LT
+      - id: 853
+        name: Chemistry
+        level: 2
+        description: Use 1 Grit and discard any 2 different Side Bag Tokens to create a Dynamite Token.
+        effects:
+          max_grit: 1
+        tags:
+        - LT
       - id: 854
         name: Tinkerer
         level: 3
-        description: Use 2 Trit ti add the following Upgrade to an Item you are carrying. Gadget (Found in the Docs Office shop)
-        tags:
-        - LT
+        description: Use 2 Grit to add the following Upgrade to an Item you are carrying. Gadget - REQUIRES Tech symbol - The Item gains Keyword Tech and grants +1 Health (or +1 Damage if a Hand Weapon or Gun).
       - id: 855
         name: Gadgeteer
         level: 4
-        description: Once per Fight, you also may add a number of Damage to one of your Hits equal to the number f Tech Items you currently carry (max +10)
+        description: Once per Fight, you may add a number of Damage to one of your Hits equal to the number of Tech Items you currently carry (max +10).
         effects:
           cunning: 1
-        tags:
-        - BT
-        - XD
       field_work:
       - id: 856
         name: Antidote
@@ -1100,13 +1149,14 @@ frontier_doc:
         tags:
         - HL
       - id: 857
-        name: Hild them Down
+        name: Hold Them Down
         level: 2
+        description: +1 Combat and +1 Strength.
         effects:
-          strength: 1
           combat: 1
+          strength: 1
       - id: 858
-        name: Field Work 3
+        name: Do No Harm
         level: 3
         description: There is no longer a penalty for a 1 result when using Field Surgery.
         effects:
@@ -1120,7 +1170,7 @@ frontier_doc:
         tags:
         - OW
         - BD
-      resarch:
+      research:
       - id: 860
         name: Dissection
         level: 1
@@ -1131,7 +1181,7 @@ frontier_doc:
         - BT
         - XG
       - id: 861
-        name: Carefull Study
+        name: Careful Study
         level: 2
         description: You are +1 on Defense rolls against Hits from Enemy Types you have encountered before. (Make note of Enemy Types encountered).
         effects:
@@ -1139,15 +1189,16 @@ frontier_doc:
       - id: 862
         name: Anatomy
         level: 3
-        description: You ter Critical Hits on To hit rolls of 5+ against Enemy Types you have encountered before. (Make note of Enemy Types encountered).
+        description: You get Critical Hits on To Hit rolls of 5+ against Enemy Types you have encountered before (Make note of Enemy Types encountered).
         effects:
           lore: 1
       - id: 863
         name: Conclusions
         level: 4
+        description: +1 Cunning and Defense 4+.
         effects:
           cunning: 1
-          initiative: 1
+          defense: 4
     starting_upgrades:
       expert_surgeon:
         id: 845
@@ -1219,7 +1270,7 @@ gambler:
         description: Your To Hit rolls of 6+ do +1 Damage. Whenever you Recover a Grit, you may also Recover 1 Fortune Token.
         tags:
         - XG
-      tricks_of_the_t:
+      tricks_of_the_trade:
       - id: 892
         name: Nimble Fingers
         level: 1
@@ -1229,7 +1280,9 @@ gambler:
       - id: 893
         name: Tell
         level: 2
-        description: For each To Hit roll of 1 an Enemy rolls when attacking you, you may cancel one of ihts other successful To Hit tolls on you.
+        description: For each To Hit roll of 1 an Enemy rolls when attacking you, you may cancel one of its other successful To Hit rolls on you.
+        effects:
+          fortune: 1
         tags:
         - AR
       - id: 894
@@ -1239,7 +1292,7 @@ gambler:
         effects:
           cunning: 1
       - id: 895
-        name: Make your Own Luck
+        name: Make Your Own Luck
         level: 4
         description: You start every Adventure with a Revive Token, usable only by you. Gain 25 XP any time you use it.
         effects:
@@ -1269,8 +1322,10 @@ gambler:
         name: Blow for Luck
         level: 3
         description: Once per turn, you may spend 1 Grit to Recover 1 Fortune or vice versa.
+        effects:
+          fortune: 1
         tags:
-        - XG
+        - GR
       - id: 899
         name: Let it Ride
         level: 4
@@ -1279,7 +1334,7 @@ gambler:
         - TT
       civilized:
       - id: 900
-        name: '`Well, I Say!`'
+        name: '"Well, I Say!"'
         level: 1
         description: Once per Adventure, you may Recover Fortune Tokens up to your Max.
         effects:
@@ -1288,7 +1343,7 @@ gambler:
         - XG
         - OA
       - id: 901
-        name: Affection
+        name: Affectation
         level: 2
         description: At the start of each Adventure, draw a Random Personal Item to use until the end of that Adventure/Town stay (this is in addition to your normal Personal Item).
         tags:
@@ -1297,22 +1352,28 @@ gambler:
       - id: 902
         name: Fancy Pants
         level: 3
-        description: 'You ar +1 Sanity and +1 Health for each of the following Clothing Items you have equipped: Hat, Belt, Coat, Pants, Torso, Gloves,Boots. You may not stay at the Camp Site in Town.'
+        description: 'You are +1 Sanity and +1 Health for each of the following Clothing Items you have equipped: Hat, Belt, Coat, Pants, Torso, Gloves, Boots. You may not stay at the Camp Site in Town.'
         tags:
-        - LT
+        - HL
+        - SY
       - id: 903
         name: Entourage
         level: 4
-        description: You only need to pay 50% of the Cost to Hire for any Allies hired. All Items and Tokens in Town cost you 20% less. (rounding up to the nearest $5)
+        description: You only need to pay 50% of the base 'Cost to Hire' for any Allies hired. All Items and Tokens in Town cost you 20% less. (Rounding up to the nearest $5)
+        effects:
+          fortune: 1
         tags:
-        - LT
+        - AL
+        - TW
       card_shark:
       - id: 904
         name: Play to Win
         level: 1
-        description: Your Poker Face ability now gives a bonus D6+2 x $50 instead, but also gives you an extra Unwanted Attention marker._+1 Fortune
+        description: Your Poker Face ability now gives a bonus D6+2 x $50 instead, but also gives you an extra Unwanted Attention marker.
+        effects:
+          fortune: 1
         tags:
-        - LT
+        - TW
       - id: 905
         name: Cutthroat
         level: 2
@@ -1324,14 +1385,19 @@ gambler:
       - id: 906
         name: Full House
         level: 3
+        description: +1 Cunning and Defense 3+.
         effects:
           cunning: 1
+          defense: 3
+        tags:
+        - AR
       - id: 907
         name: Aces High
         level: 4
-        description: If your Cunning is Higher than an Enemie's Initiative, you ar +1 on your To Hit rolls against that Enemy (6+ is a Critical Hit).
+        description: If your Cunning is higher than an Enemy's Initiative, you are +1 on your To Hit rolls assigned to that Enemy (6+ is a Critical Hit).
         tags:
-        - XD
+        - BT
+        - CH
     starting_upgrades:
       fancy_footwork:
         id: 889
@@ -1394,10 +1460,18 @@ geisha:
         tags:
         - HL
       graceful:
+      - id: 571
+        name: Twirl
+        level: 1
+        description: While you have a Parasol equipped, you may Re-roll one of your Melee To Hit rolls each turn.
+        effects:
+          agility: 1
+        tags:
+        - TT
       - id: 572
         name: Awareness
         level: 2
-        description: Once per turn, use 1 Grit to cancel the effect of a single Scavenge Card just drawn. Gain 10 XP. You may also roll an extra die for Scavenging.
+        description: Once per turn, use 1 Grit to cancel the effects of a single Scavenge card just drawn. Gain 10 XP. You may also roll an extra die for Scavenging.
         tags:
         - LT
         - TT
@@ -1447,7 +1521,7 @@ geisha:
       - id: 578
         name: Stunning Beauty
         level: 4
-        description: All Enemies adjacent to you are -1 Defence.
+        description: All Enemies adjacent to you are -1 Defense.
         effects:
           strength: 1
         tags:
@@ -1496,7 +1570,7 @@ geisha:
       - id: 583
         name: Crush
         level: 1
-        description: Adjacent Enemies may not Heal Wounds. At the end of your Activation you may remove 1 adjacent Corpse Token from the Board. Gain 10Xp.
+        description: Adjacent Enemies may not Heal Wounds. At the end of your Activation, you may remove 1 adjacent Corpse Token from the board. Gain 10 XP.
         tags:
         - BT
         - FA
@@ -1509,14 +1583,14 @@ geisha:
       - id: 585
         name: Sabotage
         level: 3
-        description: once per Fight, at the start of a turn, use 1 Grit to choose a single Enemy model that is Large size or smaller. Select one Ability on that Model`s Enemy Record Sheet. Until the end of the turn, that model looses the chosen Ability.
+        description: Once per Fight, at the start of a turn, use 1 Grit to choose a single Enemy model that is Large size or smaller. Select one Ability on that model's Enemy Record Sheet. Until the end of the turn, that model loses the chosen Ability.
         tags:
         - BT
         - AR
       - id: 586
         name: Eviscerate
         level: 4
-        description: Free Attack (once per turn) Use 2 Grit to do D6 Wounds, ignoring Defence to each Enemy adjacent to you.
+        description: Free Attack (Once per Turn): Use 2 Grit to do D6 Wounds, ignoring Defense, to each Enemy adjacent to you.
         effects:
           max_grit: 1
         tags:
@@ -1601,10 +1675,10 @@ gunslinger:
       - id: 145
         name: Through Shot
         level: 2
-        description: Any time you kill an Enemy with a Gun, you may immediately do a free Hit with that Gun to another Enemy in one of three spaces behind it.
+        description: Any time you kill an Enemy with a Gun, you may immediately do D6 Damage to another Enemy in one of the three spaces behind it.
         tags:
         - BT
-        - BD
+        - XD
       - id: 146
         name: Master of Killing
         level: 3
@@ -1616,10 +1690,11 @@ gunslinger:
       - id: 147
         name: Best Shot in the West
         level: 4
+        description: Ranged To Hit 2+.
         effects:
           ranged_to_hit: 2
         tags:
-        - BT
+        - SH
       showmanship:
       - id: 148
         name: Catch Phrase
@@ -1652,25 +1727,25 @@ gunslinger:
       - id: 152
         name: Ricochet Shots
         level: 1
-        description: Start with up to 2 Ricochet Shots in your Six-Shooter. (Hit Any Target)
+        description: Start with up to 2 Ricochet Shots in your Six-Shooter. May be used in addition to up to one other type of Ammo when fired.
         tags:
         - BT
       - id: 153
         name: Cerberus Shots
         level: 2
-        description: Start with up to 2 Cerberus Shots in your Six-Shooter. (Hits adjacent Enemies)
+        description: Start with up to 2 Cerberus Shots in your Six-Shooter.
         tags:
         - BT
       - id: 154
         name: Hellfire Shots
         level: 3
-        description: Start with up to 2 Hellfire Shots in your Six-Shooter. (Double Damage)
+        description: Start with up to 2 Hellfire Shots in your Six-Shooter.
         tags:
         - BT
       - id: 155
-        name: The right Tool
+        name: The Right Tool
         level: 4
-        description: You may start each Adventure with any mix of Shot Types in your Six-Shooter.
+        description: You may start each Adventure with any mix of Shot Types in your Six-Shooter Template.
         effects:
           max_grit: 1
         tags:
@@ -1777,8 +1852,14 @@ indian_scout:
         tags:
         - MV
       tracking:
+      - id: 230
+        name: '"This Way"'
+        level: 1
+        description: Once per turn, use 1 Grit to discard and re-draw a Map card just drawn.
+        tags:
+        - TT
       - id: 231
-        name: Know your Prey
+        name: Know Your Prey
         level: 2
         description: Once per turn, you may Re-roll a Damage roll for one of your Hits.
         tags:
@@ -1844,17 +1925,18 @@ indian_scout:
         - MV
         - XG
       - id: 239
-        name: Warriors Spirit
+        name: Warrior's Spirit
         level: 2
-        description: You may noe Activate before Enemies at your Initiative level.
+        description: You may now Activate before Enemies at your Initiative level.
         effects:
           spirit: 1
         tags:
         - BT
         - MV
       - id: 240
-        name: Warriors Heart
+        name: Warrior's Heart
         level: 3
+        description: Spirit Armor 5+.
         tags:
         - AR
       - id: 241
@@ -1879,7 +1961,7 @@ indian_scout:
         tags:
         - SD
       - id: 244
-        name: Cleaning Ritual
+        name: Cleansing Ritual
         level: 3
         description: Use 2 Grit to remove a Corruption Point from yourself or an adjacent Hero.
         effects:
@@ -1887,7 +1969,7 @@ indian_scout:
         tags:
         - HL
       - id: 245
-        name: Vengefull Spirit
+        name: Vengeful Spirits
         level: 4
         description: Once per Fight, use 2 Grit to do one automatic Hit to every Enemy on your Map Tile. Heal 1 Sanity Damage for each Hit done.
         tags:
@@ -1988,9 +2070,9 @@ jargono_native:
       - id: 807
         name: Fungus Grower
         level: 2
-        description: You gain 1 Swamp Fungus Side Bag Token at the start of each Adventrue.
+        description: You gain 1 Swamp Fungus Side Bag Token at the start of each Adventure.
         tags:
-        - LT
+        - SB
         - OA
       - id: 808
         name: Tribal Warrior
@@ -2001,9 +2083,9 @@ jargono_native:
         tags:
         - HL
       - id: 809
-        name: Anacestor`s Favor
+        name: Ancestor's Favor
         level: 4
-        description: Whenever you kill a Large (or bigger) Enemy, you may move the Darkness one back on the Depth Track (does not trigger special spaces moved back through).
+        description: Whenever you kill a Large (or bigger) Enemy, you may move the Darkness back one space on the Depth Track (does not trigger special spaces moved back through).
         effects:
           spirit: 1
         tags:
@@ -2016,10 +2098,7 @@ jargono_native:
         effects:
           strength: 1
         tags:
-        - BT
-        - XG
-        - AR
-        - OA
+        - GR
       - id: 811
         name: Shield Bash
         level: 2
@@ -2033,16 +2112,20 @@ jargono_native:
         name: Shield Charge
         level: 3
         description: Use 1 Grit while you have a Shield equipped, to move through other models this turn. Each model moved through takes 2 Wounds, ignoring Defense (limit once per model).
+        effects:
+          max_grit: 1
         tags:
         - BT
         - XD
         - MV
       - id: 813
-        name: Hornored Champion
+        name: Honored Champion
         level: 4
-        description: Unknown. Help Completing the Database by typing the effect into the Feedback field and I will add it. Thanks.
+        description: Melee To Hit 3+.
         effects:
           melee_to_hit: 3
+        tags:
+        - BT
       ferocity:
       - id: 814
         name: Jumping Attack
@@ -2066,6 +2149,8 @@ jargono_native:
         effects:
           strength: 1
           combat: 1
+        tags:
+        - BT
       - id: 817
         name: Fury of Jargono
         level: 4
@@ -2104,7 +2189,7 @@ jargono_native:
       - id: 821
         name: Master of the Hunt
         level: 4
-        description: You gain +2 Combat and +2 Shot whith any Bow you are using, while there are one or more Extra Large (or bigger) Enemies on the Board.
+        description: You gain +2 Combat and +2 Shots with any Bow you are using, while there are one or more Extra Large (or bigger) Enemies on the board.
         tags:
         - BT
         - BD
@@ -2178,22 +2263,22 @@ lawman:
         - BT
         - MV
       - id: 263
-        name: Reasure
+        name: Reassure
         level: 2
-        description: Once per turn, use 1 Grit to prevent D6 Wounds od Sanit Damage that another Hero would take. Gain 10XP.
+        description: Once per turn, use 1 Grit to prevent D6 Wounds or Sanity Damage that another Hero would take. Gain 10 XP.
         tags:
         - BT
         - HL
       - id: 264
         name: Teamwork
         level: 3
-        description: use 2 Grit to add your Skill value to another Heros Skill for a single test. If sucessfull gain 25XP.
+        description: Use 2 Grit to add your Skill value to another Hero's Skill for a single test. If the test is successful, gain 25 XP.
         tags:
         - BD
       - id: 265
         name: Battle Plan
         level: 4
-        description: Any time you roll a 1 for Move, all Heroes on your Map Tile Recover 1 Grit. Gain 15XP for each Grit Recvered.
+        description: Any time you roll a 1 for Move, all Heroes on your Map Tile may Recover 1 Grit. Gain 15 XP for each Grit Recovered.
         tags:
         - XG
         - MV
@@ -2213,12 +2298,12 @@ lawman:
       - id: 268
         name: Temper
         level: 3
-        description: Once per turn, use 2 Grit to add P Damageto one of your Hits, or 2P Damage if you are at less then half Health.
+        description: Once per turn, use 2 Grit to add P Damage to one of your Hits, or 2P Damage if you are at less than half Health.
         tags:
         - BT
         - XD
       - id: 269
-        name: Never Gives up
+        name: Never Gives Up
         level: 4
         description: While KOd, at the start of each turn, roll a D6. On 5 or 6, Heal D6 Wounds/Sanity and place your model back on the board.
         tags:
@@ -2241,12 +2326,13 @@ lawman:
       - id: 272
         name: Cool Head
         level: 3
-        description: When using Laying Down the Law, you may nor Re-roll any number of your To Hits rolls.
+        description: When using Laying Down the Law, you may now Re-roll any number of your To Hit rolls.
         tags:
         - BD
       - id: 273
         name: Justice Never Sleeps
         level: 4
+        description: +1 Initiative and +1 Max Grit.
         effects:
           initiative: 1
           max_grit: 1
@@ -2268,14 +2354,14 @@ lawman:
           combat: 1
           max_grit: 1
       - id: 276
-        name: Learn to Live With It
+        name: Learning to Live With It
         level: 3
         description: Any time you kill an Enemy, Heal 2 Sanity Damage.
         tags:
         - BT
         - HL
       - id: 277
-        name: Judge, Jury and Execution
+        name: Judge, Jury and Executioner
         level: 4
         description: Use 1 Grit to make all your Attacks get Critical Hits on rolls of 5+ untill the end of the turn.
         tags:
@@ -2399,16 +2485,15 @@ orphan:
         tags:
         - MV
       - id: 300
-        name: Over your Head
+        name: Over Your Head
         level: 3
-        description: 'While there are no other Heroes on your Map Tile, you are:'
+        description: 'While there are no other Heroes on your Map Tile, you are Defense 3+.'
         effects:
           max_grit: 1
         tags:
-        - BT
         - AR
       - id: 301
-        name: I can Handle it Myself
+        name: '"I Can Handle it Myself!"'
         level: 4
         description: Once per turn, use 1 Grit to force any single die to be Re-rolled even if it has already been Re-rolled.
         tags:
@@ -2421,6 +2506,8 @@ orphan:
           strength: 1
           combat: 1
           health: 2
+        tags:
+        - BT
       - id: 303
         name: Toe-to-Toe
         level: 2
@@ -2450,7 +2537,7 @@ orphan:
         - HL
       ambition:
       - id: 306
-        name: Growing up fast
+        name: Grown Up Fast
         level: 1
         description: When rolling for Discovery on your Orphan Mission, you may roll 1 extra die, then choose one die to discard.
         effects:
@@ -2458,7 +2545,7 @@ orphan:
         tags:
         - BD
       - id: 307
-        name: I am not a kid
+        name: '"I''m Not a Kid"'
         level: 2
         description: Once per turn, you may take D3 Corruption Hits to Recover a Grit. May also be used once per Town Stay.
         effects:
@@ -2477,7 +2564,9 @@ orphan:
       - id: 309
         name: All In
         level: 4
-        description: Choose one of the Starting Upgrades of your Secondary Hero Class to acuire. This includes any Gear that goes with it.
+        description: Choose one of the Starting Upgrades of your Secondary Hero Class to acquire. This includes any Gear that goes with it.
+        tags:
+        - OA
       mission:
       - id: 743
         name: Find Yer` Kin
@@ -2610,13 +2699,13 @@ outlaw:
         - BD
         - CH
       - id: 785
-        name: Gun Fighter
+        name: Gunfighter
         level: 2
-        description: once per Turn, you may Re-roll one of you To Hit rolls for each Outlaw Pistol you are fireing.
+        description: Once per turn, you may Re-roll one of your To Hit rolls for each Outlaw Pistol you are firing.
         effects:
           max_grit: 1
         tags:
-        - TT
+        - RR
       - id: 786
         name: Wild at Heart
         level: 3
@@ -2626,7 +2715,7 @@ outlaw:
         tags:
         - TT
       - id: 787
-        name: YEEE-HAWW
+        name: '"Yeee-Haww!"'
         level: 4
         description: Your Hits with the Outlaw Pistol are Damage +1 (or +2 against a target with Defense 4 or Higher).
         effects:
@@ -2662,14 +2751,17 @@ outlaw:
       - id: 791
         name: Dead or Alive
         level: 4
+        description: Willpower 3+.
         effects:
+          willpower: 3
           health: 10
-          side_bag_size: 5
+        tags:
+        - WP
       charm:
       - id: 792
         name: Charisma
         level: 1
-        description: At the end of each turn, you may Heal D3 Sanuty from one adjacent Hero.
+        description: At the end of each turn, you may Heal D3 Sanity from one adjacent Hero.
         effects:
           health: 2
         tags:
@@ -2677,12 +2769,11 @@ outlaw:
       - id: 793
         name: Wink
         level: 2
-        description: Once per Fight, you may take 1 Coruption Hit and gain 10XP to give another Hero +3 Initiative until the end of the turn.
+        description: Once per Fight, you may take 1 Corruption Hit and gain 10 XP to give another Hero +3 Initiative until the end of the turn.
         effects:
           luck: 1
         tags:
-        - BT
-        - MV
+        - DS
       - id: 794
         name: Wisecrack
         level: 3
@@ -2695,7 +2786,7 @@ outlaw:
       - id: 795
         name: Redemption
         level: 4
-        description: Any time you are KO`d, you may Heal D6 Wounds/Sanity (anuy mix) from every other Hero. You may then immediately Recover on the D6 roll of 5+ (still roll for Injury/Madness).
+        description: Any time you are KO'd, you may Heal D6 Wounds/Sanity (any mix) from every other Hero. You may then immediately Recover on the D6 roll of 5+ (still roll for Injury/Madness).
         tags:
         - HL
       on_the_run:
@@ -2707,7 +2798,7 @@ outlaw:
         - BT
         - MV
       - id: 797
-        name: Patch me up Doc!
+        name: '"Patch me up Doc!"'
         level: 2
         description: Once per Town visit, while at the Doc`s Office, use 1 Grit to get a Surgery for free.
         effects:
@@ -2815,6 +2906,7 @@ preacher:
       - id: 179
         name: Divine Protection
         level: 4
+        description: Defense 4+.
         tags:
         - AR
       wrath:
@@ -2825,7 +2917,7 @@ preacher:
       - id: 181
         name: Holy Strike
         level: 2
-        description: Once per turn, you may Re-roll one of you To Hit rolls.
+        description: Once per turn, you may Re-roll one of your To Hit rolls.
         tags:
         - BT
         - TT
@@ -2836,7 +2928,7 @@ preacher:
         effects:
           combat: 1
       - id: 183
-        name: Fronthing Rage
+        name: Frothing Rage
         level: 4
         description: Whenever you kill an adjacent Enemy, before assigning any more Hits, you may Move up to 2 spaces in any direction, ignoring escape tests.
         tags:
@@ -2869,7 +2961,7 @@ preacher:
       - id: 187
         name: Holy Revolution
         level: 4
-        description: Any time you kill a Deamon, every Hero on your Map Tile may Heal 1 Wound or 1 Sanity Damage.
+        description: Any time you kill a Demon, every Hero on your Map Tile may Heal 1 Wound or 1 Sanity Damage.
         tags:
         - BT
         - HL
@@ -2885,7 +2977,7 @@ preacher:
       - id: 189
         name: Tools of the Damned
         level: 2
-        description: All of you Attacks are +1 Damage against Deamon Enemies.
+        description: All of your Attacks are +1 Damage against Demon Enemies.
         effects:
           lore: 1
         tags:
@@ -2894,7 +2986,7 @@ preacher:
       - id: 190
         name: Stories of the Void
         level: 3
-        description: All you Attacks are +1 Damage against Void Enemies.
+        description: All of your Attacks are +1 Damage against Void Enemies.
         effects:
           lore: 1
         tags:
@@ -3050,9 +3142,11 @@ prospector:
       - id: 278
         name: Impressive Facial Hair
         level: 1
-        description: Once per Adventure, you may tug your facial hair to Recover Grid up to your Max Grit.
+        description: Once per Adventure, you may tug at your facial hair to Recover Grit up to your Max Grit.
+        effects:
+          max_grit: 1
         tags:
-        - XG
+        - GR
         - OA
       - id: 279
         name: Crazed
@@ -3067,6 +3161,8 @@ prospector:
         name: Gold Fever
         level: 3
         description: During an Adventure, once per turn, when collecting Gold, you may recover 1 Grit.
+        effects:
+          max_grit: 1
         tags:
         - LT
         - XG
@@ -3083,16 +3179,15 @@ prospector:
       - id: 282
         name: Every Rock
         level: 1
-        description: You may Scanenge End Caps as though they were full Map Tiles (not including Gates).
+        description: You may now Scavenge End Caps as though they were full Map Tiles (not including Gate End Caps).
         effects:
           move: 1
         tags:
         - LT
-        - MV
       - id: 283
         name: Lucky Bugger
         level: 2
-        description: When using your Expert Miner ability, you may make a Luck 6+ test. if passed, Tripple the amount collected instead.
+        description: When using your Expert Miner ability, you may make a Luck 6+ test. If passed, Triple the amount collected instead.
         effects:
           luck: 1
         tags:
@@ -3100,12 +3195,11 @@ prospector:
       - id: 284
         name: Squint Eye
         level: 3
-        description: Once per turn, after drawing a Gear or Atrifact Card, you may discard it and Re-draw.
+        description: Once per turn, after drawing a Gear or Artifact card, you may discard it and Re-draw.
         effects:
           max_grit: 1
         tags:
         - LT
-        - TT
       - id: 285
         name: Master Scavenger
         level: 4
@@ -3115,7 +3209,7 @@ prospector:
         - SD
       mining:
       - id: 286
-        name: Good Find!
+        name: '"Good Find!"'
         level: 1
         description: After any Hero in the Posse collects Gold from a Loot or Scavenge card, they may collect an extra 25$.
         effects:
@@ -3135,13 +3229,14 @@ prospector:
         effects:
           agility: 1
           combat: 1
+        tags:
+        - BT
       - id: 289
         name: Mining Guide
         level: 4
-        description: Once per turn, while hoilding the Lantern, you may use 1 Grit to Re-roll one of the dice for the Hold Back the Darkness roll.
+        description: Once per turn, while holding the Lantern, you may spend 1 Grit to Re-roll one of the dice for the Hold Back the Darkness roll.
         tags:
         - SD
-        - TT
       claim_jumper:
       - id: 290
         name: Wheeler Dealer
@@ -3160,7 +3255,7 @@ prospector:
         tags:
         - LT
       - id: 292
-        name: It is Mine!
+        name: '"It''s Mine!"'
         level: 3
         description: You gain the Keyword Outlaw and may now use Shotgun Ranged Weapons.
         effects:
@@ -3168,9 +3263,9 @@ prospector:
         tags:
         - BT
       - id: 293
-        name: All Mine!
+        name: '"All Mine!"'
         level: 4
-        description: While carrying Items of Weight 4 or more you are
+        description: While carrying 4 Weight or more worth of Items, you are Defense 3+.
         tags:
         - AR
     starting_upgrades:
@@ -3249,7 +3344,7 @@ rancher:
       - id: 247
         name: Rapid Reload
         level: 2
-        description: You get +1 shot with any two handed Gun.
+        description: You get +1 Shot with any Gun.
         tags:
         - BT
         - BD
@@ -3267,11 +3362,11 @@ rancher:
         tags:
         - XD
         - CH
-      frontier_suriva:
+      frontier_survival:
       - id: 250
         name: Dressed for Adventure
         level: 1
-        description: you gain +2 Health for each Clothing Item you wear. Clothing Items dont have weight.
+        description: You gain +2 Health for each Clothing Item you wear. Clothing Items do not count against your Carrying Limit.
         tags:
         - HL
       - id: 251
@@ -3283,7 +3378,7 @@ rancher:
         tags:
         - MV
       - id: 252
-        name: I have seen worse!
+        name: '"I''ve Seen Worse!"'
         level: 3
         description: Use 2 Grit while KOd to Heal D6+2 Wounds/Sanity (any mix) and place your model back on the board.
         tags:
@@ -3291,6 +3386,7 @@ rancher:
       - id: 253
         name: Up Close and Personal
         level: 4
+        description: Melee To Hit 3+.
         effects:
           melee_to_hit: 3
         tags:
@@ -3299,14 +3395,15 @@ rancher:
       - id: 254
         name: Ready for Action
         level: 1
-        description: You may now carry twise as many Tokens in your Side Bag.
+        description: You may now carry twice as many Tokens in your Side Bag.
         tags:
         - LT
       - id: 255
-        name: Is That All You Got?
+        name: Is That All You've Got?
         level: 2
+        description: Willpower 3+.
         tags:
-        - LT
+        - WP
       - id: 256
         name: Fisticuffs
         level: 3
@@ -3317,13 +3414,14 @@ rancher:
       - id: 257
         name: Shrug it Off
         level: 4
+        description: Defense 3+.
         effects:
           max_grit: 1
         tags:
         - AR
       smithing:
       - id: 258
-        name: Void Enchantment
+        name: Void Enhancement
         level: 1
         description: Once per turn, you may use 1 Dark Stone to add +D6 Damage to one of your Hits.
         effects:
@@ -3342,11 +3440,11 @@ rancher:
       - id: 260
         name: Refinement
         level: 3
-        description: You may use 12 Dark Stone to add a +1 Damage Mod to a Weapon. It has the Darkstone symbol now.
+        description: You may use 12 Dark Stone to fill an Upgrade Slot on a Gun or Hand Weapon. That Item is now +1 Damage and has Dark Stone icon.
         tags:
         - LT
       - id: 261
-        name: Dark Stoen Trap
+        name: Dark Stone Trap
         level: 4
         description: Use 2 Grit to drop a Dark Stone in an adjacent space during Move. As an Attack, detonate it, doing 2D6 Damage in the same and adjacent spaces.
         tags:
@@ -3437,7 +3535,7 @@ saloon_girl:
         - BT
         - XD
       - id: 82
-        name: I can take care of Myself
+        name: '"I Can Take Care of Myself!"'
         level: 3
         description: Once per Adventure, prevent all damage you would take from a single source.
         effects:
@@ -3465,13 +3563,13 @@ saloon_girl:
       - id: 85
         name: Rough and Tumble
         level: 2
-        description: You may now use one handed Guns, not just Guns with the Keyword Light.
+        description: You may now use any Gun, not just Guns with the Keyword Light.
         effects:
           health: 3
         tags:
         - BT
       - id: 86
-        name: Never a dull Moment
+        name: Never a Dull Moment
         level: 3
         description: Any time you roll a No Event on a Town Location Chart, gain 25XP and D6*10$.
         effects:
@@ -3479,15 +3577,15 @@ saloon_girl:
         tags:
         - LT
       - id: 87
-        name: Hit em Where it Hurts
+        name: Hit 'Em Where it Hurts
         level: 4
-        description: Use 1 Grit to ignore an Enemys Defense of one of your Hits. No effect on Tough Enemies.
+        description: Use 1 Grit to ignore an Enemy's Defense for one of your Hits. No effect on Tough Enemies.
         effects:
           max_grit: 1
         tags:
         - BT
         - CH
-      acrobatic:
+      acrobatics:
       - id: 88
         name: Sleight of Hand
         level: 1
@@ -3497,7 +3595,7 @@ saloon_girl:
         - LT
         - BD
       - id: 89
-        name: Light on your Feet
+        name: Light on Your Feet
         level: 2
         effects:
           agility: 1
@@ -3506,7 +3604,7 @@ saloon_girl:
         tags:
         - MV
       - id: 90
-        name: Slip by
+        name: Slip By
         level: 3
         description: You automatically succeed at all Escape tests.
         effects:
@@ -3514,7 +3612,7 @@ saloon_girl:
         tags:
         - MV
       - id: 91
-        name: Fast as lightning
+        name: Fast as Lightning
         level: 4
         description: 'Free Attack: Once per Fight during your Move, do 1 Hit to up to 3 Enemies adjacent to you.'
         tags:
@@ -3523,7 +3621,7 @@ saloon_girl:
       - id: 92
         name: Gentle Manner
         level: 1
-        description: You now gain an extra 5XP per Wound/Sanity Heal from an other Hero.
+        description: You now gain an extra +5 XP per Wound/Sanity that you Heal from another Hero.
         effects:
           sanity: 3
         tags:
@@ -3543,7 +3641,7 @@ saloon_girl:
         effects:
           cunning: 1
       - id: 95
-        name: What you last Expect
+        name: What You Least Expect
         level: 4
         description: Melee To Hit 3+.
         tags:
@@ -3608,23 +3706,37 @@ samurai_warrior:
         tags:
         - BT
       battle_tactics:
+      - id: 507
+        name: Battle Tested
+        level: 1
+        description: New Warrior Samurai Battle Tactic.
+        effects:
+          luck: 1
+        tags:
+        - BT
       - id: 508
-        name: Warrior`s Training
+        name: Warrior's Training
         level: 2
-        description: New Warrior Samurai Battle Tactic
+        description: New Warrior Samurai Battle Tactic.
         effects:
           max_grit: 1
       - id: 509
         name: Unrelenting Resolve
         level: 3
-        description: New Warrior Samurai Battle Tactic
+        description: New Warrior Samurai Battle Tactic.
         effects:
           initiative: 1
+        tags:
+        - BT
       - id: 510
         name: Lord of War
         level: 4
+        description: Melee To Hit 3+. +1 Max Fury.
         effects:
           melee_to_hit: 3
+          max_fury: 1
+        tags:
+        - BT
       fury:
       - id: 511
         name: Growing Rage
@@ -3636,7 +3748,9 @@ samurai_warrior:
       - id: 512
         name: Shout at the Darkness
         level: 2
-        description: Once per turn spend 3 Fury to cancel a Darkness card on a D6 roll of 3+. +1 Max Fury
+        description: Once per turn, spend 3 Fury to cancel a Darkness card on a D6 roll of 3+. +1 Max Fury.
+        effects:
+          max_fury: 1
         tags:
         - XG
         - SD
@@ -3652,16 +3766,18 @@ samurai_warrior:
       - id: 514
         name: Fury Unleashed
         level: 4
-        description: Once per Fight, you may spend 1 any nuymber of Fury to add +1 Damage each to one of your Combar Hits. +1 Max Fury
+        description: Once per Fight, you may spend any number of Fury to add +1 Damage each to one of your Combat Hits. +1 Max Fury.
+        effects:
+          max_fury: 1
         tags:
         - BT
         - XD
         - XG
       way_of_the_warr:
       - id: 515
-        name: Defence Discipline
+        name: Defense Discipline
         level: 1
-        description: Once er Fight, you may add +1 to all of your Armor rolls just rolled.
+        description: Once per Fight, you may add +1 to all of your Armor rolls just rolled.
         effects:
           max_grit: 1
         tags:
@@ -3680,7 +3796,7 @@ samurai_warrior:
       - id: 517
         name: Movement Discipline
         level: 3
-        description: Whenever you roll a 1 for Movem you also gain D3 Fury.
+        description: Whenever you roll a 1 for Move, you may also gain D3 Fury.
         effects:
           move: 1
         tags:
@@ -3689,7 +3805,7 @@ samurai_warrior:
       - id: 518
         name: Precise Strikes
         level: 4
-        description: Your Melee to Hit rolls of 1 may be assigned to targets as they were Hits, doing D3 Wounds Each, ignoring Defence.
+        description: Your Melee To Hit rolls of 1 may be assigned to targets as though they were Hits, doing D3 Wounds each, ignoring Defense.
         effects:
           strength: 1
         tags:
@@ -3717,13 +3833,15 @@ samurai_warrior:
       - id: 521
         name: Stalwart
         level: 3
-        description: For Each Clothing Item you Have Equipped, you are +1 Health and +1 Sanity (Limit +5 each)
+        description: For each Clothing Item you have Equipped, you are +1 Health and +1 Sanity (max +5 each).
+        effects:
+          corrupt_resist: 1
         tags:
         - AR
       - id: 522
         name: Battle Formation
         level: 4
-        description: you are +1 Combat for each other Hero or Ally adjacent to you (max +2)
+        description: You are +1 Combat for each other Hero or Ally adjacent to you (max +2).
         effects:
           cunning: 1
         tags:
@@ -3790,17 +3908,25 @@ soldier:
         - BT
         - BD
       warfare:
+      - id: 555
+        name: Rifle Butt
+        level: 1
+        description: While you have any Gun equipped, you are +2 Combat.
+        effects:
+          initiative: 1
+        tags:
+        - BT
       - id: 556
         name: Double Shot (Rifle)
         level: 2
-        description: Once per turn, when you kill an Enemy with a Rifle you gain +1 Shot with that Rifle.
+        description: Once per turn, when you kill an Enemy with a Rifle, you gain +1 Shot with that Rifle.
         tags:
         - BT
         - BD
       - id: 557
         name: Banzai!
         level: 3
-        description: Once per Fight, use 1 Grit to gain +D6 Move, ignore Escape tests, and all your Hits are +2 Damage until the end of the turn.
+        description: Once per Fight, use 1 Grit to gain +D6 Move, ignore Escape tests, and all of your Combat Hits are +2 Damage until the end of the turn.
         effects:
           initiative: 1
         tags:
@@ -3817,9 +3943,9 @@ soldier:
         - BD
       defender:
       - id: 559
-        name: Team Defence
+        name: Team Defense
         level: 1
-        description: Every other Hero adjacent to you may Re-roll one of theid Defence rolls per turn. If this Re-rolled Defence is successful, you gain 5XP.
+        description: Every other Hero adjacent to you may Re-roll one of their Defense rolls per turn. If this Re-rolled Defense is successful, you gain 5 XP.
         tags:
         - LT
         - AR
@@ -3881,27 +4007,30 @@ soldier:
         - BD
       veteran:
       - id: 567
-        name: Surivor
+        name: Survivor
         level: 1
-        description: Once per turn, add =1 to al of your Armor rolls just made.
+        description: Once per turn, add +1 to all of your Armor rolls just made.
         tags:
         - AR
       - id: 568
         name: Deflect
         level: 2
-        description: Once per turn, you may force an Enemy to Re-roll on of its To Hit rolls asigned to you.
+        description: Once per turn, you may force an adjacent Enemy to Re-roll one of its To Hit rolls against you.
         tags:
         - TT
         - AR
       - id: 569
         name: Tough as Nails
         level: 3
-        description: Improve the Armor value of Any Armor you have equipped by 1. For Example a Armor 5+ becomes 4+. (max armor 3+)
+        description: Increase the Armor value by 1 of any Armor you have equipped. ex. - Armor 5+ becomes Armor 4+ (max Armor 3+).
         tags:
         - AR
       - id: 570
         name: Last Man Standing
         level: 4
+        description: Defense 3+.
+        effects:
+          defense: 3
         tags:
         - AR
     starting_upgrades:
@@ -3977,18 +4106,25 @@ traveling_monk:
         tags:
         - XG
       yamabushi:
+      - id: 539
+        name: Trained from Birth
+        level: 1
+        description: Once per turn, use 1 Grit to add +2 Damage to one of your Combat Hits (or +3 against a Demon Enemy).
+        tags:
+        - XD
       - id: 540
         name: Ki Block
         level: 2
-        description: Once per turn, spend Ki equal to the Damage you or another adjacent Hero just took from a single Hit to prevent that Damage. +1 Max Ki
+        description: Once per turn, spend Ki equal to the Damage you or another adjacent Hero just took to prevent that Damage. +1 Max Ki.
         tags:
         - TT
         - XG
       - id: 541
         name: Warrior Monk
         level: 3
+        description: Defense 3+.
         effects:
-          max_grit: 1
+          defense: 3
         tags:
         - XG
         - AR
@@ -4068,18 +4204,18 @@ traveling_monk:
         tags:
         - AR
       - id: 552
-        name: Between Wolds
+        name: Between Worlds
         level: 2
-        description: While in on other Wolrd, you roll 1 extra die on your Skill tests.
+        description: While in an OtherWorld, you roll 1 extra die on all Skill tests.
         effects:
           lore: 1
         tags:
         - BD
         - OW
       - id: 553
-        name: Known Terror
+        name: Knows No Terror
         level: 3
-        description: All of your Attacks are +1 Damage against Undead and Demon Enemies. You are immune to the Enemy Abilities Terror and Unspeakable Terror
+        description: All of your Attacks are +1 Damage against Undead and Demon Enemies. You are immune to the Enemy Abilities Terror and Unspeakable Terror.
         tags:
         - XD
         - AR
@@ -4161,7 +4297,7 @@ us_marshal:
         - HL
       traveler:
       - id: 34
-        name: A Story to tell
+        name: A Story to Tell
         level: 1
         description: You gain extra movement each turn equal to your Lore.
         effects:
@@ -4203,7 +4339,7 @@ us_marshal:
         - BT
         - BD
       - id: 70
-        name: I Dont Think So
+        name: '"I Don''t Think So!"'
         level: 3
         description: Once per turn, you may take a Corruption Hit to force an Enemy on your Map Tile to Re-Roll a single die just rolled.
         tags:
@@ -4219,7 +4355,7 @@ us_marshal:
         - XD
       honor:
       - id: 72
-        name: Look Out!
+        name: '"Look Out!"'
         level: 1
         description: Use 1 Grit to transfer all Hits just taken by an adjacent Hero to yourself (before Defense rolls). Gain 10 XP for each Hit Transferred.
         tags:
@@ -4250,7 +4386,7 @@ us_marshal:
       - id: 76
         name: Focus
         level: 1
-        description: You ne longer need to target adjacent Enemies with your Ranged Attacks.
+        description: You no longer need to target adjacent Enemies first with Ranged Attacks.
         effects:
           max_grit: 1
         tags:
@@ -4272,7 +4408,7 @@ us_marshal:
       - id: 79
         name: End of the Line
         level: 4
-        description: Once per turn, use 3 Grit to do a automatic Hit on every Enemy on your Map Tile. These Hits use the D8 for Damage.
+        description: Once per turn, use 3 Grit to do one automatic Hit to every Enemy on your Map Tile. These Hits use the D8 for Damage.
         tags:
         - BT
         - XD
@@ -4333,24 +4469,6 @@ wandering_samurai:
         section: CHARACTER SHEET
         description: You may not use Guns or Explosives, and may not voluntarily Flee from an Adventure (though the rest of the Hero Posse may Flee without you).
     skill_trees:
-      general:
-      - id: 757
-        name: Not Complete
-        description: This class is not fully added to the database. Help complete it by typing the missing Skills/Items down into the Feedback or upload an image. Thanks.
-      ability_card:
-      - id: 868
-        name: Quiet Traveler
-        description: Gain D3+1 Fury at the start of every Fight. Your Handed Weapons only take for you to use.
-        tags:
-        - BT
-        - XG
-      - id: 869
-        name: Sword Master
-        description: Rapid Strike (Blade)Any time you kill an Enemy with a Combat Hit using a Blade Hand Weapon, you immediately gain +1 Combat for that Attack (Limit +3).
-        tags:
-        - BT
-        - BD
-        - FA
       battle_tactics:
       - id: 870
         name: Battle Ready
@@ -4358,57 +4476,67 @@ wandering_samurai:
         description: New Wanderer Samurai Battle Tactic.
         effects:
           agility: 1
+        tags:
+        - BT
       - id: 871
         name: Fighter's Training
         level: 2
         description: New Wanderer Samurai Battle Tactic.
         effects:
           max_grit: 1
+        tags:
+        - BT
       - id: 872
         name: Warrior's Resolve
         level: 3
         description: New Wanderer Samurai Battle Tactic.
         effects:
           combat: 1
+        tags:
+        - BT
       - id: 873
         name: Master of War
         level: 4
-        description: At the start of each adventure, draw a temporary Samurai Battle Tacktic. This is one use, only for this Adventure, that may be played without spending Fury.
+        description: At the start of each Adventure, draw a temporary Wanderer Samurai Battle Tactic. This is one use, only for this Adventure, that may be played without spending Fury.
         tags:
         - OA
-        - XG
+        - BT
       fury:
       - id: 874
         name: Battle Yell
         level: 1
-        description: Any time you kill an Enemy with a Combat Hit, gain 1 Fury. +1 Max Fury
+        description: Any time you kill an Enemy with a Combat Hit, gain 1 Fury.
+        effects:
+          max_fury: 1
         tags:
-        - BT
-        - XG
+        - FU
       - id: 875
         name: Extra Effort
         level: 2
-        description: Once per turn, you may spend 2 Fury each to add dice to any skill test you are making. +1 Max Fury
+        description: Once per turn, you may spend 2 Fury each to add extra dice to any Skill test you are making.
+        effects:
+          max_fury: 1
         tags:
-        - BD
+        - FU
       - id: 876
         name: Unleashed
         level: 3
-        description: Once per Adventure, gain Fury up to Max Fury for free. +1 Max Fury
+        description: Once per Adventure, gain Fury up to your Max Fury for free.
         effects:
           max_grit: 1
+          max_fury: 1
         tags:
-        - XG
+        - FU
         - OA
       - id: 877
         name: Master of Fury
         level: 4
-        description: Any time you spend Fury, add 1 extra Fury to the total spent, for Free.
+        description: Any time you spend Fury, add 1 extra Fury to the total spent, for free.
         effects:
           initiative: 1
         tags:
-        - XG
-      way_of_the_swor:
+        - FU
+      way_of_the_sword:
       - id: 878
         name: Control Discipline
         level: 1
@@ -4416,7 +4544,7 @@ wandering_samurai:
         effects:
           cunning: 1
         tags:
-        - BT
+        - BD
         - XD
       - id: 879
         name: Power Discipline
@@ -4426,19 +4554,22 @@ wandering_samurai:
           strength: 1
         tags:
         - BD
+        - FU
       - id: 880
         name: Mental Discipline
         level: 3
         description: Once per Fight, at the start of a turn, you may reduce your Initiative by any amount (minimum 1). Gain Fury equal to the amount it was reduced by.
+        effects:
+          spirit: 1
         tags:
-        - XG
+        - FU
       - id: 881
         name: Flashing Steel
         level: 4
         description: While you have a Blade Item equipped, you are +1 Damage on your Combat Hits, and once per turn, you may Re-roll all of your failed Defense rolls just rolled.
         tags:
         - BD
-        - TT
+        - AR
       journeyman:
       - id: 882
         name: On the Road
@@ -4448,26 +4579,34 @@ wandering_samurai:
           lore: 1
           move: 1
         tags:
-        - LT
+        - SB
         - OA
       - id: 883
-        name: Calm Extrerior
+        name: Calm Exterior
         level: 2
         description: Once per turn, you may spend 2 Grit to gain Fury.
         effects:
           max_grit: 1
+        tags:
+        - FU
+        - GR
       - id: 884
         name: Don't Make Him Angry
         level: 3
-        description: Once per Trave, you may spend 1 Grit to cancel a Travel Hazard (before any dice are rolled for it).
+        description: Once per Travel, you may spend 1 Grit to cancel a Travel Hazard (before any dice are rolled for it).
         effects:
           combat: 1
         tags:
-        - TT
+        - TV
       - id: 885
-        name: Deth before Dishoner
+        name: Death before Dishonor
         level: 4
-        description: +2 Max Fury
+        description: Willpower 3+.
+        effects:
+          willpower: 3
+          max_fury: 2
+        tags:
+        - WP
     starting_upgrades:
       ronin:
         id: 867
@@ -4532,10 +4671,18 @@ sorceress:
         - BT
         - FA
       elemental_maste:
+      - id: 523
+        name: Conjuring
+        level: 1
+        description: New Elemental Magik Spell.
+        tags:
+        - FA
       - id: 524
-        name: Incarnatation
+        name: Incantations
         level: 2
-        description: New Elemental Magik Spell +1 Mana
+        description: New Elemental Magik Spell. +1 Mana.
+        effects:
+          mana: 1
         tags:
         - XG
       - id: 525
@@ -4577,9 +4724,9 @@ sorceress:
         tags:
         - FA
       - id: 530
-        name: Vault King
+        name: Vault of Kage
         level: 4
-        description: At the start of each Adventure, draw a Artifact from a random World for this Adventure. You may not sell this Item and it has no Weight. Discard the Artifact at the end of the Adventure.
+        description: At the start of each Adventure, draw an Artifact from a Random World to use for this Adventure. You may not trade or sell this Item and discard the Artifact at the end of the Adventure.
         tags:
         - LT
         - OA
@@ -4587,14 +4734,16 @@ sorceress:
       - id: 531
         name: Iron Skin
         level: 1
-        description: You are Immune to Bleeding and Burning Markers.
+        description: Armor 6+. You are Immune to Bleeding and Burning Markers.
         effects:
+          armor: 6
           strength: 1
         tags:
         - AR
       - id: 532
         name: Smell of Blood
         level: 2
+        description: Melee To Hit 4+.
         effects:
           melee_to_hit: 4
       - id: 533
@@ -4640,7 +4789,7 @@ sorceress:
         tags:
         - XG
       - id: 538
-        name: Fith Element
+        name: Fifth Element
         level: 4
         description: You are +2 Health for each different Mutation you have. When rolling on the Mutation Chart, you may choose one of the dice to Re-roll.
         tags:
@@ -5249,6 +5398,131 @@ daimyo:
         name: Warlord
         section: FIRSTSKILL
         description: ''
+    skill_trees:
+      art_of_war:
+      - id: 1229
+        name: First Blood
+        level: 1
+        description: Whenever you do Damage to a previously unwounded Enemy, gain +5 XP.
+        effects:
+          initiative: 1
+        tags:
+        - XP
+      - id: 1230
+        name: Know Thy Enemy
+        level: 2
+        description: At the start of each turn during a Fight, roll a D6. You may choose all Enemies with Initiative above the roll or below the roll to be -1 Defense until the end of the turn.
+        tags:
+        - TT
+      - id: 1231
+        name: Battle Charge
+        level: 3
+        description: Once per Fight, use 4 Fury to give all Heroes and Allies on your Map Tile +1 Combat during their next Activation. You may not gain any more Fury until the end of the turn.
+        tags:
+        - TT
+        - FU
+      - id: 1232
+        name: Unmatched
+        level: 4
+        description: "Choose 2 of the following: Defense 3+, Willpower 3+, Ranged To Hit 3+, Melee To Hit 3+."
+        tags:
+        - AR
+        - WP
+        - SH
+        - BT
+      command:
+      - id: 1233
+        name: Survey the Field
+        level: 1
+        description: At the start of every Fight, Recover 1 Grit.
+        tags:
+        - GR
+      - id: 1234
+        name: Standing Army
+        level: 2
+        description: All Allies only cost you half price to Hire (rounding up to the nearest $5). Once per Travel, you may force one Travel Hazard to be Re-rolled.
+        tags:
+        - AL
+        - TV
+      - id: 1235
+        name: Ruthless Volley
+        level: 3
+        description: You, and all Allies in the Hero Party, may add +1 Shot to any Gun or Bow used.
+        tags:
+        - SH
+        - AL
+      - id: 1236
+        name: Supply Chain
+        level: 4
+        description: "At the start of every Fight, gain 1 of the following Side Bag Tokens for free: Bandages, Sake, Fire Sake, Bomb."
+        tags:
+        - SB
+      followers:
+      - id: 1237
+        name: Inspiring Figure
+        level: 1
+        description: All Allies in the Hero Party are +1 Health and +1 Sanity.
+        effects:
+          lore: 1
+        tags:
+        - AL
+      - id: 1238
+        name: Training Drills
+        level: 2
+        description: Once per turn, you may Re-roll an Ally's roll on the Exploration Chart when using their 'Check it Out' Ability.
+        tags:
+        - AL
+        - RR
+      - id: 1239
+        name: Direction
+        level: 3
+        description: You may use your Grit on dice rolled by any Ally in the Hero Party (as though you had rolled the dice).
+        tags:
+        - AL
+        - GR
+      - id: 1240
+        name: Legendary Leader
+        level: 4
+        description: Armored Ashigaru in the Hero Party are now Defense 3+ and Willpower 3+.
+        effects:
+          combat: 1
+        tags:
+        - AL
+        - AR
+        - WP
+      samurai_lord:
+      - id: 1241
+        name: Battle Plan
+        level: 1
+        description: New Samurai Battle Tactic.
+        effects:
+          luck: 1
+        tags:
+        - BT
+      - id: 1242
+        name: Tribute
+        level: 2
+        description: At the start of each Town Stay, you gain $50 x your Hero Level.
+        effects:
+          max_fury: 1
+        tags:
+        - TW
+      - id: 1243
+        name: Veteran
+        level: 3
+        description: New Samurai Battle Tactic.
+        effects:
+          initiative: 1
+        tags:
+        - BT
+      - id: 1244
+        name: Battlemaster
+        level: 4
+        description: At the start of each Adventure, draw 2 new Samurai Battle Tactics, for use only during this Adventure. Discard these 2 Tactics at the end of the Adventure.
+        effects:
+          max_fury: 1
+        tags:
+        - BT
 sumo:
   attributes:
     health: 10
@@ -5293,10 +5567,18 @@ sumo:
         tags:
         - MV
       muscle:
+      - id: 667
+        name: Smash
+        level: 1
+        description: Your Melee To Hit rolls of 6+ now do +1 Damage.
+        effects:
+          strength: 1
+        tags:
+        - XD
       - id: 668
         name: Throw
         level: 2
-        description: 'Free Attack: (Once per turn) Use 1 Grit to choose an adjacent model that is Large size or smaller and move it D6 spaces, ignoring other models, Escape tests and Barriers.'
+        description: 'Free Attack (Once per Turn): Use 1 Grit to choose an adjacent model that is Large size or smaller and move it up to D6 spaces, ignoring other models, Escape tests, and Barriers.'
         tags:
         - FA
       - id: 669
@@ -5341,6 +5623,7 @@ sumo:
       - id: 674
         name: Determination
         level: 4
+        description: Melee To Hit 3+.
         effects:
           melee_to_hit: 3
         tags:
@@ -5373,6 +5656,9 @@ sumo:
       - id: 678
         name: Giant
         level: 4
+        description: Defense 3+.
+        effects:
+          defense: 3
         tags:
         - AR
       champion:
@@ -5380,6 +5666,8 @@ sumo:
         name: Body Slam
         level: 1
         description: When Pushing an Enemy, you may move it back D3 spaces instead of only 1, and do D3 Wounds to it, ignoring Defense.
+        effects:
+          max_grit: 1
         tags:
         - BT
         - XD
@@ -5475,10 +5763,18 @@ trederran_veteran:
         name: Trederran Faction
         description: Starts with a Trederran Veteran Faction card of your choice.
       battlefield_vet:
+      - id: 651
+        name: Trench Scout
+        level: 1
+        description: You may now roll 2 dice for Escape tests, and choose which to use.
+        effects:
+          move: 2
+        tags:
+        - MV
       - id: 652
         name: Adrenaline Rush
         level: 2
-        description: At the start of each Fight, you may Heal D6 Wounds/Sanity (any mix).
+        description: At the start of any Fight, you may Heal D6 Wounds/Sanity (any mix).
         tags:
         - BT
         - HL
@@ -5491,7 +5787,9 @@ trederran_veteran:
       - id: 654
         name: Winds of Change
         level: 4
-        description: Once per turn, you may make a Luck 6+ test to cancel and re-draw a Darkness, Growing Dread, or Threat card just drawn. Gain 20Xp.
+        description: Once per turn, you may make a Luck 6+ test to cancel and re-draw a Darkness, Growing Dread, Encounter, or Threat card just drawn. Gain 20 XP.
+        effects:
+          corrupt_resist: 2
         tags:
         - TT
         - SD
@@ -5517,9 +5815,9 @@ trederran_veteran:
       - id: 658
         name: Trederran Sunset
         level: 4
-        description: Any time you are KO`d, you may do 2D6 Wounds to every adjacent model, ignoring Defence.
+        description: Any time you are KO'd, you may do 2D6 Wounds to every adjacent model, ignoring Defense. You now have unlimited Max Grit.
         effects:
-          max_grit: 127
+          unlimited_grit: true
         tags:
         - XD
         - FA
@@ -6029,33 +6327,30 @@ enforcer:
       - id: 448
         name: High Pain Threshold
         description: Endurance 4 You may not take more than 4 Wounds from a single Hit.
-      failure:
-      - id: 461
-        name: A Hard Life
-        description: Once per Turn/Day in town you may Re-roll a single Willpower roll. You are immune to all Status Effectmarkers (Bleeding, Stunned, Poison, entangled, etc)
-        effects:
-          sanity: 2
-        tags:
-        - TT
-        - AR
       mobster:
+      - id: 1302
+        name: Stern Glare
+        level: 1
+        description: Spirit Armor 5+.
+        tags:
+        - AR
       - id: 620
         name: Infamy
         level: 2
-        description: Once per Town staym you may intimidate a local shopkeeper to pay D6x$25 less for a single Item or Service.
+        description: Once per Town Stay, you may intimidate a local shopkeeper to pay D6x$25 less for a single Item or Service.
         tags:
-        - LT
+        - TW
       - id: 621
-        name: Gripple
+        name: Cripple
         level: 3
-        description: Use 1 Grit when you do 2 or more Wounds to an Eemy. That model is Crippled (-1 Defense, -1 Move, Limit once per model). May not be used on Enemies that are immune to Critical Hits.
+        description: Use 1 Grit when you do 2 or more Wounds to an Enemy. That model is Crippled (-1 Defense, -1 Move. Limit once per model). May not be used on models that are immune to Critical Hits.
         tags:
         - BT
         - XD
       - id: 622
-        name: Cruesome Punishment
+        name: Gruesome Punishment
         level: 4
-        description: Your Melee To Hit rolls of 6+ also add a Bleeding marker to the target on the D6 roll of 4+ each.
+        description: Your Melee To Hit rolls of 6+ also add a Bleeding marker to the target on the D6 roll of 4, 5, or 6 each.
         effects:
           strength: 1
         tags:
@@ -6064,35 +6359,35 @@ enforcer:
       - id: 623
         name: Make an Example
         level: 1
-        description: Choose one Enemy at the start of your Activation each turn during a Fight. Until the end of the turn, your to hit rolls of 5+ count as Critical Hits against that model.
+        description: Choose one Enemy at the start of your Activation each turn during a Fight. Until the end of the turn, your To Hit rolls of 5+ count as Critical Hits against that model.
         tags:
         - CH
       - id: 624
-        name: Just try it
+        name: Just Try It
         level: 2
-        description: Anytime the Darkness would escape the Depth Track, roll a D6 on the roll of 5+, instead place the marker on the last space before escaping and gain 20XP.
+        description: Anytime the Darkness would escape the Depth Track, roll a D6. On the roll of 5+, instead place the marker on the last space before escaping and gain 20 XP.
         tags:
         - SD
       - id: 625
         name: Merciless
         level: 3
-        description: Wile you have 2 one Handed Weapons equipped gain +1 Combat each.
+        description: While you have 2 One Handed Weapons equipped, gain +1 Combat each.
         effects:
           agility: 1
         tags:
         - BT
         - BD
       - id: 626
-        name: Laugths at Death
+        name: Laughs at Death
         level: 4
-        description: Heal 1 Wound at the start of each turn. When Recovering from being KO`d you may Heal double the amount rolled (any mix).
+        description: Heal 1 Wound at the start of each turn. When Recovering from being KO'd, you may Heal double the amount rolled (any mix).
         tags:
         - HL
       fortitude:
       - id: 627
         name: Iron Nerves
         level: 1
-        description: Your High Pain Threshold ability is now Endurance(3)
+        description: Your High Pain Threshold ability is now Endurance (3).
         effects:
           sanity: 2
         tags:
@@ -6113,11 +6408,11 @@ enforcer:
         effects:
           max_grit: 1
         tags:
-        - AR
+        - SY
       - id: 630
-        name: Feels no Pain
+        name: Feels No Pain
         level: 4
-        description: Your High Pain Threshold ability is now Endurance(2)
+        description: Your High Pain Threshold ability is now Endurance (2).
         effects:
           sanity: 2
         tags:
@@ -6126,13 +6421,13 @@ enforcer:
       - id: 631
         name: For the Challenge
         level: 1
-        description: Your Atacks are +1 Damage against Enemies with the Fear, Terror or Unspeakable Terror ability.
+        description: Your Attacks are +1 Damage against Enemies with the Fear, Terror, or Unspeakable Terror ability.
         tags:
         - XD
       - id: 632
         name: The High Life
         level: 2
-        description: Any time you draw a Loot or Scavenge card you may heal 1 Wound or 1 Sanity.
+        description: Any time you draw a Loot or Scavenge card, you may Heal 1 Wound or 1 Sanity.
         effects:
           luck: 1
         tags:
@@ -6140,17 +6435,20 @@ enforcer:
       - id: 633
         name: Fools Rush In
         level: 3
-        description: During the first turn of a Fight, while on a Mop tile where Enemies were Placed, gain +1 Combat for every 2 spaces you start your Activation from the entrance spaces of that Map Tile.
+        description: During the first turn of a Fight, while on a Map Tile where Enemies were placed, gain +1 Combat for every 2 spaces you start your Activation from the entrance spaces of that Map Tile.
+        effects:
+          combat: 1
         tags:
         - BT
         - BD
       - id: 634
-        name: You Don`t Scare Me
-        level: 3
+        name: "You Don't Scare Me!"
+        level: 4
+        description: Willpower 4+.
         effects:
           combat: 1
         tags:
-        - AR
+        - WP
     starting_upgrades:
       finding_a_weakness:
         id: 462
@@ -6209,32 +6507,40 @@ kitsune:
         - AR
       watcher:
       - id: 604
+        name: Foretell
+        level: 1
+        description: Whenever one or more Threat cards are drawn, every Hero on your Map Tile may Recover a Grit on the D6 roll of 5+ each.
+        tags:
+        - GR
+        - SD
+      - id: 605
         name: In Time of Need
         level: 2
         description: Whenever a Darkness card is drawn, every Hero on your Map Tile may Heal D3 Wounds/Sanity (any mix).
         tags:
         - HL
         - SD
-      - id: 605
+      - id: 1301
         name: Force of Good
         level: 3
-        description: Whenever the Hero Party marker moves onto a Growing Dread or Blood Splater space of the Depth Track, Recover a Grit.
+        description: Whenever the Hero Party marker moves onto a Growing Dread or Blood Spatter space of the Depth Track, Recover a Grit.
         effects:
           max_grit: 1
         tags:
-        - XG
+        - GR
+        - SD
         - SD
       - id: 606
         name: Interfere
         level: 4
-        description: Use 2 Grit to canel a Darkness or Growing Dread card. Gain 20XP.
+        description: Use 2 Grit to cancel a Darkness or Growing Dread card. Gain 20 XP.
         effects:
           max_grit: 1
         tags:
         - SD
       guardian:
       - id: 607
-        name: Nature`s Touch
+        name: Nature's Touch
         level: 1
         description: Once per turn, use 1 Grit to Heal D3 Wounds from each Hero on your Map Tile.
         tags:
@@ -6242,16 +6548,22 @@ kitsune:
       - id: 608
         name: Resistance
         level: 2
+        description: Spirit Armor 5+.
+        effects:
+          spirit_armor: 5
+          corruption_resistance: 2
+        tags:
+        - AR
       - id: 609
         name: Furry Protector
         level: 3
-        description: You may use your Grit to Re-roll any number of dice for another Hero`s Defence just made. When using Grit to Re-roll Defence rolls add +1 do the dice.
+        description: You may use your Grit to Re-roll any number of dice for another Hero's Defense rolls just made. When using Grit to Re-roll Defense rolls, add +1 to the dice.
         tags:
         - AR
       - id: 610
         name: Defining Moment
         level: 4
-        description: Once per Adventure Ready all of your other `once per` Items and Abilities currently exhausted. (Does not Ready Defining Moment).
+        description: Once per Adventure, Ready all of your other 'Once per' Items and Abilities currently exhausted. (Does not Ready Defining Moment).
         tags:
         - OA
       fighter:
@@ -6269,17 +6581,22 @@ kitsune:
         effects:
           strength: 1
           combat: 1
+        tags:
+        - BT
       - id: 613
         name: Flurry of Blows
         level: 3
         description: When using Grit to Re-roll your To Hit rolls, add +1 to the rolls.
         tags:
-        - BD
+        - BT
       - id: 614
         name: Mythic Warrior
         level: 4
+        description: Melee To Hit 3+.
         effects:
           melee_to_hit: 3
+        tags:
+        - BT
       deceiver:
       - id: 615
         name: Shift
@@ -6299,7 +6616,7 @@ kitsune:
       - id: 617
         name: Obscure
         level: 3
-        description: Once per turn, when a card is drawn, use 1 Grit to place that card on the bottom of the deck and draw again. Gain 10XP.
+        description: Once per turn, when a card is drawn, use 1 Grit to place that card on the bottom of the deck and draw again. Gain 10 XP.
         tags:
         - TT
       - id: 618
@@ -6309,7 +6626,8 @@ kitsune:
         effects:
           max_grit: 1
         tags:
-        - FA
+        - MV
+        - OA
     starting_upgrades:
       trickster:
         id: 464
