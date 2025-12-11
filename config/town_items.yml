@@ -1,0 +1,752 @@
+# Town Location Items for Shadows of Brimstone
+# Extracted from TTS module
+#
+# These are items available for purchase at various town locations
+#
+# Fields:
+#   name: Display name of the item
+#   location: Town location where this item is available
+#   price: Cost in gold (TODO - needs manual entry)
+#   keywords: Item keywords (TODO - needs manual entry)
+#   description: Card text (TODO - needs manual entry or OCR)
+
+# Town Locations:
+#   general_store - General Store
+#   blacksmith - Blacksmith  
+#   saloon - Saloon
+#   church - Church
+#   doctors_office - Doc's Office
+#   sheriffs_office - Sheriff's Office
+#   street_market - Street Market
+#   mutant_quarter - Mutant Quarter
+#   indian_trading_post - Indian Trading Post
+#   gambling_hall - Gambling Hall
+
+# === GENERAL STORE (20 items) ===
+
+black_hat:
+  name: "Black Hat"
+  location: "general_store"
+  # TODO: Add price, keywords, description
+
+cowboy_hat:
+  name: "Cowboy Hat"
+  location: "general_store"
+  # TODO: Add price, keywords, description
+
+demon_shot:
+  name: "Demon Shot"
+  location: "general_store"
+  # TODO: Add price, keywords, description
+
+double_barrel_shotgun:
+  name: "Double-Barrel Shotgun"
+  location: "general_store"
+  # TODO: Add price, keywords, description
+
+frontier_hat:
+  name: "Frontier Hat"
+  location: "general_store"
+  # TODO: Add price, keywords, description
+
+gunfighter_pistol:
+  name: "Gunfighter Pistol"
+  location: "general_store"
+  # TODO: Add price, keywords, description
+
+hold_out_pistol:
+  name: "Hold-Out Pistol"
+  location: "general_store"
+  # TODO: Add price, keywords, description
+
+holy_shot:
+  name: "Holy Shot"
+  location: "general_store"
+  # TODO: Add price, keywords, description
+
+hunting_rifle:
+  name: "Hunting Rifle"
+  location: "general_store"
+  # TODO: Add price, keywords, description
+
+legendary_hat:
+  name: "Legendary Hat"
+  location: "general_store"
+  # TODO: Add price, keywords, description
+
+light_pistol:
+  name: "Light Pistol"
+  location: "general_store"
+  # TODO: Add price, keywords, description
+
+pistol:
+  name: "Pistol"
+  location: "general_store"
+  # TODO: Add price, keywords, description
+
+quickdraw_pistol:
+  name: "Quickdraw Pistol"
+  location: "general_store"
+  # TODO: Add price, keywords, description
+
+repeating_rifle:
+  name: "Repeating Rifle"
+  location: "general_store"
+  # TODO: Add price, keywords, description
+
+rider_s_hat:
+  name: "Rider's Hat"
+  location: "general_store"
+  # TODO: Add price, keywords, description
+
+scout_s_hat:
+  name: "Scout's Hat"
+  location: "general_store"
+  # TODO: Add price, keywords, description
+
+shotgun:
+  name: "Shotgun"
+  location: "general_store"
+  # TODO: Add price, keywords, description
+
+sombrero:
+  name: "Sombrero"
+  location: "general_store"
+  # TODO: Add price, keywords, description
+
+war_veteran_hat:
+  name: "War Veteran Hat"
+  location: "general_store"
+  # TODO: Add price, keywords, description
+
+white_hat:
+  name: "White Hat"
+  location: "general_store"
+  # TODO: Add price, keywords, description
+
+# === SALOON (11 items) ===
+
+cask:
+  name: "Cask"
+  location: "saloon"
+  # TODO: Add price, keywords, description
+
+dark_stone_corset:
+  name: "Dark Stone Corset"
+  location: "saloon"
+  # TODO: Add price, keywords, description
+
+dark_stone_gillet:
+  name: "Dark Stone Gillet"
+  location: "saloon"
+  # TODO: Add price, keywords, description
+
+dark_stone_shiv:
+  name: "Dark Stone Shiv"
+  location: "saloon"
+  # TODO: Add price, keywords, description
+
+gambler_s_deck:
+  name: "Gambler's Deck"
+  location: "saloon"
+  # TODO: Add price, keywords, description
+
+lucky_dice:
+  name: "Lucky Dice"
+  location: "saloon"
+  # TODO: Add price, keywords, description
+
+matches:
+  name: "Matches"
+  location: "saloon"
+  # TODO: Add price, keywords, description
+
+mustache_wax:
+  name: "Mustache Wax"
+  location: "saloon"
+  # TODO: Add price, keywords, description
+
+perfume:
+  name: "Perfume"
+  location: "saloon"
+  # TODO: Add price, keywords, description
+
+pipe:
+  name: "Pipe"
+  location: "saloon"
+  # TODO: Add price, keywords, description
+
+tiny_hat:
+  name: "Tiny Hat"
+  location: "saloon"
+  # TODO: Add price, keywords, description
+
+# === CHURCH (13 items) ===
+
+aura_of_endurance:
+  name: "Aura of Endurance"
+  location: "church"
+  # TODO: Add price, keywords, description
+
+aura_of_fortitude:
+  name: "Aura of Fortitude"
+  location: "church"
+  # TODO: Add price, keywords, description
+
+aura_of_wrath:
+  name: "Aura of Wrath"
+  location: "church"
+  # TODO: Add price, keywords, description
+
+auro_of_protection:
+  name: "Auro of Protection"
+  location: "church"
+  # TODO: Add price, keywords, description
+
+book_of_armageddon:
+  name: "Book of Armageddon"
+  location: "church"
+  # TODO: Add price, keywords, description
+
+censer_of_illumination:
+  name: "Censer of Illumination"
+  location: "church"
+  # TODO: Add price, keywords, description
+
+conversation:
+  name: "Conversation"
+  location: "church"
+  # TODO: Add price, keywords, description
+
+cross_of_vengeance:
+  name: "Cross of Vengeance"
+  location: "church"
+  # TODO: Add price, keywords, description
+
+holy_book:
+  name: "Holy Book"
+  location: "church"
+  # TODO: Add price, keywords, description
+
+holy_robs:
+  name: "Holy Robs"
+  location: "church"
+  # TODO: Add price, keywords, description
+
+icon_of_resistance:
+  name: "Icon of Resistance"
+  location: "church"
+  # TODO: Add price, keywords, description
+
+scroll_of_protection:
+  name: "Scroll of Protection"
+  location: "church"
+  # TODO: Add price, keywords, description
+
+vial_of_brimstone_ash:
+  name: "Vial of Brimstone Ash"
+  location: "church"
+  # TODO: Add price, keywords, description
+
+# === DOC'S OFFICE (27 items) ===
+
+anti_venom_injection:
+  name: "Anti-Venom Injection"
+  location: "doctors_office"
+  # TODO: Add price, keywords, description
+
+bone_saw:
+  name: "Bone Saw"
+  location: "doctors_office"
+  # TODO: Add price, keywords, description
+
+cavalry_horse:
+  name: "Cavalry Horse"
+  location: "doctors_office"
+  # TODO: Add price, keywords, description
+
+dark_stone_barrel:
+  name: "Dark Stone Barrel"
+  location: "doctors_office"
+  # TODO: Add price, keywords, description
+
+dark_stone_buckle:
+  name: "Dark Stone Buckle"
+  location: "doctors_office"
+  # TODO: Add price, keywords, description
+
+dark_stone_bullets:
+  name: "Dark Stone Bullets"
+  location: "doctors_office"
+  # TODO: Add price, keywords, description
+
+dark_stone_grip:
+  name: "Dark Stone Grip"
+  location: "doctors_office"
+  # TODO: Add price, keywords, description
+
+dark_stone_horse_shoes:
+  name: "Dark Stone Horse Shoes"
+  location: "doctors_office"
+  # TODO: Add price, keywords, description
+
+dark_stone_injection:
+  name: "Dark Stone Injection"
+  location: "doctors_office"
+  # TODO: Add price, keywords, description
+
+dark_stone_inlay:
+  name: "Dark Stone Inlay"
+  location: "doctors_office"
+  # TODO: Add price, keywords, description
+
+fast_horse:
+  name: "Fast Horse"
+  location: "doctors_office"
+  # TODO: Add price, keywords, description
+
+field_surgeon_s_apron:
+  name: "Field Surgeon's Apron"
+  location: "doctors_office"
+  # TODO: Add price, keywords, description
+
+indian_horse:
+  name: "Indian Horse"
+  location: "doctors_office"
+  # TODO: Add price, keywords, description
+
+looking_glass:
+  name: "Looking Glass"
+  location: "doctors_office"
+  # TODO: Add price, keywords, description
+
+mustang:
+  name: "Mustang"
+  location: "doctors_office"
+  # TODO: Add price, keywords, description
+
+rune_of_fortitude:
+  name: "Rune of Fortitude"
+  location: "doctors_office"
+  # TODO: Add price, keywords, description
+
+rune_of_protection:
+  name: "Rune of Protection"
+  location: "doctors_office"
+  # TODO: Add price, keywords, description
+
+rune_of_regeneration:
+  name: "Rune of Regeneration"
+  location: "doctors_office"
+  # TODO: Add price, keywords, description
+
+spittfire_horse:
+  name: "Spittfire Horse"
+  location: "doctors_office"
+  # TODO: Add price, keywords, description
+
+stage_coach:
+  name: "Stage Coach"
+  location: "doctors_office"
+  # TODO: Add price, keywords, description
+
+sycorath_injection:
+  name: "Sycorath Injection"
+  location: "doctors_office"
+  # TODO: Add price, keywords, description
+
+tomb_chest:
+  name: "Tomb Chest"
+  location: "doctors_office"
+  # TODO: Add price, keywords, description
+
+unique_forrging:
+  name: "Unique Forrging"
+  location: "doctors_office"
+  # TODO: Add price, keywords, description
+
+void_assembly:
+  name: "Void Assembly"
+  location: "doctors_office"
+  # TODO: Add price, keywords, description
+
+void_hammer:
+  name: "Void Hammer"
+  location: "doctors_office"
+  # TODO: Add price, keywords, description
+
+void_plate:
+  name: "Void Plate"
+  location: "doctors_office"
+  # TODO: Add price, keywords, description
+
+void_vapor_injection:
+  name: "Void Vapor Injection"
+  location: "doctors_office"
+  # TODO: Add price, keywords, description
+
+# === SHERIFF'S OFFICE (12 items) ===
+
+become_deputized:
+  name: "Become Deputized"
+  location: "sheriffs_office"
+  # TODO: Add price, keywords, description
+
+black_duster:
+  name: "Black Duster"
+  location: "sheriffs_office"
+  # TODO: Add price, keywords, description
+
+bounty_hunter_s_badge:
+  name: "Bounty Hunter's Badge"
+  location: "sheriffs_office"
+  # TODO: Add price, keywords, description
+
+caped_overcoat:
+  name: "Caped Overcoat"
+  location: "sheriffs_office"
+  # TODO: Add price, keywords, description
+
+deputy_badge:
+  name: "Deputy Badge"
+  location: "sheriffs_office"
+  # TODO: Add price, keywords, description
+
+duelist_s_gunbelt:
+  name: "Duelist's Gunbelt"
+  location: "sheriffs_office"
+  # TODO: Add price, keywords, description
+
+executioner_s_badge:
+  name: "Executioner's Badge"
+  location: "sheriffs_office"
+  # TODO: Add price, keywords, description
+
+executioner_shotgun:
+  name: "Executioner Shotgun"
+  location: "sheriffs_office"
+  # TODO: Add price, keywords, description
+
+hangman_s_noose:
+  name: "Hangman's Noose"
+  location: "sheriffs_office"
+  # TODO: Add price, keywords, description
+
+marshal_sheriff_badge:
+  name: "Marshal/Sheriff Badge"
+  location: "sheriffs_office"
+  # TODO: Add price, keywords, description
+
+peacekeeper_pistol:
+  name: "Peacekeeper Pistol"
+  location: "sheriffs_office"
+  # TODO: Add price, keywords, description
+
+the_punisher:
+  name: "The Punisher"
+  location: "sheriffs_office"
+  # TODO: Add price, keywords, description
+
+# === STREET MARKET (18 items) ===
+
+badlands_hat:
+  name: "Badlands Hat"
+  location: "street_market"
+  # TODO: Add price, keywords, description
+
+butcher_s_blade:
+  name: "Butcher's Blade"
+  location: "street_market"
+  # TODO: Add price, keywords, description
+
+chew:
+  name: "Chew"
+  location: "street_market"
+  # TODO: Add price, keywords, description
+
+dark_stone_bracelet:
+  name: "Dark Stone Bracelet"
+  location: "street_market"
+  # TODO: Add price, keywords, description
+
+drifter_s_hat:
+  name: "Drifter's Hat"
+  location: "street_market"
+  # TODO: Add price, keywords, description
+
+explorer_s_hat:
+  name: "Explorer's Hat"
+  location: "street_market"
+  # TODO: Add price, keywords, description
+
+merchant_s_apron:
+  name: "Merchant's Apron"
+  location: "street_market"
+  # TODO: Add price, keywords, description
+
+miner_s_hat:
+  name: "Miner's Hat"
+  location: "street_market"
+  # TODO: Add price, keywords, description
+
+mutant_horse:
+  name: "Mutant Horse"
+  location: "street_market"
+  # TODO: Add price, keywords, description
+
+ornate_case:
+  name: "Ornate Case"
+  location: "street_market"
+  # TODO: Add price, keywords, description
+
+ornate_pistol:
+  name: "Ornate Pistol"
+  location: "street_market"
+  # TODO: Add price, keywords, description
+
+railworker_s_jacket:
+  name: "Railworker's Jacket"
+  location: "street_market"
+  # TODO: Add price, keywords, description
+
+red_dragon_injection:
+  name: "Red Dragon Injection"
+  location: "street_market"
+  # TODO: Add price, keywords, description
+
+scavanger_s_hat:
+  name: "Scavanger's Hat"
+  location: "street_market"
+  # TODO: Add price, keywords, description
+
+silk_sash:
+  name: "Silk Sash"
+  location: "street_market"
+  # TODO: Add price, keywords, description
+
+swamp_slug:
+  name: "Swamp Slug"
+  location: "street_market"
+  # TODO: Add price, keywords, description
+
+trederran_stallion:
+  name: "Trederran Stallion"
+  location: "street_market"
+  # TODO: Add price, keywords, description
+
+wild_horse:
+  name: "Wild Horse"
+  location: "street_market"
+  # TODO: Add price, keywords, description
+
+# === MUTANT QUARTER (6 items) ===
+
+brace_of_the_three_pistols:
+  name: "Brace of the three Pistols"
+  location: "mutant_quarter"
+  # TODO: Add price, keywords, description
+
+extractor:
+  name: "Extractor"
+  location: "mutant_quarter"
+  # TODO: Add price, keywords, description
+
+hooded_cloak:
+  name: "Hooded Cloak"
+  location: "mutant_quarter"
+  # TODO: Add price, keywords, description
+
+rail_hammer:
+  name: "Rail Hammer"
+  location: "mutant_quarter"
+  # TODO: Add price, keywords, description
+
+rail_spice_driver:
+  name: "Rail Spice Driver"
+  location: "mutant_quarter"
+  # TODO: Add price, keywords, description
+
+void_child_pistol:
+  name: "Void Child Pistol"
+  location: "mutant_quarter"
+  # TODO: Add price, keywords, description
+
+# === INDIAN TRADING POST (26 items) ===
+
+beaver:
+  name: "Beaver"
+  location: "indian_trading_post"
+  # TODO: Add price, keywords, description
+
+blessed_arrow:
+  name: "Blessed Arrow"
+  location: "indian_trading_post"
+  # TODO: Add price, keywords, description
+
+blood_arrow:
+  name: "Blood Arrow"
+  location: "indian_trading_post"
+  # TODO: Add price, keywords, description
+
+cavalry_jacket:
+  name: "Cavalry Jacket"
+  location: "indian_trading_post"
+  # TODO: Add price, keywords, description
+
+crow:
+  name: "Crow"
+  location: "indian_trading_post"
+  # TODO: Add price, keywords, description
+
+dark_stone_arrow:
+  name: "Dark Stone Arrow"
+  location: "indian_trading_post"
+  # TODO: Add price, keywords, description
+
+death_glyph:
+  name: "Death Glyph"
+  location: "indian_trading_post"
+  # TODO: Add price, keywords, description
+
+eagle:
+  name: "Eagle"
+  location: "indian_trading_post"
+  # TODO: Add price, keywords, description
+
+eagle_feather_arrow:
+  name: "Eagle Feather Arrow"
+  location: "indian_trading_post"
+  # TODO: Add price, keywords, description
+
+feathered_hatchet:
+  name: "Feathered Hatchet"
+  location: "indian_trading_post"
+  # TODO: Add price, keywords, description
+
+glyph_of_the_buffalo:
+  name: "Glyph of the Buffalo"
+  location: "indian_trading_post"
+  # TODO: Add price, keywords, description
+
+hunting_arrow:
+  name: "Hunting Arrow"
+  location: "indian_trading_post"
+  # TODO: Add price, keywords, description
+
+indian_bow:
+  name: "Indian Bow"
+  location: "indian_trading_post"
+  # TODO: Add price, keywords, description
+
+indian_hatchet:
+  name: "Indian Hatchet"
+  location: "indian_trading_post"
+  # TODO: Add price, keywords, description
+
+long_bow:
+  name: "Long Bow"
+  location: "indian_trading_post"
+  # TODO: Add price, keywords, description
+
+medicine_bag:
+  name: "Medicine Bag"
+  location: "indian_trading_post"
+  # TODO: Add price, keywords, description
+
+mouse:
+  name: "Mouse"
+  location: "indian_trading_post"
+  # TODO: Add price, keywords, description
+
+scout_bag:
+  name: "Scout Bag"
+  location: "indian_trading_post"
+  # TODO: Add price, keywords, description
+
+scout_s_bow:
+  name: "Scout's Bow"
+  location: "indian_trading_post"
+  # TODO: Add price, keywords, description
+
+snake:
+  name: "Snake"
+  location: "indian_trading_post"
+  # TODO: Add price, keywords, description
+
+snake_skin_belt:
+  name: "Snake Skin Belt"
+  location: "indian_trading_post"
+  # TODO: Add price, keywords, description
+
+spirit_arrow:
+  name: "Spirit Arrow"
+  location: "indian_trading_post"
+  # TODO: Add price, keywords, description
+
+spirit_bow:
+  name: "Spirit Bow"
+  location: "indian_trading_post"
+  # TODO: Add price, keywords, description
+
+war_bow:
+  name: "War Bow"
+  location: "indian_trading_post"
+  # TODO: Add price, keywords, description
+
+war_glyph:
+  name: "War Glyph"
+  location: "indian_trading_post"
+  # TODO: Add price, keywords, description
+
+wolf:
+  name: "Wolf"
+  location: "indian_trading_post"
+  # TODO: Add price, keywords, description
+
+# === GAMBLING HALL (9 items) ===
+
+black_tie:
+  name: "Black Tie"
+  location: "gambling_hall"
+  # TODO: Add price, keywords, description
+
+cheater_s_hold_out_pistol:
+  name: "Cheater's Hold-Out Pistol"
+  location: "gambling_hall"
+  # TODO: Add price, keywords, description
+
+dark_stone_poker_chip:
+  name: "Dark Stone Poker Chip"
+  location: "gambling_hall"
+  # TODO: Add price, keywords, description
+
+fancy_bowler:
+  name: "Fancy Bowler"
+  location: "gambling_hall"
+  # TODO: Add price, keywords, description
+
+gambler_s_gun:
+  name: "Gambler's Gun"
+  location: "gambling_hall"
+  # TODO: Add price, keywords, description
+
+gambler_s_jacket:
+  name: "Gambler's Jacket"
+  location: "gambling_hall"
+  # TODO: Add price, keywords, description
+
+gold_ring:
+  name: "Gold Ring"
+  location: "gambling_hall"
+  # TODO: Add price, keywords, description
+
+red_sash:
+  name: "Red Sash"
+  location: "gambling_hall"
+  # TODO: Add price, keywords, description
+
+top_hat:
+  name: "Top Hat"
+  location: "gambling_hall"
+  # TODO: Add price, keywords, description
+
