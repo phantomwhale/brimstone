@@ -1590,7 +1590,7 @@ geisha:
       - id: 586
         name: Eviscerate
         level: 4
-        description: Free Attack (Once per Turn): Use 2 Grit to do D6 Wounds, ignoring Defense, to each Enemy adjacent to you.
+        description: "Free Attack (Once per Turn): Use 2 Grit to do D6 Wounds, ignoring Defense, to each Enemy adjacent to you."
         effects:
           max_grit: 1
         tags:

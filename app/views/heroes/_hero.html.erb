@@ -259,22 +259,21 @@
             <button type="button" onclick="document.getElementById('token-picker-modal-<%= hero.id %>').close()" class="token-picker-close">&times;</button>
           </div>
           <div class="token-picker-body">
-            <% grouped_sidebag_tokens.each do |category, tokens| %>
-              <div class="token-category">
-                <h3 class="token-category-title"><%= category %></h3>
-                <div class="token-picker-grid">
-                  <% tokens.each do |token| %>
-                    <%= button_to hero_sidebag_tokens_path(hero, token: token), 
-                        method: :post,
-                        class: "token-option",
-                        form: { data: { turbo_frame: "_top" } } do %>
-                      <%= image_tag "tokens/sidebag/#{token}.png", alt: token_display_name(token), class: "token-thumbnail" %>
-                      <span class="token-option-name"><%= token_display_name(token) %></span>
-                    <% end %>
+            <div class="token-picker-grid">
+              <% available_sidebag_tokens.each do |token| %>
+                <%= button_to hero_sidebag_tokens_path(hero, token: token), 
+                    method: :post,
+                    class: "token-option",
+                    title: token_description(token),
+                    form: { data: { turbo_frame: "_top" } } do %>
+                  <%= image_tag "tokens/sidebag/#{token}.png", alt: token_display_name(token), class: "token-thumbnail" %>
+                  <span class="token-option-name"><%= token_display_name(token) %></span>
+                  <% if token_slots(token) > 1 %>
+                    <span class="token-slots-badge"><%= token_slots(token) %> slots</span>
                   <% end %>
-                </div>
-              </div>
-            <% end %>
+                <% end %>
+              <% end %>
+            </div>
           </div>
         </div>
       </dialog>

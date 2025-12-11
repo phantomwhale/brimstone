@@ -1,0 +1,221 @@
+# Side Bag Tokens for Shadows of Brimstone
+# Tokens are stored by key (matching the image filename without extension)
+# slots: number of side bag slots the token occupies (default 1, large tokens are 2)
+
+# === Tokens with descriptions (from TTS module) ===
+
+bandages:
+  name: Bandages
+  description: Discard to Heal D6 Wounds.
+  slots: 1
+
+bomb:
+  name: Bomb
+  description: Discard to throw it as a Ranged Attack.
+  slots: 1
+
+dynamite:
+  name: Dynamite
+  description: Discard to throw it as a Ranged Attack.
+  slots: 1
+
+exotic_herbs:
+  name: Exotic Herbs
+  description: Discard to remove D3 Corruption Points.
+  slots: 1
+
+fine_cigar:
+  name: Fine Cigar
+  description: Discard to gain Armor 3+ until the end of the turn.
+  slots: 1
+
+fire_sake:
+  name: Fire Sake
+  description: Discard to immediately gain D3 Fury Tokens. Samurai Only.
+  slots: 1
+
+flash:
+  name: Flash
+  description: Discard to make all Enemies -2 Initiative until the end of the turn.
+  slots: 1
+
+hatchet:
+  name: Hatchet
+  description: |
+    Discard to throw as a Free Attack.
+
+    Range: Strength + 3
+    Shots: 1
+    +2 Damage
+
+    Although this is a Ranged Attack, use your Melee To Hit for the roll.
+  slots: 1
+
+herbs:
+  name: Herbs
+  description: Discard to Heal 2D6 Wounds.
+  slots: 1
+
+holy_water:
+  name: Holy Water
+  description: |
+    Discard to use as:
+
+    Free Attack - Range: 5
+    Does D8 Wounds, ignoring Defense and Armor, to a single Undead or Demon Enemy hit.
+
+    OR
+
+    Heal 2D6 Wounds if Holy.
+  slots: 1
+
+lantern_oil:
+  name: Lantern Oil
+  description: Discard to Re-roll ONE of the dice for a Hold Back the Darkness roll.
+  slots: 1
+
+potion:
+  name: Potion
+  description: Discard to add +2 to ONE of your Skills (Agility, Lore, etc.) until the end of the turn.
+  slots: 1
+
+sake:
+  name: Sake
+  description: Discard to Heal D6 Sanity.
+  slots: 1
+
+shatter:
+  name: Shatter
+  description: |
+    Discard to throw and Bounce, just like a Bomb.
+
+    All models in the same and adjacent spaces take D3 Wounds, ignoring Defense, and gain a Stunned marker.
+  slots: 1
+
+spice:
+  name: Spice
+  description: Discard to add D3 Damage to a single Hit. You also take 1 Wound, ignoring Defense.
+  slots: 1
+
+strong_sake:
+  name: Strong Sake
+  description: Discard to Heal 2D6 Sanity Damage.
+  slots: 1
+
+swamp_fungus:
+  name: Swamp Fungus
+  description: Discard to Heal D6 Wounds AND D6 Sanity.
+  slots: 1
+
+tequila:
+  name: Tequila
+  description: Discard to Heal 2D6 Sanity Damage.
+  slots: 1
+
+tonic:
+  name: Tonic
+  description: Discard to Recover 1 Grit.
+  slots: 1
+
+whiskey:
+  name: Whiskey
+  description: Discard to Heal D6 Sanity.
+  slots: 1
+
+wooden_stake:
+  name: Wooden Stake
+  description: |
+    Discard for Free Attack:
+
+    Combat: 1
+    Critical Hit on 5 or 6.
+    +1 Damage vs Undead and Beast (or +2 vs Vampire).
+  slots: 1
+
+# === Tokens without descriptions yet ===
+
+ale:
+  name: Ale
+  slots: 1
+
+anti_rad:
+  name: Anti-Rad
+  slots: 1
+
+brimstone_ash:
+  name: Brimstone Ash
+  slots: 1
+
+dark_stone_shiv:
+  name: Dark Stone Shiv
+  slots: 1
+
+hellfire_sake:
+  name: Hellfire Sake
+  slots: 1
+
+javelin:
+  name: Javelin
+  slots: 1
+
+junk_bomb:
+  name: Junk Bomb
+  slots: 1
+
+magik_tonic:
+  name: Magik Tonic
+  slots: 1
+
+meat_cooked:
+  name: Cooked Meat
+  slots: 1
+
+meat_raw:
+  name: Raw Meat
+  slots: 1
+
+nectar:
+  name: Nectar
+  slots: 1
+
+rum:
+  name: Rum
+  slots: 1
+
+salt:
+  name: Salt
+  slots: 1
+
+tea:
+  name: Tea
+  slots: 1
+
+throwing_axe:
+  name: Throwing Axe
+  slots: 1
+
+void_sake:
+  name: Void Sake
+  slots: 1
+
+wine:
+  name: Wine
+  slots: 1
+
+# === Large tokens (2 slots) ===
+
+amulet_of_light:
+  name: Amulet of Light
+  slots: 2
+
+elixer_of_fortitude:
+  name: Elixer of Fortitude
+  slots: 2
+
+elixer_of_purity:
+  name: Elixer of Purity
+  slots: 2
+
+elixer_of_vitality:
+  name: Elixer of Vitality
+  slots: 2
