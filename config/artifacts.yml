@@ -1,0 +1,4031 @@
+# Artifacts for Shadows of Brimstone
+# Extracted from official product list spreadsheet (V22)
+#
+# Fields:
+#   name: Display name of the artifact
+#   deck: Which artifact deck this belongs to (Mine, Forbidden Fortress, etc.)
+#   keywords: Original keyword tags from the spreadsheet
+#   set/sets: Which expansion(s) the artifact comes from
+#   description: Card text (TODO - needs manual entry or OCR)
+
+# === MINE ARTIFACTS (100 items) ===
+
+amulet_of_b_lorn:
+  name: "Amulet of Bālorn"
+  deck: "Mine"
+  keywords: "Artifact - Magik - Amulet"
+  set: "Treasures of the Void"
+  # TODO: Add card description
+
+amulet_of_heinghal:
+  name: "Amulet of Heinghal"
+  deck: "Mine"
+  keywords: "Artifact - Magik - Amulet"
+  sets:
+    - "City of the Ancients"
+    - "City of the Ancients - Revised Edition"
+    - "Promo - Amulet of Heinghal"
+    - "Swamps of Death"
+    - "Swamps of Death - Revised Edition"
+  # TODO: Add card description
+
+amulet_of_kotak:
+  name: "Amulet of Kotak"
+  deck: "Mine"
+  keywords: "Artifact - Magik - Amulet"
+  sets:
+    - "City of the Ancients"
+    - "City of the Ancients - Revised Edition"
+    - "Promo - Amulet of Kotak"
+    - "Swamps of Death"
+    - "Swamps of Death - Revised Edition"
+  # TODO: Add card description
+
+amulet_of_trondo:
+  name: "Amulet of Trondo"
+  deck: "Mine"
+  keywords: "Artifact - Magik - Amulet"
+  set: "Treasures of the Void"
+  # TODO: Add card description
+
+angel_s_tears:
+  name: "Angel's Tears"
+  deck: "Mine"
+  keywords: "Artifact - Glass - Holy"
+  set: "Ghosts of the Damned"
+  # TODO: Add card description
+
+axe_of_savagery:
+  name: "Axe of Savagery"
+  deck: "Mine"
+  keywords: "Artifact - Hand Weapon - Tribal"
+  set: "Werewolf Feral Kin"
+  # TODO: Add card description
+
+bloodborn_pistol:
+  name: "Bloodborn Pistol"
+  deck: "Mine"
+  keywords: "Artifact - Gun - Pistol - Blood"
+  set: "Werewolf Feral Kin"
+  # TODO: Add card description
+
+bone_dominoes:
+  name: "Bone Dominoes"
+  deck: "Mine"
+  keywords: "Artifact - Charm"
+  set: "Derelict Ship"
+  # TODO: Add card description
+
+book_of_gom_jaharii:
+  name: "Book of Gom'Jaharii"
+  deck: "Mine"
+  keywords: "Artifact - Book - Ancient"
+  set: "Order of the Crimson Hand"
+  # TODO: Add card description
+
+book_of_tarn:
+  name: "Book of Tarn "
+  deck: "Mine"
+  keywords: "Artifact - Book - Void  "
+  set: "Masters of the Void"
+  # TODO: Add card description
+
+book_of_the_mad_king:
+  name: "Book of the Mad King"
+  deck: "Mine"
+  keywords: "Artifact - Book - Occult"
+  sets:
+    - "Swamps of Death"
+    - "Swamps of Death - Revised Edition"
+  # TODO: Add card description
+
+book_of_the_occult:
+  name: "Book of the Occult"
+  deck: "Mine"
+  keywords: "Artifact - Book - Occult"
+  sets:
+    - "City of the Ancients"
+    - "City of the Ancients - Revised Edition"
+    - "Revised Edition - Upgrade Kit (CotA & SoD)"
+    - "Swamps of Death"
+    - "Swamps of Death - Revised Edition"
+  # TODO: Add card description
+
+bottle_of_curly_s_finest:
+  name: "Bottle of Curly's Finest"
+  deck: "Mine"
+  keywords: "Artifact - Whiskey"
+  set: "Narrative Encounter Pack # 1 - The Ghost of Curly Jones"
+  # TODO: Add card description
+
+brace_of_dark_stone_pistols:
+  name: "Brace of Dark Stone Pistols"
+  deck: "Mine"
+  keywords: "Artifact - Gun - Pistol"
+  set: "The Scafford Gang # 1"
+  # TODO: Add card description
+
+brace_of_hell_pistols:
+  name: "Brace of Hell Pistols"
+  deck: "Mine"
+  keywords: "Artifact - Gun - Pistol - Demonic"
+  set: "Promo - Brace of Hell Pistols"
+  # TODO: Add card description
+
+broken_statue:
+  name: "Broken Statue"
+  deck: "Mine"
+  keywords: "Artifact - Charm"
+  set: "Promo - Broken Statue"
+  # TODO: Add card description
+
+cartwright_s_trusty_pistol:
+  name: "Cartwright's Trusty Pistol"
+  deck: "Mine"
+  keywords: "Artifact - Gun - Pistol - Legendary"
+  set: "Promo - Cartwright's Trusty Pistol"
+  # TODO: Add card description
+
+cross_of_hidalgo:
+  name: "Cross of Hidalgo"
+  deck: "Mine"
+  keywords: "Artifact - Hand Weapon - Holy"
+  set: "Ghosts of the Damned"
+  # TODO: Add card description
+
+cross_of_kandor:
+  name: "Cross of Kandor"
+  deck: "Mine"
+  keywords: "Artifact - Hand Weapon - Holy"
+  set: "Feral Vampires"
+  # TODO: Add card description
+
+crushed_dark_stone:
+  name: "Crushed Dark Stone"
+  deck: "Mine"
+  keywords: "Artifact - Dark Stone"
+  set: "Black Fang Tribe"
+  # TODO: Add card description
+
+curly_s_pick_axe:
+  name: "Curly's Pick Axe"
+  deck: "Mine"
+  keywords: "Artifact - Hand Weapon - Legendary"
+  set: "Promo - Curly's Pick Axe"
+  # TODO: Add card description
+
+dark_stone_bullets:
+  name: "Dark Stone Bullets"
+  deck: "Mine"
+  keywords: "Artifact - Dark Stone - Ammo"
+  sets:
+    - "City of the Ancients"
+    - "City of the Ancients - Revised Edition"
+    - "Swamps of Death"
+    - "Swamps of Death - Revised Edition"
+  # TODO: Add card description
+
+dark_stone_gloves:
+  name: "Dark Stone Gloves"
+  deck: "Mine"
+  keywords: "Artifact - Dark Stone - Clothing - Gloves"
+  sets:
+    - "Swamps of Death"
+    - "Swamps of Death - Revised Edition"
+  # TODO: Add card description
+
+dark_stone_prism:
+  name: "Dark Stone Prism"
+  deck: "Mine"
+  keywords: "Artifact - Dark Stone"
+  sets:
+    - "Derelict Ship"
+    - "Promo - Dark Stone Prism"
+  # TODO: Add card description
+
+dead_man_s_iron:
+  name: "Dead Man's Iron"
+  deck: "Mine"
+  keywords: "Artifact - Gun - Pistol - Occult"
+  sets:
+    - "Swamps of Death"
+    - "Swamps of Death - Revised Edition"
+  # TODO: Add card description
+
+divine_scroll_of_protection:
+  name: "Divine Scroll of Protection"
+  deck: "Mine"
+  keywords: "Artifact - Holy - Scroll"
+  set: "Promo - Divine Scroll of Protection"
+  # TODO: Add card description
+
+doctor_bennings_skull:
+  name: "Doctor Bennings' Skull"
+  deck: "Mine"
+  keywords: "Gear - Magik - Skull"
+  set: "Promo - Doctor Bennings' Skull"
+  # TODO: Add card description
+
+expedition_chest:
+  name: "Expedition Chest"
+  deck: "Mine"
+  keywords: "Artifact - Container"
+  set: "Trederra"
+  # TODO: Add card description
+
+flag_of_the_fallen:
+  name: "Flag of the Fallen"
+  deck: "Mine"
+  keywords: "Artifact - Flag - Relic"
+  set: "The Lost Army"
+  # TODO: Add card description
+
+gloves_of_chardrin:
+  name: "Gloves of Chardrin"
+  deck: "Mine"
+  keywords: "Artifact - Clothing - Gloves"
+  sets:
+    - "City of the Ancients"
+    - "City of the Ancients - Revised Edition"
+  # TODO: Add card description
+
+healing_stone:
+  name: "Healing Stone"
+  deck: "Mine"
+  keywords: "Artifact - Magik"
+  sets:
+    - "City of the Ancients"
+    - "City of the Ancients - Revised Edition"
+    - "Forbidden Fortress"
+    - "Swamps of Death"
+    - "Swamps of Death - Revised Edition"
+  # TODO: Add card description
+
+hell_bullets:
+  name: "Hell Bullets"
+  deck: "Mine"
+  keywords: "Artifact - Demonic - Ammo"
+  set: "Treasures of the Void"
+  # TODO: Add card description
+
+hell_pistol:
+  name: "Hell Pistol"
+  deck: "Mine"
+  keywords: "Artifact - Gun - Pistol - Demonic"
+  sets:
+    - "Swamps of Death"
+    - "Swamps of Death - Revised Edition"
+  # TODO: Add card description
+
+hell_sword:
+  name: "Hell Sword"
+  deck: "Mine"
+  keywords: "Artifact - Hand Weapon - Blade - Demonic"
+  sets:
+    - "Swamps of Death"
+    - "Swamps of Death - Revised Edition"
+  # TODO: Add card description
+
+hellfire_ring:
+  name: "Hellfire Ring"
+  deck: "Mine"
+  keywords: "Artifact - Ring - Magik"
+  set: "Treasures of the Void"
+  # TODO: Add card description
+
+horrific_statue:
+  name: "Horrific Statue"
+  deck: "Mine"
+  keywords: "Artifact - Dark Stone - Statue"
+  sets:
+    - "Revised Edition - Upgrade Kit (CotA & SoD)"
+    - "Swamps of Death"
+    - "Swamps of Death - Revised Edition"
+  # TODO: Add card description
+
+hunter_s_spike:
+  name: "Hunter's Spike"
+  deck: "Mine"
+  keywords: "Artifact - Hand Weapon - Holy"
+  set: "Feral Vampires"
+  # TODO: Add card description
+
+inquisitor_s_helmet:
+  name: "Inquisitor's Helmet"
+  deck: "Mine"
+  keywords: "Artifact - Clothing - Face - Hat "
+  set: "Order of the Crimson Hand"
+  # TODO: Add card description
+
+jewel_of_the_void:
+  name: "Jewel of the Void"
+  deck: "Mine"
+  keywords: "Artifact - Void  "
+  set: "Treasures of the Void"
+  # TODO: Add card description
+
+jeweled_blade:
+  name: "Jeweled Blade"
+  deck: "Mine"
+  keywords: "Artifact - Hand Weapon - Blade"
+  set: "Order of the Crimson Hand"
+  # TODO: Add card description
+
+journal_from_the_alamo:
+  name: "Journal From the Alamo"
+  deck: "Mine"
+  keywords: "Artifact - Book - Relic"
+  set: "The Lost Army"
+  # TODO: Add card description
+
+life_water:
+  name: "Life Water"
+  deck: "Mine"
+  keywords: "Artifact - Tonic"
+  sets:
+    - "Badlands Expedition"
+    - "Blasted Wastes"
+  # TODO: Add card description
+
+liquid_sunlight:
+  name: "Liquid Sunlight"
+  deck: "Mine"
+  keywords: "Artifact - Glass - Light  "
+  set: "Feral Vampires"
+  # TODO: Add card description
+
+lost_army_hell_musket:
+  name: "Lost Army Hell Musket"
+  deck: "Mine"
+  keywords: "Artifact - Gun - Rifle - Lost Army"
+  set: "The Lost Army"
+  # TODO: Add card description
+
+lost_army_helmet:
+  name: "Lost Army Helmet"
+  deck: "Mine"
+  keywords: "Artifact - Clothing - Lost Army - Hat "
+  set: "Promo - Lost Army Helmet"
+  # TODO: Add card description
+
+lost_army_pistol:
+  name: "Lost Army Pistol"
+  deck: "Mine"
+  keywords: "Artifact - Gun - Pistol - Lost Army"
+  set: "The Lost Army"
+  # TODO: Add card description
+
+lost_explorer_s_helmet:
+  name: "Lost Explorer's Helmet"
+  deck: "Mine"
+  keywords: "Artifact - Clothing - Hat "
+  set: "Promo - Lost Explorer's Helmet"
+  # TODO: Add card description
+
+lucky_horseshoe:
+  name: "Lucky Horseshoe"
+  deck: "Mine"
+  keywords: "Artifact - Charm"
+  set: "Trederra"
+  # TODO: Add card description
+
+marshal_brookmill_s_badge:
+  name: "Marshal Brookmill's Badge"
+  deck: "Mine"
+  keywords: "Artifact - Law - Icon"
+  set: "Dark Stone Magazine - Issue # 2 - Spring 2025"
+  # TODO: Add card description
+
+masterclass_revolver:
+  name: "Masterclass Revolver"
+  deck: "Mine"
+  keywords: "Artifact - Gun - Pistol"
+  set: "Promo - Masterclass Revolver"
+  # TODO: Add card description
+
+mole_s_foot_amulet:
+  name: "Mole's Foot Amulet"
+  deck: "Mine"
+  keywords: "Artifact - Magik - Charm"
+  set: "Badlands Expedition"
+  # TODO: Add card description
+
+moon_stone:
+  name: "Moon Stone"
+  deck: "Mine"
+  keywords: "Artifact - Tribal - Moon"
+  set: "Werewolf Feral Kin"
+  # TODO: Add card description
+
+mysterious_serum:
+  name: "Mysterious Serum"
+  deck: "Mine"
+  keywords: "Artifact - Injection"
+  set: "Promo - Mysterious Serum"
+  # TODO: Add card description
+
+old_blunderbuss:
+  name: "Old Blunderbuss"
+  deck: "Mine"
+  keywords: "Artifact - Gun - Shotgun"
+  set: "The Scafford Gang # 3"
+  # TODO: Add card description
+
+olde_bell:
+  name: "Olde Bell"
+  deck: "Mine"
+  keywords: "Artifact - Icon"
+  set: "Promo - Olde Bell"
+  # TODO: Add card description
+
+orb_of_ro_kal:
+  name: "Orb of Ro'Kal"
+  deck: "Mine"
+  keywords: "Artifact - Magik"
+  sets:
+    - "City of the Ancients"
+    - "City of the Ancients - Revised Edition"
+    - "Revised Edition - Upgrade Kit (CotA & SoD)"
+  # TODO: Add card description
+
+ornate_mask:
+  name: "Ornate Mask"
+  deck: "Mine"
+  keywords: "Artifact - Face - Cult"
+  set: "Order of the Crimson Hand"
+  # TODO: Add card description
+
+otherworld_artifact_blasted_wastes:
+  name: "OtherWorld Artifact - Blasted Wastes"
+  deck: "Mine"
+  keywords: "Artifact"
+  set: "Blasted Wastes"
+  # TODO: Add card description
+
+otherworld_artifact_caverns_of_cynder:
+  name: "OtherWorld Artifact - Caverns of Cynder"
+  deck: "Mine"
+  keywords: "Artifact"
+  set: "Caverns of Cynder"
+  # TODO: Add card description
+
+otherworld_artifact_derelict_ship:
+  name: "OtherWorld Artifact - Derelict Ship"
+  deck: "Mine"
+  keywords: "Artifact"
+  set: "Derelict Ship"
+  # TODO: Add card description
+
+otherworld_artifact_swamps_of_jargono:
+  name: "OtherWorld Artifact - Swamps of Jargono"
+  deck: "Mine"
+  keywords: "Artifact"
+  sets:
+    - "Swamps of Death"
+    - "Swamps of Death - Revised Edition"
+  # TODO: Add card description
+
+otherworld_artifact_targa_plateau:
+  name: "OtherWorld Artifact - Targa Plateau"
+  deck: "Mine"
+  keywords: "Artifact"
+  sets:
+    - "City of the Ancients"
+    - "City of the Ancients - Revised Edition"
+  # TODO: Add card description
+
+otherworld_artifact_the_canyons:
+  name: "OtherWorld Artifact - The Canyons"
+  deck: "Mine"
+  keywords: "Artifact"
+  set: "Blasted Wastes"
+  # TODO: Add card description
+
+otherworld_artifact_trederra:
+  name: "OtherWorld Artifact - Trederra"
+  deck: "Mine"
+  keywords: "Artifact"
+  set: "Trederra"
+  # TODO: Add card description
+
+phase_dagger:
+  name: "Phase Dagger "
+  deck: "Mine"
+  keywords: "Artifact - Hand Weapon - Void  "
+  set: "Masters of the Void"
+  # TODO: Add card description
+
+ramatut_s_dagger:
+  name: "Ramatut's Dagger"
+  deck: "Mine"
+  keywords: "Artifact - Egypt - Hand Weapon - Blade"
+  set: "Promo - Ramatut's Dagger"
+  # TODO: Add card description
+
+remnant_of_evil:
+  name: "Remnant of Evil"
+  deck: "Mine"
+  keywords: "Artifact - Cynder - Magik - Darkness"
+  set: "Dark Fragments & Remnants of Evil"
+  # TODO: Add card description
+
+ring_of_corruption:
+  name: "Ring of Corruption"
+  deck: "Mine"
+  keywords: "Artifact - Ring - Magik"
+  set: "Treasures of the Void"
+  # TODO: Add card description
+
+ring_of_tar_kul:
+  name: "Ring of Tar'Kul"
+  deck: "Mine"
+  keywords: "Artifact - Ring - Magik"
+  sets:
+    - "City of the Ancients"
+    - "City of the Ancients - Revised Edition"
+    - "Revised Edition - Upgrade Kit (CotA & SoD)"
+  # TODO: Add card description
+
+ring_of_the_revenant:
+  name: "Ring of the Revenant"
+  deck: "Mine"
+  keywords: "Artifact - Ring - Magik - Undead"
+  set: "Ghosts of the Damned"
+  # TODO: Add card description
+
+ring_of_zu:
+  name: "Ring of Zu"
+  deck: "Mine"
+  keywords: "Artifact - Ring - Ancient - Magik"
+  set: "Order of the Crimson Hand"
+  # TODO: Add card description
+
+san_pedro_s_lantern:
+  name: "San Pedro's Lantern"
+  deck: "Mine"
+  keywords: "Artifact - Light Source - Holy"
+  set: "Ghosts of the Damned"
+  # TODO: Add card description
+
+scafford_sabre:
+  name: "Scafford Sabre"
+  deck: "Mine"
+  keywords: "Artifact - Hand Weapon - Blade"
+  set: "The Scafford Gang # 2"
+  # TODO: Add card description
+
+scroll_of_flames:
+  name: "Scroll of Flames"
+  deck: "Mine"
+  keywords: "Artifact - Scroll - Magik"
+  sets:
+    - "Caverns of Cynder"
+    - "Promo - Scroll of Flames"
+  # TODO: Add card description
+
+shadow_shard:
+  name: "Shadow Shard"
+  deck: "Mine"
+  keywords: "Artifact - Magik - Darkness"
+  set: "Caverns of Cynder"
+  # TODO: Add card description
+
+skull_of_artesh:
+  name: "Skull of Artesh"
+  deck: "Mine"
+  keywords: "Artifact - Aztec - Skull - Magik"
+  set: "Promo - Skull of Artesh"
+  # TODO: Add card description
+
+soul_parasite:
+  name: "Soul Parasite"
+  deck: "Mine"
+  keywords: "Artifact - Creature - Void  "
+  sets:
+    - "Swamps of Death"
+    - "Swamps of Death - Revised Edition"
+  # TODO: Add card description
+
+soul_shard:
+  name: "Soul Shard"
+  deck: "Mine"
+  keywords: "Artifact - Container - Lost Army"
+  set: "The Lost Army"
+  # TODO: Add card description
+
+the_d_monmacht:
+  name: "The Dämonmacht"
+  deck: "Mine"
+  keywords: "Artifact - Relic - Book - Hell "
+  set: "Challenge Pack # 1 - Bound By Darkness"
+  # TODO: Add card description
+
+the_judge:
+  name: "The Judge"
+  deck: "Mine"
+  keywords: "Artifact - Gun - Pistol"
+  sets:
+    - "City of the Ancients"
+    - "City of the Ancients - Revised Edition"
+    - "Revised Edition - Upgrade Kit (CotA & SoD)"
+  # TODO: Add card description
+
+three_eyed_skull:
+  name: "Three-Eyed Skull"
+  deck: "Mine"
+  keywords: "Artifact - Skull"
+  sets:
+    - "City of the Ancients"
+    - "City of the Ancients - Revised Edition"
+    - "Promo - Three-Eyed Skull"
+    - "Revised Edition - Upgrade Kit (CotA & SoD)"
+  # TODO: Add card description
+
+tome_of_ro_kal:
+  name: "Tome of Ro'Kal"
+  deck: "Mine"
+  keywords: "Artifact - Book - Magik - Occult"
+  set: "Treasures of the Void"
+  # TODO: Add card description
+
+tome_of_vontarro:
+  name: "Tome of Vontarro"
+  deck: "Mine"
+  keywords: "Artifact - Occult - Book"
+  sets:
+    - "City of the Ancients"
+    - "City of the Ancients - Revised Edition"
+  # TODO: Add card description
+
+trederran_trench_pistol:
+  name: "Trederran Trench Pistol"
+  deck: "Mine"
+  keywords: "Artifact - Gun - Pistol - Trederran"
+  sets:
+    - "Treasures of the Void"
+    - "Trederra"
+  # TODO: Add card description
+
+trederran_war_skull:
+  name: "Trederran War Skull"
+  deck: "Mine"
+  keywords: "Artifact - Skull - Trederra "
+  set: "Promo - Trederran War Skull"
+  # TODO: Add card description
+
+tribal_void_dance:
+  name: "Tribal Void Dance"
+  deck: "Mine"
+  keywords: "Artifact - Tribal - Dance - Void  "
+  sets:
+    - "Black Fang Tribe"
+    - "Promo - Tribal Void Dance"
+  # TODO: Add card description
+
+trophy_necklace:
+  name: "Trophy Necklace"
+  deck: "Mine"
+  keywords: "Artifact - Charm - Void  "
+  set: "Black Fang Tribe"
+  # TODO: Add card description
+
+vampire_fang:
+  name: "Vampire Fang "
+  deck: "Mine"
+  keywords: "Artifact - Charm - Vampire"
+  set: "Feral Vampires"
+  # TODO: Add card description
+
+vial_of_brimstone_ash:
+  name: "Vial of Brimstone Ash"
+  deck: "Mine"
+  keywords: "Artifact - Void  "
+  set: "Treasures of the Void"
+  # TODO: Add card description
+
+viking_shield:
+  name: "Viking Shield"
+  deck: "Mine"
+  keywords: "Artifact - Shield - Norse"
+  set: "Promo - Viking Shield"
+  # TODO: Add card description
+
+void_canary:
+  name: "Void Canary"
+  deck: "Mine"
+  keywords: "Artifact - Creature - Void  "
+  sets:
+    - "Promo - Void Canary"
+    - "Trederra"
+  # TODO: Add card description
+
+void_catcher:
+  name: "Void Catcher"
+  deck: "Mine"
+  keywords: "Artifact - Tribal - Charm - Void  "
+  set: "Badlands Expedition"
+  # TODO: Add card description
+
+void_hood:
+  name: "Void Hood "
+  deck: "Mine"
+  keywords: "Artifact - Clothing - Hat - Void  "
+  set: "Masters of the Void"
+  # TODO: Add card description
+
+void_hound_tooth:
+  name: "Void Hound Tooth"
+  deck: "Mine"
+  keywords: "Artifact - Charm - Void  "
+  set: "Treasures of the Void"
+  # TODO: Add card description
+
+void_lantern:
+  name: "Void Lantern"
+  deck: "Mine"
+  keywords: "Artifact - Light Source - Void  "
+  set: "Treasures of the Void"
+  # TODO: Add card description
+
+void_pistol:
+  name: "Void Pistol"
+  deck: "Mine"
+  keywords: "Artifact - Gun - Pistol - Void  "
+  sets:
+    - "City of the Ancients"
+    - "City of the Ancients - Revised Edition"
+  # TODO: Add card description
+
+void_ring:
+  name: "Void Ring"
+  deck: "Mine"
+  keywords: "Artifact - Magik - Void  "
+  set: "Treasures of the Void"
+  # TODO: Add card description
+
+void_scroll:
+  name: "Void Scroll "
+  deck: "Mine"
+  keywords: "Artifact - Scroll - Magik - Void  "
+  set: "Masters of the Void"
+  # TODO: Add card description
+
+void_sword:
+  name: "Void Sword"
+  deck: "Mine"
+  keywords: "Artifact - Hand Weapon - Creature - Void  "
+  sets:
+    - "City of the Ancients"
+    - "City of the Ancients - Revised Edition"
+  # TODO: Add card description
+
+widowmaker_lantern:
+  name: "Widowmaker Lantern"
+  deck: "Mine"
+  keywords: "Artifact - Haunted - Light Source"
+  set: "Promo - Widowmaker Lantern"
+  # TODO: Add card description
+
+# === FORBIDDEN FORTRESS ARTIFACTS (67 items) ===
+
+amulet_of_jin:
+  name: "Amulet of Jin"
+  deck: "Forbidden Fortress"
+  keywords: "Fortress - Artifact - Magik - Amulet"
+  set: "Forbidden Fortress"
+  # TODO: Add card description
+
+amulet_of_khan_to:
+  name: "Amulet of Khan-to"
+  deck: "Forbidden Fortress"
+  keywords: "Fortress - Artifact - Magik - Amulet - Ancient - Legendary"
+  set: "The Sacred Mountains"
+  # TODO: Add card description
+
+amulet_of_sankarra:
+  name: "Amulet of Sankarra"
+  deck: "Forbidden Fortress"
+  keywords: "Fortress - Artifact - Magik - Amulet"
+  set: "Forbidden Fortress Artifacts # 1"
+  # TODO: Add card description
+
+ancestral_armor:
+  name: "Ancestral Armor"
+  deck: "Forbidden Fortress"
+  keywords: "Fortress - Artifact - Clothing - Torso - Shoulders - Hat "
+  set: "Gateways into Madness"
+  # TODO: Add card description
+
+arcane_scroll:
+  name: "Arcane Scroll"
+  deck: "Forbidden Fortress"
+  keywords: "Fortress - Artifact - Magik - Scroll"
+  set: "Forbidden Fortress"
+  # TODO: Add card description
+
+bakemono_mask:
+  name: "Bakemono Mask"
+  deck: "Forbidden Fortress"
+  keywords: "Fortress - Artifact - Clothing - Face - Mask"
+  set: "Promo - Bakemono Mask"
+  # TODO: Add card description
+
+blade_of_tokuga:
+  name: "Blade of Tokuga"
+  deck: "Forbidden Fortress"
+  keywords: "Fortress - Artifact - Hand Weapon - Blade"
+  set: "Temple of Shadows"
+  # TODO: Add card description
+
+blade_of_vengeance:
+  name: "Blade of Vengeance"
+  deck: "Forbidden Fortress"
+  keywords: "Fortress - Artifact - Hand Weapon - Blade"
+  set: "Forbidden Fortress Artifacts # 1"
+  # TODO: Add card description
+
+blood_mask:
+  name: "Blood Mask"
+  deck: "Forbidden Fortress"
+  keywords: "Fortress - Artifact - Clothing - Face - Mask"
+  set: "Promo - Blood Mask"
+  # TODO: Add card description
+
+blood_sake:
+  name: "Blood Sake"
+  deck: "Forbidden Fortress"
+  keywords: "Fortress - Artifact - Tainted - Sake  "
+  set: "Forest of the Dead"
+  # TODO: Add card description
+
+book_of_secrets:
+  name: "Book of Secrets"
+  deck: "Forbidden Fortress"
+  keywords: "Fortress - Artifact - Book - Dread"
+  set: "Temple of Shadows"
+  # TODO: Add card description
+
+book_of_seven_deaths:
+  name: "Book of Seven Deaths"
+  deck: "Forbidden Fortress"
+  keywords: "Fortress - Artifact - Death - Book"
+  set: "Forbidden Fortress Artifacts # 1"
+  # TODO: Add card description
+
+chochin_lantern:
+  name: "Chochin Lantern"
+  deck: "Forbidden Fortress"
+  keywords: "Fortress - Artifact - Light Source"
+  set: "Forbidden Fortress Artifacts # 1"
+  # TODO: Add card description
+
+conjurer_s_spell_book:
+  name: "Conjurer's Spell Book"
+  deck: "Forbidden Fortress"
+  keywords: "Fortress - Artifact - Book - Magik"
+  set: "Court of the Fallen Shogun"
+  # TODO: Add card description
+
+dark_stone_shuriken:
+  name: "Dark Stone Shuriken"
+  deck: "Forbidden Fortress"
+  keywords: "Fortress - Artifact - Dark Stone - Shuriken"
+  set: "Forbidden Fortress"
+  # TODO: Add card description
+
+demon_blade:
+  name: "Demon Blade"
+  deck: "Forbidden Fortress"
+  keywords: "Fortress - Artifact - Hand Weapon - Blade"
+  set: "Temple of Shadows"
+  # TODO: Add card description
+
+demon_flute:
+  name: "Demon Flute"
+  deck: "Forbidden Fortress"
+  keywords: "Fortress - Artifact - Music"
+  set: "Court of the Fallen Shogun"
+  # TODO: Add card description
+
+demon_urn:
+  name: "Demon Urn"
+  deck: "Forbidden Fortress"
+  keywords: "Fortress - Artifact - Urn"
+  set: "Forbidden Fortress"
+  # TODO: Add card description
+
+divine_tea_pot:
+  name: "Divine Tea Pot"
+  deck: "Forbidden Fortress"
+  keywords: "Fortress - Artifact - Magik"
+  set: "The Sacred Mountains"
+  # TODO: Add card description
+
+dragon_carving:
+  name: "Dragon Carving"
+  deck: "Forbidden Fortress"
+  keywords: "Fortress - Artifact - Charm"
+  set: "Forbidden Fortress"
+  # TODO: Add card description
+
+dragon_claw:
+  name: "Dragon Claw"
+  deck: "Forbidden Fortress"
+  keywords: "Fortress - Artifact - Charm - Dragon  "
+  sets:
+    - "Elemental Dragon 1 - Extra Set"
+    - "Elemental Dragon 2 - Double Dragon Set"
+    - "Elemental Dragon 5 - Mega Set"
+    - "Sho-Riu, the Dragon King"
+  # TODO: Add card description
+
+dragon_ring:
+  name: "Dragon Ring"
+  deck: "Forbidden Fortress"
+  keywords: "Fortress - Artifact - Magik - Ring"
+  set: "Forbidden Fortress"
+  # TODO: Add card description
+
+elemental_kimono:
+  name: "Elemental Kimono"
+  deck: "Forbidden Fortress"
+  keywords: "Fortress - Artifact - Clothing - Coat - Pants"
+  set: "Forbidden Fortress"
+  # TODO: Add card description
+
+eye_of_the_phoenix:
+  name: "Eye of the Phoenix"
+  deck: "Forbidden Fortress"
+  keywords: "Fortress - Artifact - Amulet - Magik"
+  set: "Onmorake Carrion Phoenix and Scourge Dead"
+  # TODO: Add card description
+
+fallen_blade:
+  name: "Fallen Blade"
+  deck: "Forbidden Fortress"
+  keywords: "Fortress - Artifact - Hand Weapon - Blade"
+  set: "Forbidden Fortress"
+  # TODO: Add card description
+
+fallen_pistol:
+  name: "Fallen Pistol"
+  deck: "Forbidden Fortress"
+  keywords: "Fortress - Artifact - Gun - Pistol"
+  set: "Forbidden Fortress"
+  # TODO: Add card description
+
+flashing_blades:
+  name: "Flashing Blades"
+  deck: "Forbidden Fortress"
+  keywords: "Fortress - Artifact - Hand Weapon - Blade"
+  set: "Forest of the Dead"
+  # TODO: Add card description
+
+guardian_staff:
+  name: "Guardian Staff"
+  deck: "Forbidden Fortress"
+  keywords: "Fortress - Artifact - Hand Weapon - Holy"
+  set: "Forest of the Dead"
+  # TODO: Add card description
+
+hell_scroll:
+  name: "Hell Scroll"
+  deck: "Forbidden Fortress"
+  keywords: "Fortress - Artifact - Magik - Scroll"
+  set: "Temple of Shadows"
+  # TODO: Add card description
+
+helmet_of_shinjaro:
+  name: "Helmet of Shinjaro"
+  deck: "Forbidden Fortress"
+  keywords: "Fortress - Artifact - Clothing - Hat"
+  set: "Promo - Helmet of Shinjaro"
+  # TODO: Add card description
+
+hojo_helmet:
+  name: "Hojo Helmet"
+  deck: "Forbidden Fortress"
+  keywords: "Fortress - Artifact - Clothing - Hat"
+  set: "Promo - Hojo Helmet"
+  # TODO: Add card description
+
+jade_coin:
+  name: "Jade Coin"
+  deck: "Forbidden Fortress"
+  keywords: "Fortress - Artifact - Charm"
+  sets:
+    - "Forbidden Fortress"
+    - "Promo - Jade Coin"
+  # TODO: Add card description
+
+kaiju_gun:
+  name: "Kaiju Gun"
+  deck: "Forbidden Fortress"
+  keywords: "Fortress - Artifact - Gun - Pistol - Holy"
+  set: "Gateways into Madness"
+  # TODO: Add card description
+
+ki_stone:
+  name: "Ki Stone"
+  deck: "Forbidden Fortress"
+  keywords: "Fortress - Artifact - Holy - Magik"
+  set: "Forbidden Fortress"
+  # TODO: Add card description
+
+komuso_hat:
+  name: "Komuso Hat"
+  deck: "Forbidden Fortress"
+  keywords: "Fortress - Artifact - Clothing - Face - Hat "
+  set: "Court of the Fallen Shogun"
+  # TODO: Add card description
+
+mask_of_warai:
+  name: "Mask of Warai"
+  deck: "Forbidden Fortress"
+  keywords: "Fortress - Artifact - Clothing - Face - Mask"
+  set: "Promo - Mask of Warai"
+  # TODO: Add card description
+
+master_s_feather:
+  name: "Master's Feather"
+  deck: "Forbidden Fortress"
+  keywords: "Fortress - Artifact"
+  set: "Legendary Villains"
+  # TODO: Add card description
+
+meteoric_shard:
+  name: "Meteoric Shard"
+  deck: "Forbidden Fortress"
+  keywords: "Fortress - Artifact - Dark Stone"
+  set: "The Sacred Mountains"
+  # TODO: Add card description
+
+nobuhara_shackles:
+  name: "Nobuhara Shackles"
+  deck: "Forbidden Fortress"
+  keywords: "Fortress - Artifact"
+  set: "Forbidden Fortress Artifacts # 1"
+  # TODO: Add card description
+
+oni_club:
+  name: "Oni Club"
+  deck: "Forbidden Fortress"
+  keywords: "Fortress - Artifact - Hand Weapon"
+  set: "Forbidden Fortress"
+  # TODO: Add card description
+
+oni_skull:
+  name: "Oni Skull"
+  deck: "Forbidden Fortress"
+  keywords: "Fortress - Artifact - Myth - Skull"
+  set: "Forest of the Dead"
+  # TODO: Add card description
+
+oni_tiger_pants:
+  name: "Oni Tiger Pants"
+  deck: "Forbidden Fortress"
+  keywords: "Fortress - Artifact - Clothing - Pants"
+  set: "Forbidden Fortress Artifacts # 1"
+  # TODO: Add card description
+
+onmorake_feather:
+  name: "Onmorake Feather"
+  deck: "Forbidden Fortress"
+  keywords: "Fortress - Artifact - Upgrade"
+  set: "Onmorake Carrion Phoenix and Scourge Dead"
+  # TODO: Add card description
+
+plague_urn:
+  name: "Plague Urn"
+  deck: "Forbidden Fortress"
+  keywords: "Fortress - Artifact - Urn"
+  set: "Onmorake Carrion Phoenix and Scourge Dead"
+  # TODO: Add card description
+
+resurrection_scroll:
+  name: "Resurrection Scroll"
+  deck: "Forbidden Fortress"
+  keywords: "Fortress - Artifact - Magik - Scroll - Tainted"
+  set: "Forest of the Dead"
+  # TODO: Add card description
+
+ring_of_heaven:
+  name: "Ring of Heaven"
+  deck: "Forbidden Fortress"
+  keywords: "Fortress - Artifact - Ring - Magik"
+  set: "Forbidden Fortress Artifacts # 1"
+  # TODO: Add card description
+
+ring_of_the_yamabushi:
+  name: "Ring of the Yamabushi"
+  deck: "Forbidden Fortress"
+  keywords: "Fortress - Artifact - Holy - Ring"
+  set: "Temple of Shadows"
+  # TODO: Add card description
+
+sacred_hat:
+  name: "Sacred Hat"
+  deck: "Forbidden Fortress"
+  keywords: "Fortress - Artifact - Holy - Clothing - Hat "
+  set: "Temple of Shadows"
+  # TODO: Add card description
+
+scarf_of_muto:
+  name: "Scarf of Muto"
+  deck: "Forbidden Fortress"
+  keywords: "Fortress - Artifact - Clothing - Face"
+  set: "Forbidden Fortress"
+  # TODO: Add card description
+
+scroll_of_thunder:
+  name: "Scroll of Thunder"
+  deck: "Forbidden Fortress"
+  keywords: "Fortress - Artifact - Magik - Scroll"
+  set: "Forbidden Fortress Artifacts # 1"
+  # TODO: Add card description
+
+siege_axe:
+  name: "Siege Axe"
+  deck: "Forbidden Fortress"
+  keywords: "Fortress - Artifact - Hand Weapon"
+  set: "Forbidden Fortress Artifacts # 1"
+  # TODO: Add card description
+
+spirit_urn:
+  name: "Spirit Urn"
+  deck: "Forbidden Fortress"
+  keywords: "Fortress - Artifact - Urn"
+  set: "Temple of Shadows"
+  # TODO: Add card description
+
+storm_hat:
+  name: "Storm Hat"
+  deck: "Forbidden Fortress"
+  keywords: "Fortress - Artifact - Clothing - Hat "
+  set: "Promo - Storm Hat"
+  # TODO: Add card description
+
+sword_of_destiny:
+  name: "Sword of Destiny"
+  deck: "Forbidden Fortress"
+  keywords: "Fortress - Artifact - Hand Weapon - Blade"
+  sets:
+    - "Elemental Dragon 1 - Extra Set"
+    - "Elemental Dragon 2 - Double Dragon Set"
+    - "Elemental Dragon 5 - Mega Set"
+    - "Sho-Riu, the Dragon King"
+  # TODO: Add card description
+
+sword_of_gahara:
+  name: "Sword of Gahara"
+  deck: "Forbidden Fortress"
+  keywords: "Fortress - Artifact - Hand Weapon - Blade"
+  set: "Forbidden Fortress"
+  # TODO: Add card description
+
+takobake_armor:
+  name: "Takobake Armor"
+  deck: "Forbidden Fortress"
+  keywords: "Fortress - Artifact - Clothing - Torso"
+  set: "Temple of Shadows"
+  # TODO: Add card description
+
+takobake_hat:
+  name: "Takobake Hat"
+  deck: "Forbidden Fortress"
+  keywords: "Fortress - Artifact - Clothing - Hat "
+  set: "Forbidden Fortress Artifacts # 1"
+  # TODO: Add card description
+
+takobake_katana:
+  name: "Takobake Katana"
+  deck: "Forbidden Fortress"
+  keywords: "Fortress - Artifact - Hand Weapon - Blade"
+  set: "Promo - Takobake Katana"
+  # TODO: Add card description
+
+takobake_rifle:
+  name: "Takobake Rifle"
+  deck: "Forbidden Fortress"
+  keywords: "Fortress - Artifact - Gun - Rifle"
+  set: "Forbidden Fortress Artifacts # 1"
+  # TODO: Add card description
+
+takobake_spear:
+  name: "Takobake Spear"
+  deck: "Forbidden Fortress"
+  keywords: "Fortress - Artifact - Hand Weapon"
+  set: "Temple of Shadows"
+  # TODO: Add card description
+
+taskmaster_s_whip:
+  name: "Taskmaster's Whip"
+  deck: "Forbidden Fortress"
+  keywords: "Fortress - Artifact"
+  set: "Legendary Villains"
+  # TODO: Add card description
+
+the_keeper_s_eye:
+  name: "The Keeper’s Eye"
+  deck: "Forbidden Fortress"
+  keywords: "Fortress - Artifact - Magik - Amulet"
+  set: "Forest of the Dead"
+  # TODO: Add card description
+
+trophy_head:
+  name: "Trophy Head"
+  deck: "Forbidden Fortress"
+  keywords: "Fortress - Artifact"
+  set: "Legendary Villains"
+  # TODO: Add card description
+
+void_emblem:
+  name: "Void Emblem"
+  deck: "Forbidden Fortress"
+  keywords: "Fortress - Artifact - Magik - Emblem - Void  "
+  set: "Forest of the Dead"
+  # TODO: Add card description
+
+yamabushi_leg_armor:
+  name: "Yamabushi Leg Armor"
+  deck: "Forbidden Fortress"
+  keywords: "Fortress - Artifact - Clothing - Pants"
+  set: "Forbidden Fortress Artifacts # 1"
+  # TODO: Add card description
+
+yokai_blade:
+  name: "Yokai Blade"
+  deck: "Forbidden Fortress"
+  keywords: "Fortress - Artifact - Hand Weapon - Blade"
+  set: "Forbidden Fortress"
+  # TODO: Add card description
+
+yokai_urn:
+  name: "Yokai Urn"
+  deck: "Forbidden Fortress"
+  keywords: "Fortress - Artifact - Urn"
+  set: "Forbidden Fortress"
+  # TODO: Add card description
+
+# === SWAMPS OF JARGONO ARTIFACTS (58 items) ===
+
+amulet_of_quata_hi:
+  name: "Amulet of Quata'hi"
+  deck: "Swamps of Jargono"
+  keywords: "Artifact - Jargono - Magik"
+  set: "Cities of Gold"
+  # TODO: Add card description
+
+axe_of_te_nook:
+  name: "Axe of Te'nook"
+  deck: "Swamps of Jargono"
+  keywords: "Artifact - Jargono - Hand Weapon"
+  set: "Swamps of Jargono Artifacts # 2"
+  # TODO: Add card description
+
+bari_bari_juice:
+  name: "Bari Bari Juice"
+  deck: "Swamps of Jargono"
+  keywords: "Artifact - Jargono - Tonic"
+  set: "Swamps of Jargono Artifacts # 2"
+  # TODO: Add card description
+
+blood_pot:
+  name: "Blood Pot"
+  deck: "Swamps of Jargono"
+  keywords: "Artifact - Jargono - Blood"
+  set: "Swamps of Jargono Artifacts # 2"
+  # TODO: Add card description
+
+bogbat_ichor:
+  name: "BogBat Ichor"
+  deck: "Swamps of Jargono"
+  keywords: "Artifact - Jargono"
+  set: "Swamps of Jargono Artifacts # 1"
+  # TODO: Add card description
+
+bone_plate_pauldron:
+  name: "Bone Plate Pauldron"
+  deck: "Swamps of Jargono"
+  keywords: "Artifact - Jargono - Clothing - Shoulders"
+  set: "Valley of the Serpent Kings"
+  # TODO: Add card description
+
+creeper_vine_sprig:
+  name: "Creeper Vine Sprig"
+  deck: "Swamps of Jargono"
+  keywords: "Artifact - Jargono - Plant"
+  set: "Swamps of Jargono Artifacts # 2"
+  # TODO: Add card description
+
+croxin_claw_necklace:
+  name: "Croxin Claw Necklace"
+  deck: "Swamps of Jargono"
+  keywords: "Artifact - Jargono - Charm"
+  set: "Valley of the Serpent Kings"
+  # TODO: Add card description
+
+croxin_plate:
+  name: "Croxin Plate"
+  deck: "Swamps of Jargono"
+  keywords: "Artifact - Jargono - Upgrade"
+  set: "Swamps of Jargono Artifacts # 2"
+  # TODO: Add card description
+
+dark_stone_axe:
+  name: "Dark Stone Axe"
+  deck: "Swamps of Jargono"
+  keywords: "Artifact - Jargono - Dark Stone - Hand Weapon"
+  sets:
+    - "Swamps of Death"
+    - "Swamps of Death - Revised Edition"
+  # TODO: Add card description
+
+dark_stone_blade:
+  name: "Dark Stone Blade"
+  deck: "Swamps of Jargono"
+  keywords: "Artifact - Jargono - Dark Stone - Hand Weapon"
+  sets:
+    - "Swamps of Death"
+    - "Swamps of Death - Revised Edition"
+  # TODO: Add card description
+
+dark_stone_club:
+  name: "Dark Stone Club"
+  deck: "Swamps of Jargono"
+  keywords: "Artifact - Jargono - Hand Weapon - Dark Stone"
+  set: "Swamps of Jargono Artifacts # 1"
+  # TODO: Add card description
+
+den_ooola_bulb:
+  name: "Den'Ooola Bulb"
+  deck: "Swamps of Jargono"
+  keywords: "Artifact - Jargono - Light Source"
+  set: "Swamps of Jargono Artifacts # 2"
+  # TODO: Add card description
+
+feathered_belt:
+  name: "Feathered Belt"
+  deck: "Swamps of Jargono"
+  keywords: "Artifact - Jargono - Clothing - Belt"
+  set: "Swamps of Jargono Artifacts # 2"
+  # TODO: Add card description
+
+feathered_javelin:
+  name: "Feathered Javelin"
+  deck: "Swamps of Jargono"
+  keywords: "Artifact - Jargono - Spear"
+  set: "Swamps of Jargono Artifacts # 2"
+  # TODO: Add card description
+
+feathered_shield:
+  name: "Feathered Shield"
+  deck: "Swamps of Jargono"
+  keywords: "Artifact - Jargono - Tribal - Shield"
+  set: "Valley of the Serpent Kings"
+  # TODO: Add card description
+
+fountain_water_cracked:
+  name: "Fountain Water (Cracked)"
+  deck: "Swamps of Jargono"
+  keywords: "Artifact - Jargono - Spanish - Tonic - Myth"
+  set: "Promo - Fountain Water (Cracked)"
+  # TODO: Add card description
+
+gar_dhuli_swamp_salve:
+  name: "Gar' Dhuli Swamp Salve"
+  deck: "Swamps of Jargono"
+  keywords: "Artifact - Jargono - Plant"
+  sets:
+    - "Swamps of Death"
+    - "Swamps of Death - Revised Edition"
+  # TODO: Add card description
+
+glow_fungus:
+  name: "Glow Fungus"
+  deck: "Swamps of Jargono"
+  keywords: "Artifact - Jargono - Fungus"
+  set: "Valley of the Serpent Kings"
+  # TODO: Add card description
+
+glyph_of_soon_ta:
+  name: "Glyph of Soon'Ta"
+  deck: "Swamps of Jargono"
+  keywords: "Artifact - Jargono - Upgrade - Magik"
+  set: "Valley of the Serpent Kings"
+  # TODO: Add card description
+
+golden_serpent_mask:
+  name: "Golden Serpent Mask"
+  deck: "Swamps of Jargono"
+  keywords: "Artifact - Jargono - Clothing - Face - Mask"
+  set: "Cities of Gold"
+  # TODO: Add card description
+
+guardian_club:
+  name: "Guardian Club"
+  deck: "Swamps of Jargono"
+  keywords: "Artifact - Jargono - Hand Weapon - Tribal"
+  set: "Valley of the Serpent Kings"
+  # TODO: Add card description
+
+harrowfern_fungus:
+  name: "Harrowfern Fungus"
+  deck: "Swamps of Jargono"
+  keywords: "Artifact - Jargono - Plant - Tokens"
+  sets:
+    - "Swamps of Death"
+    - "Swamps of Death - Revised Edition"
+  # TODO: Add card description
+
+harthbone_necklace:
+  name: "Harthbone Necklace "
+  deck: "Swamps of Jargono"
+  keywords: "Artifact - Jargono - Charm"
+  set: "Serpentmen of Jargono"
+  # TODO: Add card description
+
+hex_grim_mask:
+  name: "Hex Grim Mask"
+  deck: "Swamps of Jargono"
+  keywords: "Artifact - Jargono - Clothing - Face - Mask"
+  set: "Swamps of Jargono Artifacts # 2"
+  # TODO: Add card description
+
+hunting_net:
+  name: "Hunting Net"
+  deck: "Swamps of Jargono"
+  keywords: "Artifact - Jargono - Hand Weapon"
+  set: "Swamps of Jargono Artifacts # 1"
+  # TODO: Add card description
+
+jemji_root:
+  name: "Jemji Root"
+  deck: "Swamps of Jargono"
+  keywords: "Artifact - Jargono - Plant"
+  set: "Valley of the Serpent Kings"
+  # TODO: Add card description
+
+jeweled_skull:
+  name: "Jeweled Skull"
+  deck: "Swamps of Jargono"
+  keywords: "Artifact - Jargono - Relic"
+  set: "Stone Portals"
+  # TODO: Add card description
+
+juan_delgado_s_journal:
+  name: "Juan Delgado's Journal"
+  deck: "Swamps of Jargono"
+  keywords: "Artifact - Jargono - Spanish - Journal - Legendary"
+  set: "Juan Delgado's Legendary Artifacts Pack"
+  # TODO: Add card description
+
+juan_delgado_s_map:
+  name: "Juan Delgado's Map"
+  deck: "Swamps of Jargono"
+  keywords: "Artifact - Jargono - Spanish - Map - Legendary"
+  set: "Juan Delgado's Legendary Artifacts Pack"
+  # TODO: Add card description
+
+juan_delgado_s_telescope:
+  name: "Juan Delgado's Telescope"
+  deck: "Swamps of Jargono"
+  keywords: "Artifact - Jargono - Spanish - Map - Legendary"
+  set: "Juan Delgado's Legendary Artifacts Pack"
+  # TODO: Add card description
+
+juju_wand:
+  name: "Juju Wand "
+  deck: "Swamps of Jargono"
+  keywords: "Artifact - Jargono - Tribal - Magik"
+  set: "Serpentmen of Jargono"
+  # TODO: Add card description
+
+meek_do_root:
+  name: "Meek'do Root"
+  deck: "Swamps of Jargono"
+  keywords: "Artifact - Jargono - Plant"
+  set: "Swamps of Jargono Artifacts # 2"
+  # TODO: Add card description
+
+razorcrest_longsword:
+  name: "Razorcrest Longsword"
+  deck: "Swamps of Jargono"
+  keywords: "Artifact - Jargono - Hand Weapon - Blade"
+  set: "Valley of the Serpent Kings"
+  # TODO: Add card description
+
+sacrificial_dagger:
+  name: "Sacrificial Dagger"
+  deck: "Swamps of Jargono"
+  keywords: "Artifact - Jargono - Hand Weapon"
+  set: "Swamps of Jargono Artifacts # 1"
+  # TODO: Add card description
+
+se_parri_flute:
+  name: "Se’Parri Flute"
+  deck: "Swamps of Jargono"
+  keywords: "Artifact - Jargono - Music"
+  set: "Swamps of Jargono Artifacts # 1"
+  # TODO: Add card description
+
+serpent_skin_gloves:
+  name: "Serpent Skin Gloves"
+  deck: "Swamps of Jargono"
+  keywords: "Artifact - Jargono - Clothing - Gloves"
+  sets:
+    - "Swamps of Death"
+    - "Swamps of Death - Revised Edition"
+  # TODO: Add card description
+
+serpent_skull_helmet:
+  name: "Serpent Skull Helmet"
+  deck: "Swamps of Jargono"
+  keywords: "Artifact - Jargono - Clothing - Hat "
+  sets:
+    - "Swamps of Death"
+    - "Swamps of Death - Revised Edition"
+  # TODO: Add card description
+
+shaman_s_voodoo_doll:
+  name: "Shaman's Voodoo Doll"
+  deck: "Swamps of Jargono"
+  keywords: "Artifact - Jargono - Tribal - Magik - Hex"
+  set: "Valley of the Serpent Kings"
+  # TODO: Add card description
+
+statue_of_a_serpent_god:
+  name: "Statue of a Serpent God"
+  deck: "Swamps of Jargono"
+  keywords: "Artifact - Jargono - Charm"
+  set: "Swamps of Jargono Artifacts # 1"
+  # TODO: Add card description
+
+stone_tablet:
+  name: "Stone Tablet"
+  deck: "Swamps of Jargono"
+  keywords: "Artifact - Jargono"
+  set: "Swamps of Jargono Artifacts # 1"
+  # TODO: Add card description
+
+swamp_parasite:
+  name: "Swamp Parasite"
+  deck: "Swamps of Jargono"
+  keywords: "Artifact - Jargono - Creature"
+  set: "Swamps of Jargono Artifacts # 1"
+  # TODO: Add card description
+
+swamp_raptor_claw:
+  name: "Swamp Raptor Claw"
+  deck: "Swamps of Jargono"
+  keywords: "Artifact - Jargono"
+  sets:
+    - "Swamps of Death"
+    - "Swamps of Death - Revised Edition"
+  # TODO: Add card description
+
+temple_offering:
+  name: "Temple Offering"
+  deck: "Swamps of Jargono"
+  keywords: "Artifact - Jargono - Offering"
+  set: "Cities of Gold"
+  # TODO: Add card description
+
+temple_ritual_dagger:
+  name: "Temple Ritual Dagger"
+  deck: "Swamps of Jargono"
+  keywords: "Artifact - Jargono - Blade"
+  set: "Swamps of Jargono Artifacts # 2"
+  # TODO: Add card description
+
+temple_rune:
+  name: "Temple Rune"
+  deck: "Swamps of Jargono"
+  keywords: "Artifact - Jargono - Upgrade - Rune"
+  set: "Stone Portals"
+  # TODO: Add card description
+
+temple_shield:
+  name: "Temple Shield"
+  deck: "Swamps of Jargono"
+  keywords: "Artifact - Jargono - Tribal - Shield"
+  set: "Swamps of Jargono Artifacts # 2"
+  # TODO: Add card description
+
+temple_stone_relic:
+  name: "Temple Stone Relic"
+  deck: "Swamps of Jargono"
+  keywords: "Artifact - Jargono - Relic"
+  set: "Valley of the Serpent Kings"
+  # TODO: Add card description
+
+terri_terri_leaf:
+  name: "Terri-Terri Leaf"
+  deck: "Swamps of Jargono"
+  keywords: "Artifact - Jargono - Plant"
+  set: "Swamps of Jargono Artifacts # 1"
+  # TODO: Add card description
+
+thu_fer_dust:
+  name: "Thu'fer Dust "
+  deck: "Swamps of Jargono"
+  keywords: "Artifact - Jargono - Plant - Magik"
+  set: "Serpentmen of Jargono"
+  # TODO: Add card description
+
+tito_skull_charm:
+  name: "Tito Skull Charm"
+  deck: "Swamps of Jargono"
+  keywords: "Artifact - Jargono - Upgrade"
+  set: "Swamps of Jargono Artifacts # 2"
+  # TODO: Add card description
+
+totem_of_de_nar:
+  name: "Totem of De’nar"
+  deck: "Swamps of Jargono"
+  keywords: "Artifact - Jargono - Amulet - Magik"
+  set: "Swamps of Jargono Artifacts # 1"
+  # TODO: Add card description
+
+toto_bone_talisman:
+  name: "Toto Bone Talisman"
+  deck: "Swamps of Jargono"
+  keywords: "Artifact - Jargono - Charm"
+  sets:
+    - "Revised Edition - Upgrade Kit (CotA & SoD)"
+    - "Swamps of Death - Revised Edition"
+  # TODO: Add card description
+
+tribal_armor:
+  name: "Tribal Armor"
+  deck: "Swamps of Jargono"
+  keywords: "Artifact - Jargono - Clothing - Shoulders"
+  set: "Swamps of Jargono Artifacts # 1"
+  # TODO: Add card description
+
+tribal_necklace:
+  name: "Tribal Necklace"
+  deck: "Swamps of Jargono"
+  keywords: "Artifact - Jargono - Charm"
+  sets:
+    - "Swamps of Death"
+    - "Swamps of Death - Revised Edition"
+  # TODO: Add card description
+
+tribal_swamp_bow:
+  name: "Tribal Swamp Bow"
+  deck: "Swamps of Jargono"
+  keywords: "Artifact - Jargono - Bow - Tribal"
+  sets:
+    - "Revised Edition - Upgrade Kit (CotA & SoD)"
+    - "Swamps of Death - Revised Edition"
+  # TODO: Add card description
+
+trophy_shield:
+  name: "Trophy Shield"
+  deck: "Swamps of Jargono"
+  keywords: "Artifact - Jargono - Tribal - Shield"
+  set: "Swamps of Jargono Artifacts # 1"
+  # TODO: Add card description
+
+tu_tarri_feather:
+  name: "Tu'tarri Feather "
+  deck: "Swamps of Jargono"
+  keywords: "Artifact - Jargono - Charm"
+  set: "Serpentmen of Jargono"
+  # TODO: Add card description
+
+# === TARGA PLATEAU ARTIFACTS (48 items) ===
+
+accentuator_belt:
+  name: "Accentuator Belt"
+  deck: "Targa Plateau"
+  keywords: "Artifact - Targa - Clothing - Belt - Tech"
+  sets:
+    - "City of the Ancients"
+    - "City of the Ancients - Revised Edition"
+  # TODO: Add card description
+
+ancient_tablet:
+  name: "Ancient Tablet"
+  deck: "Targa Plateau"
+  keywords: "Artifact - Targa"
+  set: "Targa Plateau Artifacts # 1"
+  # TODO: Add card description
+
+archive_crystals:
+  name: "Archive Crystals"
+  deck: "Targa Plateau"
+  keywords: "Artifact - Targa - Archive"
+  set: "Gates of Valhalla"
+  # TODO: Add card description
+
+archive_disc:
+  name: "Archive Disc"
+  deck: "Targa Plateau"
+  keywords: "Artifact - Targa - Archive"
+  set: "Targa Plateau Artifacts # 2"
+  # TODO: Add card description
+
+archive_interface:
+  name: "Archive Interface"
+  deck: "Targa Plateau"
+  keywords: "Artifact - Targa - Tech - Archive"
+  set: "Gates of Valhalla"
+  # TODO: Add card description
+
+authority_of_o_tar:
+  name: "Authority of O'Tar"
+  deck: "Targa Plateau"
+  keywords: "Artifact - Targa - Icon"
+  sets:
+    - "City of the Ancients"
+    - "City of the Ancients - Revised Edition"
+  # TODO: Add card description
+
+blast_shield:
+  name: "Blast Shield"
+  deck: "Targa Plateau"
+  keywords: "Artifact - Targa - Shield"
+  set: "Gates of Valhalla"
+  # TODO: Add card description
+
+broken_drone:
+  name: "Broken Drone"
+  deck: "Targa Plateau"
+  keywords: "Artifact - Targa - Archive - Tech"
+  set: "Targa Plateau Artifacts # 2"
+  # TODO: Add card description
+
+centurion_head_helmet:
+  name: "Centurion Head Helmet"
+  deck: "Targa Plateau"
+  keywords: "Artifact - Targa - Clothing - Hat "
+  set: "Targa Plateau Artifacts # 2"
+  # TODO: Add card description
+
+centurion_power_sword:
+  name: "Centurion Power Sword"
+  deck: "Targa Plateau"
+  keywords: "Artifact - Targa - Hand Weapon - Blade"
+  set: "Gates of Valhalla"
+  # TODO: Add card description
+
+charged_relay:
+  name: "Charged Relay"
+  deck: "Targa Plateau"
+  keywords: "Artifact - Targa - Upgrade - Archive"
+  set: "Gates of Valhalla"
+  # TODO: Add card description
+
+control_crystal:
+  name: "Control Crystal"
+  deck: "Targa Plateau"
+  keywords: "Artifact - Targa"
+  set: "Targa Plateau Artifacts # 1"
+  # TODO: Add card description
+
+cryo_cannister:
+  name: "Cryo Cannister"
+  deck: "Targa Plateau"
+  keywords: "Artifact - Targa - Tech"
+  sets:
+    - "City of the Ancients - Revised Edition"
+    - "Revised Edition - Upgrade Kit (CotA & SoD)"
+  # TODO: Add card description
+
+cryo_injector:
+  name: "Cryo Injector"
+  deck: "Targa Plateau"
+  keywords: "Artifact - Targa - Tech"
+  set: "Targa Plateau Artifacts # 2"
+  # TODO: Add card description
+
+cryo_pistol:
+  name: "Cryo Pistol"
+  deck: "Targa Plateau"
+  keywords: "Artifact - Targa - Gun - Pistol"
+  set: "Targa Plateau Artifacts # 1"
+  # TODO: Add card description
+
+dark_orb:
+  name: "Dark Orb"
+  deck: "Targa Plateau"
+  keywords: "Artifact - Targa - Dark Stone"
+  set: "Targa Plateau Artifacts # 1"
+  # TODO: Add card description
+
+dark_stone_imprint:
+  name: "Dark Stone Imprint"
+  deck: "Targa Plateau"
+  keywords: "Artifact - Targa - Upgrade"
+  set: "Targa Plateau Artifacts # 2"
+  # TODO: Add card description
+
+dark_wave_gun:
+  name: "Dark Wave Gun"
+  deck: "Targa Plateau"
+  keywords: "Artifact - Targa - Gun - Pistol - Dark Stone"
+  set: "Gates of Valhalla"
+  # TODO: Add card description
+
+data_recovery_crystals:
+  name: "Data Recovery Crystals"
+  deck: "Targa Plateau"
+  keywords: "Artifact - Targa - Archive"
+  set: "Frozen Gates"
+  # TODO: Add card description
+
+deflection_field:
+  name: "Deflection Field"
+  deck: "Targa Plateau"
+  keywords: "Artifact - Targa - Tech"
+  sets:
+    - "City of the Ancients"
+    - "City of the Ancients - Revised Edition"
+  # TODO: Add card description
+
+experiment_canister:
+  name: "Experiment Canister"
+  deck: "Targa Plateau"
+  keywords: "Artifact - Targa - Tech - Creature"
+  set: "Targa Plateau Artifacts # 1"
+  # TODO: Add card description
+
+frozen_isopod:
+  name: "Frozen Isopod"
+  deck: "Targa Plateau"
+  keywords: "Artifact - Targa - Creature"
+  sets:
+    - "City of the Ancients"
+    - "City of the Ancients - Revised Edition"
+  # TODO: Add card description
+
+gate_rifle:
+  name: "Gate Rifle"
+  deck: "Targa Plateau"
+  keywords: "Artifact - Targa - Gun - Rifle"
+  set: "Targa Plateau Artifacts # 1"
+  # TODO: Add card description
+
+holo_recording:
+  name: "Holo Recording"
+  deck: "Targa Plateau"
+  keywords: "Artifact - Targa - Tech"
+  set: "Targa Plateau Artifacts # 1"
+  # TODO: Add card description
+
+index_uplink:
+  name: "Index Uplink"
+  deck: "Targa Plateau"
+  keywords: "Artifact - Targa - Tech - Archive"
+  set: "Gates of Valhalla"
+  # TODO: Add card description
+
+isolation_field:
+  name: "Isolation Field"
+  deck: "Targa Plateau"
+  keywords: "Artifact - Targa - Tech"
+  set: "Targa Plateau Artifacts # 1"
+  # TODO: Add card description
+
+key_fragment:
+  name: "Key Fragment"
+  deck: "Targa Plateau"
+  keywords: "Artifact - Targa - Key"
+  set: "Gates of Valhalla"
+  # TODO: Add card description
+
+micro_fusion_disruptor:
+  name: "Micro Fusion Disruptor"
+  deck: "Targa Plateau"
+  keywords: "Artifact - Targa - Gun - Pistol - Dark Stone"
+  set: "Frozen Gates"
+  # TODO: Add card description
+
+mind_link:
+  name: "Mind Link"
+  deck: "Targa Plateau"
+  keywords: "Artifact - Targa - Tech"
+  set: "Targa Plateau Artifacts # 2"
+  # TODO: Add card description
+
+plasma_arc:
+  name: "Plasma Arc"
+  deck: "Targa Plateau"
+  keywords: "Artifact - Targa - Gun - Pistol - Tech"
+  sets:
+    - "City of the Ancients"
+    - "City of the Ancients - Revised Edition"
+    - "Revised Edition - Upgrade Kit (CotA & SoD)"
+  # TODO: Add card description
+
+plasma_lantern:
+  name: "Plasma Lantern"
+  deck: "Targa Plateau"
+  keywords: "Artifact - Targa - Light Source - Tech"
+  set: "Targa Plateau Artifacts # 2"
+  # TODO: Add card description
+
+plasma_sword:
+  name: "Plasma Sword"
+  deck: "Targa Plateau"
+  keywords: "Artifact - Targa - Hand Weapon - Blade"
+  set: "Targa Plateau Artifacts # 1"
+  # TODO: Add card description
+
+prometheus_staff:
+  name: "Prometheus Staff"
+  deck: "Targa Plateau"
+  keywords: "Artifact - Targa - Gun - Staff - Ancient"
+  set: "Gates of Valhalla"
+  # TODO: Add card description
+
+rift_gun:
+  name: "Rift Gun"
+  deck: "Targa Plateau"
+  keywords: "Artifact - Targa - Gun - Shotgun"
+  set: "Targa Plateau Artifacts # 2"
+  # TODO: Add card description
+
+shadow_bracelet:
+  name: "Shadow Bracelet"
+  deck: "Targa Plateau"
+  keywords: "Artifact - Targa - Tech"
+  set: "Targa Plateau Artifacts # 1"
+  # TODO: Add card description
+
+shadow_globe:
+  name: "Shadow Globe"
+  deck: "Targa Plateau"
+  keywords: "Artifact - Targa - Void  "
+  set: "Gates of Valhalla"
+  # TODO: Add card description
+
+star_beam_projector:
+  name: "Star Beam Projector"
+  deck: "Targa Plateau"
+  keywords: "Artifact - Targa - Gun - Rifle"
+  set: "Targa Plateau Artifacts # 2"
+  # TODO: Add card description
+
+targa_finger_laser:
+  name: "Targa Finger Laser"
+  deck: "Targa Plateau"
+  keywords: "Artifact - Targa - Tech"
+  set: "Targa Plateau Artifacts # 2"
+  # TODO: Add card description
+
+taze_malice:
+  name: "Taze Malice"
+  deck: "Targa Plateau"
+  keywords: "Artifact - Targa - Tech"
+  set: "Gates of Valhalla"
+  # TODO: Add card description
+
+teleportation_bracelet:
+  name: "Teleportation Bracelet"
+  deck: "Targa Plateau"
+  keywords: "Artifact - Targa - Tech"
+  sets:
+    - "City of the Ancients"
+    - "City of the Ancients - Revised Edition"
+  # TODO: Add card description
+
+time_core:
+  name: "Time Core"
+  deck: "Targa Plateau"
+  keywords: "Artifact - Targa - Tech - Time"
+  set: "Targa Plateau Artifacts # 2"
+  # TODO: Add card description
+
+time_crystal:
+  name: "Time Crystal"
+  deck: "Targa Plateau"
+  keywords: "Artifact - Targa - Time"
+  set: "Targa Plateau Artifacts # 2"
+  # TODO: Add card description
+
+trun_disintegrator:
+  name: "Trun Disintegrator"
+  deck: "Targa Plateau"
+  keywords: "Artifact - Targa - Gun - Shotgun"
+  sets:
+    - "City of the Ancients"
+    - "City of the Ancients - Revised Edition"
+  # TODO: Add card description
+
+trun_gladius:
+  name: "Trun Gladius"
+  deck: "Targa Plateau"
+  keywords: "Artifact - Targa - Hand Weapon - Blade"
+  set: "Targa Plateau Artifacts # 1"
+  # TODO: Add card description
+
+void_collectors:
+  name: "Void Collectors"
+  deck: "Targa Plateau"
+  keywords: "Artifact - Targa - Tech"
+  sets:
+    - "City of the Ancients - Revised Edition"
+    - "Revised Edition - Upgrade Kit (CotA & SoD)"
+  # TODO: Add card description
+
+void_crystals:
+  name: "Void Crystals"
+  deck: "Targa Plateau"
+  keywords: "Artifact - Targa - Void  "
+  sets:
+    - "City of the Ancients"
+    - "City of the Ancients - Revised Edition"
+  # TODO: Add card description
+
+warp_crystals:
+  name: "Warp Crystals"
+  deck: "Targa Plateau"
+  keywords: "Artifact - Targa - Void  "
+  set: "Targa Plateau Artifacts # 1"
+  # TODO: Add card description
+
+yeti_tooth:
+  name: "Yeti Tooth"
+  deck: "Targa Plateau"
+  keywords: "Artifact - Targa - Upgrade"
+  set: "Targa Plateau Artifacts # 2"
+  # TODO: Add card description
+
+# === BLASTED WASTES ARTIFACTS (36 items) ===
+
+acidic_parasite:
+  name: "Acidic Parasite"
+  deck: "Blasted Wastes"
+  keywords: "Artifact - Blasted Wastes - Creature"
+  set: "Blasted Wastes Artifacts # 1"
+  # TODO: Add card description
+
+arm_wraps:
+  name: "Arm Wraps"
+  deck: "Blasted Wastes"
+  keywords: "Artifact - Blasted Wastes - Clothing - Arms"
+  set: "Blasted Wastes Artifacts # 1"
+  # TODO: Add card description
+
+blood_paint:
+  name: "Blood Paint"
+  deck: "Blasted Wastes"
+  keywords: "Artifact - Blasted Wastes - Tribal - Blood"
+  set: "Wasteland Warmasters # 2"
+  # TODO: Add card description
+
+bone_blade:
+  name: "Bone Blade"
+  deck: "Blasted Wastes"
+  keywords: "Artifact - Blasted Wastes - Hand Weapon - Blade"
+  set: "Wasteland Warmasters # 2"
+  # TODO: Add card description
+
+brutal_rust_axe:
+  name: "Brutal Rust Axe"
+  deck: "Blasted Wastes"
+  keywords: "Artifact - Blasted Wastes - Hand Weapon - Rust"
+  set: "Wasteland Warmasters # 1"
+  # TODO: Add card description
+
+callibara_cooling_vest:
+  name: "Callibara Cooling Vest"
+  deck: "Blasted Wastes"
+  keywords: "Artifact - Blasted Wastes - Clothing - Torso"
+  set: "Blasted Wastes Artifacts # 1"
+  # TODO: Add card description
+
+cargo_manifest:
+  name: "Cargo Manifest"
+  deck: "Blasted Wastes"
+  keywords: "Artifact - Blasted Wastes - Book"
+  set: "Blasted Wastes Artifacts # 1"
+  # TODO: Add card description
+
+desert_pike:
+  name: "Desert Pike"
+  deck: "Blasted Wastes"
+  keywords: "Artifact - Blasted Wastes - Hand Weapon"
+  set: "Blasted Wastes Artifacts # 1"
+  # TODO: Add card description
+
+dune_rifle:
+  name: "Dune Rifle"
+  deck: "Blasted Wastes"
+  keywords: "Artifact - Blasted Wastes - Gun - Rifle"
+  set: "Blasted Wastes"
+  # TODO: Add card description
+
+fated_blade:
+  name: "Fated Blade"
+  deck: "Blasted Wastes"
+  keywords: "Artifact - Blasted Wastes - Hand Weapon - Blade - Legendary"
+  set: "Wasteland Warmasters # 3"
+  # TODO: Add card description
+
+insulated_gloves:
+  name: "Insulated Gloves"
+  deck: "Blasted Wastes"
+  keywords: "Artifact - Blasted Wastes - Clothing - Gloves"
+  set: "Blasted Wastes Artifacts # 1"
+  # TODO: Add card description
+
+jagged_blade:
+  name: "Jagged Blade"
+  deck: "Blasted Wastes"
+  keywords: "Artifact - Blasted Wastes - Hand Weapon - Blade"
+  set: "Blasted Wastes"
+  # TODO: Add card description
+
+junk_bombs:
+  name: "Junk Bombs"
+  deck: "Blasted Wastes"
+  keywords: "Artifact - Blasted Wastes - Explosive - Tokens"
+  set: "Blasted Wastes"
+  # TODO: Add card description
+
+junk_bot_beam_projector:
+  name: "Junk Bot: Beam Projector"
+  deck: "Blasted Wastes"
+  keywords: "Artifact - Blasted Wastes - Tech - Robot"
+  set: "Junk Bot Ally"
+  # TODO: Add card description
+
+junk_bot_motivator:
+  name: "Junk Bot: Motivator"
+  deck: "Blasted Wastes"
+  keywords: "Artifact - Blasted Wastes - Tech - Robot"
+  set: "Junk Bot Ally"
+  # TODO: Add card description
+
+junk_bot_power_core:
+  name: "Junk Bot: Power Core"
+  deck: "Blasted Wastes"
+  keywords: "Artifact - Blasted Wastes - Tech - Robot"
+  set: "Junk Bot Ally"
+  # TODO: Add card description
+
+junk_bot_r_17_corvox_head:
+  name: "Junk Bot: R-17 'Corvox' Head"
+  deck: "Blasted Wastes"
+  keywords: "Artifact - Blasted Wastes - Tech - Robot"
+  set: "Junk Bot Ally"
+  # TODO: Add card description
+
+junk_bot_rocket_boost:
+  name: "Junk Bot: Rocket Boost"
+  deck: "Blasted Wastes"
+  keywords: "Artifact - Blasted Wastes - Tech - Robot"
+  set: "Junk Bot Ally"
+  # TODO: Add card description
+
+junk_bot_rust_claw:
+  name: "Junk Bot: Rust Claw"
+  deck: "Blasted Wastes"
+  keywords: "Artifact - Blasted Wastes - Tech - Robot"
+  set: "Junk Bot Ally"
+  # TODO: Add card description
+
+k_tarr_necklace:
+  name: "K'Tarr Necklace"
+  deck: "Blasted Wastes"
+  keywords: "Artifact - Blasted Wastes - Tribal - Charm"
+  set: "Blasted Wastes Artifacts # 1"
+  # TODO: Add card description
+
+mk_iv_warden_s_head:
+  name: "Mk. IV Warden's Head"
+  deck: "Blasted Wastes"
+  keywords: "Artifact - Blasted Wastes - Tech - Robot"
+  set: "Blasted Wastes Artifacts # 1"
+  # TODO: Add card description
+
+rail_gun:
+  name: "Rail Gun"
+  deck: "Blasted Wastes"
+  keywords: "Artifact - Blasted Wastes - Gun - Rifle"
+  set: "Blasted Wastes Artifacts # 1"
+  # TODO: Add card description
+
+reclamator:
+  name: "Reclamator"
+  deck: "Blasted Wastes"
+  keywords: "Artifact - Blasted Wastes"
+  set: "Blasted Wastes"
+  # TODO: Add card description
+
+rusted_shackles:
+  name: "Rusted Shackles"
+  deck: "Blasted Wastes"
+  keywords: "Artifact - Blasted Wastes - Rust"
+  set: "Blasted Wastes Artifacts # 1"
+  # TODO: Add card description
+
+sand_boots:
+  name: "Sand Boots"
+  deck: "Blasted Wastes"
+  keywords: "Artifact - Blasted Wastes - Clothing - Boots"
+  set: "Blasted Wastes"
+  # TODO: Add card description
+
+scavenger_rust_shield:
+  name: "Scavenger Rust Shield"
+  deck: "Blasted Wastes"
+  keywords: "Artifact - Blasted Wastes - Rust - Shield"
+  set: "Blasted Wastes"
+  # TODO: Add card description
+
+scorpion_claw_blade:
+  name: "Scorpion Claw Blade"
+  deck: "Blasted Wastes"
+  keywords: "Artifact - Blasted Wastes - Hand Weapon - Blade"
+  sets:
+    - "Bone Scorpions"
+    - "Bone Scorpions Card Pack"
+    - "Scorpion Combo Pack"
+  # TODO: Add card description
+
+shi_hari_finder:
+  name: "Shi'hari Finder"
+  deck: "Blasted Wastes"
+  keywords: "Artifact - Blasted Wastes"
+  set: "Blasted Wastes"
+  # TODO: Add card description
+
+shock_rod:
+  name: "Shock Rod"
+  deck: "Blasted Wastes"
+  keywords: "Artifact - Blasted Wastes - Hand Weapon - Tech"
+  set: "Blasted Wastes Artifacts # 1"
+  # TODO: Add card description
+
+the_kraken_s_nectar:
+  name: "The Kraken's Nectar"
+  deck: "Blasted Wastes"
+  keywords: "Artifact - Blasted Wastes - Nectar - Tokens"
+  set: "Blasted Wastes"
+  # TODO: Add card description
+
+vento_glaive:
+  name: "Vento Glaive"
+  deck: "Blasted Wastes"
+  keywords: "Artifact - Blasted Wastes - Hand Weapon"
+  set: "Blasted Wastes Artifacts # 1"
+  # TODO: Add card description
+
+vento_shield_belt:
+  name: "Vento Shield Belt"
+  deck: "Blasted Wastes"
+  keywords: "Artifact - Blasted Wastes - Clothing - Belt - Tech"
+  set: "Promo - Vento Shield Belt"
+  # TODO: Add card description
+
+vento_warp_pistol:
+  name: "Vento Warp Pistol"
+  deck: "Blasted Wastes"
+  keywords: "Artifact - Blasted Wastes - Gun - Pistol - Tech"
+  set: "Wasteland Warmasters # 1"
+  # TODO: Add card description
+
+wasteland_goggles:
+  name: "Wasteland Goggles"
+  deck: "Blasted Wastes"
+  keywords: "Artifact - Blasted Wastes - Clothing - Eyes"
+  set: "Blasted Wastes"
+  # TODO: Add card description
+
+wasteland_survival_gear:
+  name: "Wasteland Survival Gear"
+  deck: "Blasted Wastes"
+  keywords: "Artifact - Blasted Wastes - Clothing - Coat - Face"
+  set: "Blasted Wastes"
+  # TODO: Add card description
+
+wasteland_wrap:
+  name: "Wasteland Wrap"
+  deck: "Blasted Wastes"
+  keywords: "Artifact - Blasted Wastes - Clothing - Shoulders"
+  set: "Blasted Wastes"
+  # TODO: Add card description
+
+# === BELLY OF THE BEAST ARTIFACTS (34 items) ===
+
+bile_sack:
+  name: "Bile Sack"
+  deck: "Belly of the Beast"
+  keywords: "Belly of the Beast - Artifact - Acid"
+  set: "Forbidden Fortress"
+  # TODO: Add card description
+
+burrowing_snarku:
+  name: "Burrowing Snarku"
+  deck: "Belly of the Beast"
+  keywords: "Belly of the Beast - Artifact - Creature"
+  set: "Belly of the Beast Artifacts # 1"
+  # TODO: Add card description
+
+burst_tube:
+  name: "Burst Tube"
+  deck: "Belly of the Beast"
+  keywords: "Belly of the Beast - Artifact - Gun - Shotgun"
+  set: "Belly of the Beast Artifacts # 1"
+  # TODO: Add card description
+
+chiton_shield:
+  name: "Chiton Shield"
+  deck: "Belly of the Beast"
+  keywords: "Belly of the Beast - Artifact - Shield"
+  set: "Forbidden Fortress"
+  # TODO: Add card description
+
+cilium_flail:
+  name: "Cilium Flail"
+  deck: "Belly of the Beast"
+  keywords: "Belly of the Beast - Artifact - Hand Weapon"
+  set: "Forbidden Fortress"
+  # TODO: Add card description
+
+corroded_armor:
+  name: "Corroded Armor"
+  deck: "Belly of the Beast"
+  keywords: "Belly of the Beast - Artifact - Clothing - Torso"
+  set: "Forbidden Fortress"
+  # TODO: Add card description
+
+corroded_pistol:
+  name: "Corroded Pistol"
+  deck: "Belly of the Beast"
+  keywords: "Belly of the Beast - Artifact - Gun - Pistol - Light  "
+  set: "Forbidden Fortress"
+  # TODO: Add card description
+
+corroded_sword:
+  name: "Corroded Sword"
+  deck: "Belly of the Beast"
+  keywords: "Belly of the Beast - Artifact - Hand Weapon - Blade"
+  set: "Forbidden Fortress"
+  # TODO: Add card description
+
+flesh_armor:
+  name: "Flesh Armor"
+  deck: "Belly of the Beast"
+  keywords: "Belly of the Beast - Artifact - Clothing - Torso"
+  set: "Temple of Shadows"
+  # TODO: Add card description
+
+gonyoku_banner:
+  name: "Gonyoku Banner"
+  deck: "Belly of the Beast"
+  keywords: "Belly of the Beast - Artifact - Clothing - Banner"
+  set: "Temple of Shadows"
+  # TODO: Add card description
+
+gonyoku_clan_armor:
+  name: "Gonyoku Clan Armor"
+  deck: "Belly of the Beast"
+  keywords: "Belly of the Beast - Artifact - Clothing - Torso"
+  set: "Belly of the Beast Artifacts # 1"
+  # TODO: Add card description
+
+gonyoku_helmet:
+  name: "Gonyoku Helmet"
+  deck: "Belly of the Beast"
+  keywords: "Belly of the Beast - Artifact - Clothing - Hat "
+  set: "Forbidden Fortress"
+  # TODO: Add card description
+
+gonyoku_katana:
+  name: "Gonyoku Katana"
+  deck: "Belly of the Beast"
+  keywords: "Belly of the Beast - Artifact - Hand Weapon - Blade"
+  set: "Belly of the Beast Artifacts # 1"
+  # TODO: Add card description
+
+gonyoku_mask:
+  name: "Gonyoku Mask"
+  deck: "Belly of the Beast"
+  keywords: "Belly of the Beast - Artifact - Clothing - Face - Mask"
+  set: "Temple of Shadows"
+  # TODO: Add card description
+
+gonyoku_sash:
+  name: "Gonyoku Sash"
+  deck: "Belly of the Beast"
+  keywords: "Belly of the Beast - Artifact - Clothing - Belt"
+  set: "Belly of the Beast Artifacts # 1"
+  # TODO: Add card description
+
+gonyoku_sigil:
+  name: "Gonyoku Sigil"
+  deck: "Belly of the Beast"
+  keywords: "Belly of the Beast - Upgrade"
+  set: "Forbidden Fortress"
+  # TODO: Add card description
+
+luminous_node:
+  name: "Luminous Node"
+  deck: "Belly of the Beast"
+  keywords: "Belly of the Beast - Artifact - Light Source"
+  set: "Forbidden Fortress"
+  # TODO: Add card description
+
+marrow_blade:
+  name: "Marrow Blade"
+  deck: "Belly of the Beast"
+  keywords: "Belly of the Beast - Artifact - Hand Weapon - Blade"
+  set: "Forbidden Fortress"
+  # TODO: Add card description
+
+marrow_dagger:
+  name: "Marrow Dagger"
+  deck: "Belly of the Beast"
+  keywords: "Belly of the Beast - Artifact - Hand Weapon - Blade"
+  set: "Belly of the Beast Artifacts # 1"
+  # TODO: Add card description
+
+marrow_long_sword:
+  name: "Marrow Long Sword"
+  deck: "Belly of the Beast"
+  keywords: "Belly of the Beast - Artifact - Hand Weapon - Blade"
+  set: "Temple of Shadows"
+  # TODO: Add card description
+
+marrow_plate:
+  name: "Marrow Plate"
+  deck: "Belly of the Beast"
+  keywords: "Belly of the Beast - Artifact - Clothing - Torso"
+  set: "Belly of the Beast Artifacts # 1"
+  # TODO: Add card description
+
+mind_grub:
+  name: "Mind Grub"
+  deck: "Belly of the Beast"
+  keywords: "Belly of the Beast - Artifact - Parasite - Creature"
+  set: "Forbidden Fortress"
+  # TODO: Add card description
+
+mucus_whip:
+  name: "Mucus Whip"
+  deck: "Belly of the Beast"
+  keywords: "Belly of the Beast - Artifact - Hand Weapon"
+  set: "Belly of the Beast Artifacts # 1"
+  # TODO: Add card description
+
+neuro_sheath:
+  name: "Neuro Sheath"
+  deck: "Belly of the Beast"
+  keywords: "Belly of the Beast - Artifact - Upgrade"
+  set: "Temple of Shadows"
+  # TODO: Add card description
+
+plasma_tick:
+  name: "Plasma Tick"
+  deck: "Belly of the Beast"
+  keywords: "Belly of the Beast - Artifact - Parasite - Creature"
+  set: "Belly of the Beast Artifacts # 1"
+  # TODO: Add card description
+
+ranko_virus:
+  name: "Ranko Virus"
+  deck: "Belly of the Beast"
+  keywords: "Belly of the Beast - Artifact - Parasite - Creature"
+  set: "Temple of Shadows"
+  # TODO: Add card description
+
+rupture_gland:
+  name: "Rupture Gland"
+  deck: "Belly of the Beast"
+  keywords: "Belly of the Beast - Artifact - Explosive"
+  set: "Belly of the Beast Artifacts # 1"
+  # TODO: Add card description
+
+sedimentary_stones:
+  name: "Sedimentary Stones"
+  deck: "Belly of the Beast"
+  keywords: "Belly of the Beast - Artifact - Dark Stone"
+  set: "Belly of the Beast Artifacts # 1"
+  # TODO: Add card description
+
+sensory_receptor:
+  name: "Sensory Receptor"
+  deck: "Belly of the Beast"
+  keywords: "Belly of the Beast - Artifact - Organ"
+  set: "Forbidden Fortress"
+  # TODO: Add card description
+
+spine_glove:
+  name: "Spine Glove"
+  deck: "Belly of the Beast"
+  keywords: "Belly of the Beast - Artifact - Gun - Pistol - Light  "
+  set: "Temple of Shadows"
+  # TODO: Add card description
+
+squim_feeler:
+  name: "Squim Feeler"
+  deck: "Belly of the Beast"
+  keywords: "Belly of the Beast - Artifact"
+  set: "Belly of the Beast Artifacts # 1"
+  # TODO: Add card description
+
+stem_jelly:
+  name: "Stem Jelly"
+  deck: "Belly of the Beast"
+  keywords: "Belly of the Beast - Artifact"
+  set: "Forbidden Fortress"
+  # TODO: Add card description
+
+sticky_scroll:
+  name: "Sticky Scroll"
+  deck: "Belly of the Beast"
+  keywords: "Belly of the Beast - Artifact - Magik - Scroll"
+  set: "Temple of Shadows"
+  # TODO: Add card description
+
+trederran_raider_s_mask:
+  name: "Trederran Raider's Mask"
+  deck: "Belly of the Beast"
+  keywords: "Belly of the Beast - Artifact - Clothing - Face"
+  set: "Promo - Trederran Raider's Mask"
+  # TODO: Add card description
+
+# === CANYON ARTIFACTS (31 items) ===
+
+12th_cavalry_bandana:
+  name: "12th Cavalry Bandana"
+  deck: "Canyon"
+  keywords: "Artifact - Canyon - Clothing - Face - 12th"
+  set: "Blasted Wastes"
+  # TODO: Add card description
+
+12th_cavalry_boots:
+  name: "12th Cavalry Boots"
+  deck: "Canyon"
+  keywords: "Artifact - Canyon - Clothing - Boots - 12th"
+  set: "Blasted Wastes"
+  # TODO: Add card description
+
+12th_cavalry_bugle:
+  name: "12th Cavalry Bugle"
+  deck: "Canyon"
+  keywords: "Artifact - Canyon - Music - 12th"
+  set: "Canyon Artifacts # 1"
+  # TODO: Add card description
+
+12th_cavalry_captain_s_sabre:
+  name: "12th Cavalry Captain's Sabre"
+  deck: "Canyon"
+  keywords: "Artifact - Canyon - Hand Weapon - Blade - 12th"
+  set: "Canyon Artifacts # 1"
+  # TODO: Add card description
+
+12th_cavalry_carbine:
+  name: "12th Cavalry Carbine"
+  deck: "Canyon"
+  keywords: "Artifact - Canyon - Gun - Rifle - 12th - Light  "
+  set: "Blasted Wastes"
+  # TODO: Add card description
+
+12th_cavalry_hat:
+  name: "12th Cavalry Hat"
+  deck: "Canyon"
+  keywords: "Artifact - Canyon - Clothing - Hat - 12th"
+  set: "Canyon Artifacts # 1"
+  # TODO: Add card description
+
+12th_cavalry_jacket:
+  name: "12th Cavalry Jacket"
+  deck: "Canyon"
+  keywords: "Artifact - Canyon - Clothing - Coat - 12th"
+  set: "Blasted Wastes"
+  # TODO: Add card description
+
+12th_cavalry_pistol:
+  name: "12th Cavalry Pistol"
+  deck: "Canyon"
+  keywords: "Artifact - Canyon - Gun - Pistol - 12th - Light  "
+  set: "Canyon Artifacts # 1"
+  # TODO: Add card description
+
+aztec_eagle_helmet:
+  name: "Aztec Eagle Helmet"
+  deck: "Canyon"
+  keywords: "Artifact - Canyon - Clothing - Hat - Tribal"
+  set: "Promo - Aztec Eagle Helmet"
+  # TODO: Add card description
+
+bandit_s_duster:
+  name: "Bandit's Duster"
+  deck: "Canyon"
+  keywords: "Artifact - Canyon - Clothing - Coat"
+  set: "Dead or Alive"
+  # TODO: Add card description
+
+black_fang_hatchet:
+  name: "Black Fang Hatchet"
+  deck: "Canyon"
+  keywords: "Artifact - Canyon - Hand Weapon - Tribal"
+  sets:
+    - "Promo - Black Fang Hatchet"
+    - "Revised Edition - Upgrade Kit (CotA & SoD)"
+    - "Swamps of Death"
+    - "Swamps of Death - Revised Edition"
+  # TODO: Add card description
+
+captain_bohanna_s_pistol:
+  name: "Captain Bohanna's Pistol"
+  deck: "Canyon"
+  keywords: "Artifact - Canyon - Gun - Pistol - 12th"
+  set: "Blasted Wastes"
+  # TODO: Add card description
+
+dark_stone_arrowheads:
+  name: "Dark Stone Arrowheads"
+  deck: "Canyon"
+  keywords: "Artifact - Canyon - Dark Stone - Ammo"
+  set: "Canyon Artifacts # 1"
+  # TODO: Add card description
+
+deadman_s_canteen:
+  name: "Deadman's Canteen"
+  deck: "Canyon"
+  keywords: "Artifact - Canyon - Container"
+  set: "Blasted Wastes"
+  # TODO: Add card description
+
+ghost_paint:
+  name: "Ghost Paint"
+  deck: "Canyon"
+  keywords: "Artifact - Canyon - Tribal"
+  set: "Blasted Wastes"
+  # TODO: Add card description
+
+ghost_warrior_bow:
+  name: "Ghost Warrior Bow"
+  deck: "Canyon"
+  keywords: "Artifact - Canyon - Bow - Tribal"
+  set: "Canyon Artifacts # 1"
+  # TODO: Add card description
+
+ghost_warrior_hatchet:
+  name: "Ghost Warrior Hatchet"
+  deck: "Canyon"
+  keywords: "Artifact - Canyon - Hand Weapon - Tribal"
+  set: "Canyon Artifacts # 1"
+  # TODO: Add card description
+
+gulch_rifle:
+  name: "Gulch Rifle"
+  deck: "Canyon"
+  keywords: "Artifact - Canyon - Gun - Rifle"
+  set: "Dead or Alive"
+  # TODO: Add card description
+
+highwayman_s_holster:
+  name: "Highwayman's Holster"
+  deck: "Canyon"
+  keywords: "Artifact - Canyon - Clothing - Belt"
+  set: "Dead or Alive"
+  # TODO: Add card description
+
+highwayman_s_shotgun:
+  name: "Highwayman's Shotgun"
+  deck: "Canyon"
+  keywords: "Artifact - Canyon - Gun - Shotgun"
+  set: "Dead or Alive"
+  # TODO: Add card description
+
+indian_war_club:
+  name: "Indian War Club"
+  deck: "Canyon"
+  keywords: "Artifact - Canyon - Hand Weapon - Tribal"
+  set: "Blasted Wastes"
+  # TODO: Add card description
+
+letter_home:
+  name: "Letter Home"
+  deck: "Canyon"
+  keywords: "Artifact - Canyon - Journal"
+  set: "Canyon Artifacts # 1"
+  # TODO: Add card description
+
+outlaw_treasure_map:
+  name: "Outlaw Treasure Map"
+  deck: "Canyon"
+  keywords: "Artifact - Canyon - Map"
+  set: "Dead or Alive"
+  # TODO: Add card description
+
+shaman_s_headdress:
+  name: "Shaman's Headdress"
+  deck: "Canyon"
+  keywords: "Artifact - Canyon - Clothing - Hat - Tribal"
+  set: "Canyon Artifacts # 1"
+  # TODO: Add card description
+
+soldier_s_harmonica:
+  name: "Soldier's Harmonica"
+  deck: "Canyon"
+  keywords: "Artifact - Canyon - Music - Military"
+  set: "Canyon Artifacts # 1"
+  # TODO: Add card description
+
+tribal_ghost_dance:
+  name: "Tribal Ghost Dance"
+  deck: "Canyon"
+  keywords: "Artifact - Canyon - Tribal - Dance"
+  set: "Canyon Artifacts # 1"
+  # TODO: Add card description
+
+tribal_rain_dance:
+  name: "Tribal Rain Dance"
+  deck: "Canyon"
+  keywords: "Artifact - Canyon - Tribal - Dance"
+  set: "Canyon Artifacts # 1"
+  # TODO: Add card description
+
+tribal_spirit_dance:
+  name: "Tribal Spirit Dance"
+  deck: "Canyon"
+  keywords: "Artifact - Canyon - Tribal - Dance"
+  set: "Blasted Wastes"
+  # TODO: Add card description
+
+tribal_war_dance:
+  name: "Tribal War Dance"
+  deck: "Canyon"
+  keywords: "Artifact - Canyon - Tribal - Dance"
+  set: "Blasted Wastes"
+  # TODO: Add card description
+
+tribal_wind_dance:
+  name: "Tribal Wind Dance"
+  deck: "Canyon"
+  keywords: "Artifact - Canyon - Tribal - Dance"
+  set: "Blasted Wastes"
+  # TODO: Add card description
+
+wagon_train_chest:
+  name: "Wagon Train Chest"
+  deck: "Canyon"
+  keywords: "Artifact - Canyon - Container"
+  sets:
+    - "Blasted Wastes"
+    - "Promo - Wagon Train Chest"
+  # TODO: Add card description
+
+# === FOREST OF THE DEAD ARTIFACTS (31 items) ===
+
+anubis_helmet:
+  name: "Anubis Helmet"
+  deck: "Forest of the Dead"
+  keywords: "Forest - Artifact - Clothing - Hat - Face - Mask"
+  set: "Forest of the Dead Artifacts # 1"
+  # TODO: Add card description
+
+bone_sword:
+  name: "Bone Sword"
+  deck: "Forest of the Dead"
+  keywords: "Forest - Artifact - Blade - Hand Weapon"
+  set: "Forest of the Dead Artifacts # 1"
+  # TODO: Add card description
+
+book_of_dark_thoughts:
+  name: "Book of Dark Thoughts"
+  deck: "Forest of the Dead"
+  keywords: "Forest - Artifact - Book - Magik"
+  set: "Forest of the Dead"
+  # TODO: Add card description
+
+broken_ankh:
+  name: "Broken Ankh"
+  deck: "Forest of the Dead"
+  keywords: "Forest - Artifact - Magik"
+  set: "Forest of the Dead"
+  # TODO: Add card description
+
+broken_blade:
+  name: "Broken Blade"
+  deck: "Forest of the Dead"
+  keywords: "Forest - Artifact - Hand Weapon - Blade"
+  set: "Forest of the Dead"
+  # TODO: Add card description
+
+coin_of_the_boatman:
+  name: "Coin of the Boatman"
+  deck: "Forest of the Dead"
+  keywords: "Forest - Artifact - Death - Cursed"
+  set: "Forest of the Dead Artifacts # 1"
+  # TODO: Add card description
+
+cracked_pocket_watch:
+  name: "Cracked Pocket Watch"
+  deck: "Forest of the Dead"
+  keywords: "Forest - Artifact - Time"
+  set: "Forest of the Dead"
+  # TODO: Add card description
+
+death_s_lantern:
+  name: "Death's Lantern"
+  deck: "Forest of the Dead"
+  keywords: "Forest - Artifact - Light Source - Death"
+  set: "Forest of the Dead Artifacts # 1"
+  # TODO: Add card description
+
+dentia_box:
+  name: "Dentia Box"
+  deck: "Forest of the Dead"
+  keywords: "Forest - Artifact - Container - Tainted"
+  set: "Forest of the Dead"
+  # TODO: Add card description
+
+enchanted_pistol:
+  name: "Enchanted Pistol"
+  deck: "Forest of the Dead"
+  keywords: "Forest - Artifact - Gun - Pistol"
+  set: "Forest of the Dead Artifacts # 1"
+  # TODO: Add card description
+
+enchanted_skull:
+  name: "Enchanted Skull"
+  deck: "Forest of the Dead"
+  keywords: "Forest - Artifact - Magik - Skull"
+  set: "Forest of the Dead"
+  # TODO: Add card description
+
+feeding_sword:
+  name: "Feeding Sword"
+  deck: "Forest of the Dead"
+  keywords: "Forest - Artifact - Blade - Hand Weapon"
+  set: "Forest of the Dead Artifacts # 1"
+  # TODO: Add card description
+
+grave_shovel:
+  name: "Grave Shovel"
+  deck: "Forest of the Dead"
+  keywords: "Forest - Artifact - Tool"
+  set: "Forest of the Dead Artifacts # 1"
+  # TODO: Add card description
+
+haunted_lantern:
+  name: "Haunted Lantern"
+  deck: "Forest of the Dead"
+  keywords: "Forest - Artifact - Light Source - Ghost "
+  set: "Forest of the Dead"
+  # TODO: Add card description
+
+khopesh_blade:
+  name: "Khopesh Blade"
+  deck: "Forest of the Dead"
+  keywords: "Forest - Artifact - Blade - Hand Weapon"
+  set: "Forest of the Dead Artifacts # 1"
+  # TODO: Add card description
+
+lonely_spirit:
+  name: "Lonely Spirit"
+  deck: "Forest of the Dead"
+  keywords: "Forest - Artifact - Parasite - Ghost "
+  set: "Forest of the Dead"
+  # TODO: Add card description
+
+nemean_long_coat:
+  name: "Nemean Long Coat"
+  deck: "Forest of the Dead"
+  keywords: "Forest - Artifact - Clothing - Shoulders - Hat "
+  set: "Forest of the Dead Artifacts # 1"
+  # TODO: Add card description
+
+nure_onna_satchel:
+  name: "Nure-Onna Satchel"
+  deck: "Forest of the Dead"
+  keywords: "Forest - Artifact - Container"
+  set: "Forest of the Dead"
+  # TODO: Add card description
+
+rusty_axe:
+  name: "Rusty Axe"
+  deck: "Forest of the Dead"
+  keywords: "Forest - Artifact - Hand Weapon - Rust"
+  set: "Forest of the Dead"
+  # TODO: Add card description
+
+rusty_six_shooter:
+  name: "Rusty Six-Shooter"
+  deck: "Forest of the Dead"
+  keywords: "Forest - Artifact - Gun - Pistol - Rust"
+  set: "Forest of the Dead"
+  # TODO: Add card description
+
+serpent_bow:
+  name: "Serpent Bow"
+  deck: "Forest of the Dead"
+  keywords: "Forest - Artifact - Bow - Tribal"
+  set: "Forest of the Dead"
+  # TODO: Add card description
+
+spectral_sword:
+  name: "Spectral Sword"
+  deck: "Forest of the Dead"
+  keywords: "Forest - Artifact - Hand Weapon - Blade"
+  set: "Forest of the Dead"
+  # TODO: Add card description
+
+spirit_scroll:
+  name: "Spirit Scroll"
+  deck: "Forest of the Dead"
+  keywords: "Forest - Artifact - Magik - Scroll"
+  set: "Forest of the Dead"
+  # TODO: Add card description
+
+stone_mask:
+  name: "Stone Mask"
+  deck: "Forest of the Dead"
+  keywords: "Forest - Artifact - Clothing - Face - Mask"
+  set: "Forest of the Dead"
+  # TODO: Add card description
+
+the_book_of_names:
+  name: "The Book of Names"
+  deck: "Forest of the Dead"
+  keywords: "Forest - Artifact - Book - Death"
+  set: "Forest of the Dead Artifacts # 1"
+  # TODO: Add card description
+
+the_devil_s_blade:
+  name: "The Devil's Blade"
+  deck: "Forest of the Dead"
+  keywords: "Forest - Artifact - Blade - Hand Weapon"
+  set: "Forest of the Dead Artifacts # 1"
+  # TODO: Add card description
+
+the_mask_of_tu_lalo:
+  name: "The Mask of Tu'lalo"
+  deck: "Forest of the Dead"
+  keywords: "Forest - Artifact - Clothing - Face - Mask"
+  set: "Forest of the Dead Artifacts # 1"
+  # TODO: Add card description
+
+twisted_shackles:
+  name: "Twisted Shackles"
+  deck: "Forest of the Dead"
+  keywords: "Forest - Artifact"
+  set: "Forest of the Dead Artifacts # 1"
+  # TODO: Add card description
+
+vampire_urn:
+  name: "Vampire Urn"
+  deck: "Forest of the Dead"
+  keywords: "Forest - Artifact - Urn"
+  set: "Forest of the Dead"
+  # TODO: Add card description
+
+viking_battle_axe:
+  name: "Viking Battle Axe"
+  deck: "Forest of the Dead"
+  keywords: "Forest - Artifact - Hand weapon - Norse"
+  set: "Promo - Viking Battle Axe"
+  # TODO: Add card description
+
+wraith_hood:
+  name: "Wraith Hood"
+  deck: "Forest of the Dead"
+  keywords: "Forest - Artifact - Clothing - Hat "
+  set: "Forest of the Dead"
+  # TODO: Add card description
+
+# === DERELICT SHIP ARTIFACTS (30 items) ===
+
+bloodhound_scout_probe:
+  name: "Bloodhound Scout Probe"
+  deck: "Derelict Ship"
+  keywords: "Artifact - Ship - Tech - Robot"
+  set: "Flesh Stalker and Flesh Drones"
+  # TODO: Add card description
+
+boarding_rifle:
+  name: "Boarding Rifle"
+  deck: "Derelict Ship"
+  keywords: "Artifact - Ship - Gun - Rifle"
+  set: "Derelict Ship Artifacts # 1"
+  # TODO: Add card description
+
+breaching_gun:
+  name: "Breaching Gun"
+  deck: "Derelict Ship"
+  keywords: "Artifact - Ship - Gun - Shotgun"
+  set: "Derelict Ship"
+  # TODO: Add card description
+
+chief_tyree_s_pistol:
+  name: "Chief Tyree's Pistol"
+  deck: "Derelict Ship"
+  keywords: "Artifact - Ship - Gun - Pistol - Tech"
+  set: "The Cold of Space"
+  # TODO: Add card description
+
+control_pad:
+  name: "Control Pad"
+  deck: "Derelict Ship"
+  keywords: "Artifact - Ship - Tech"
+  set: "Derelict Ship Artifacts # 1"
+  # TODO: Add card description
+
+drone_control_box:
+  name: "Drone Control Box"
+  deck: "Derelict Ship"
+  keywords: "Artifact - Ship - Tech - Control"
+  set: "Flesh Stalker and Flesh Drones"
+  # TODO: Add card description
+
+electro_spanner:
+  name: "Electro Spanner"
+  deck: "Derelict Ship"
+  keywords: "Artifact - Ship - Tech - Tool"
+  set: "The Cold of Space"
+  # TODO: Add card description
+
+energy_blaster:
+  name: "Energy Blaster"
+  deck: "Derelict Ship"
+  keywords: "Artifact - Ship - Tech - Gun"
+  set: "Derelict Ship"
+  # TODO: Add card description
+
+enviro_shield:
+  name: "Enviro Shield"
+  deck: "Derelict Ship"
+  keywords: "Artifact - Ship - Tech"
+  set: "Derelict Ship Artifacts # 1"
+  # TODO: Add card description
+
+gilli_saw:
+  name: "Gilli Saw"
+  deck: "Derelict Ship"
+  keywords: "Artifact - Ship - Medical - Hand Weapon"
+  set: "Flesh Stalker and Flesh Drones"
+  # TODO: Add card description
+
+gravity_boots:
+  name: "Gravity Boots"
+  deck: "Derelict Ship"
+  keywords: "Artifact - Ship - Clothing - Boots"
+  set: "Derelict Ship"
+  # TODO: Add card description
+
+l_23_respirator:
+  name: "L-23 Respirator"
+  deck: "Derelict Ship"
+  keywords: "Artifact - Ship - Tech - Mask"
+  set: "The Cold of Space"
+  # TODO: Add card description
+
+medical_scanner:
+  name: "Medical Scanner"
+  deck: "Derelict Ship"
+  keywords: "Artifact - Ship - Tech - Medical"
+  set: "Derelict Ship Artifacts # 1"
+  # TODO: Add card description
+
+mission_log:
+  name: "Mission Log"
+  deck: "Derelict Ship"
+  keywords: "Artifact - Ship - Journal"
+  set: "Derelict Ship"
+  # TODO: Add card description
+
+motion_scanner:
+  name: "Motion Scanner"
+  deck: "Derelict Ship"
+  keywords: "Artifact - Ship - Tech - Void  "
+  set: "The Cold of Space"
+  # TODO: Add card description
+
+nano_repair:
+  name: "Nano-Repair"
+  deck: "Derelict Ship"
+  keywords: "Artifact - Ship - Medical - Tech"
+  set: "Derelict Ship"
+  # TODO: Add card description
+
+nutri_pack:
+  name: "Nutri-Pack"
+  deck: "Derelict Ship"
+  keywords: "Artifact - Ship - Food"
+  set: "Derelict Ship Artifacts # 1"
+  # TODO: Add card description
+
+plasma_torch:
+  name: "Plasma Torch"
+  deck: "Derelict Ship"
+  keywords: "Artifact - Ship - Hand Weapon - Tech - Fire"
+  set: "Derelict Ship Artifacts # 1"
+  # TODO: Add card description
+
+science_log:
+  name: "Science Log"
+  deck: "Derelict Ship"
+  keywords: "Artifact - Ship - Journal - Science"
+  set: "Derelict Ship Artifacts # 1"
+  # TODO: Add card description
+
+security_key_card:
+  name: "Security Key Card"
+  deck: "Derelict Ship"
+  keywords: "Artifact - Ship - Tech - Key"
+  set: "Derelict Ship Artifacts # 1"
+  # TODO: Add card description
+
+sedative_injection:
+  name: "Sedative Injection"
+  deck: "Derelict Ship"
+  keywords: "Artifact - Ship - Medical - Injection"
+  set: "Derelict Ship"
+  # TODO: Add card description
+
+space_parasite:
+  name: "Space Parasite"
+  deck: "Derelict Ship"
+  keywords: "Artifact - Ship - Creature"
+  set: "Derelict Ship Artifacts # 1"
+  # TODO: Add card description
+
+stasis_bomb:
+  name: "Stasis Bomb"
+  deck: "Derelict Ship"
+  keywords: "Artifact - Ship - Tech - Explosive"
+  set: "Derelict Ship"
+  # TODO: Add card description
+
+thermal_gloves:
+  name: "Thermal Gloves"
+  deck: "Derelict Ship"
+  keywords: "Artifact - Ship - Clothing - Gloves"
+  set: "Derelict Ship"
+  # TODO: Add card description
+
+trans_dimensional_warp_jump:
+  name: "Trans-Dimensional Warp Jump"
+  deck: "Derelict Ship"
+  keywords: "Artifact - Ship - Tech - Void  "
+  set: "Flesh Stalker and Flesh Drones"
+  # TODO: Add card description
+
+vac_suit:
+  name: "Vac-Suit"
+  deck: "Derelict Ship"
+  keywords: "Artifact - Ship - Clothing - Torso - Pants - Hat "
+  set: "Derelict Ship"
+  # TODO: Add card description
+
+void_grenade:
+  name: "Void Grenade"
+  deck: "Derelict Ship"
+  keywords: "Artifact - Ship - Explosive - Void  "
+  sets:
+    - "Derelict Ship"
+    - "Promo - Void Grenade"
+  # TODO: Add card description
+
+warp_generator:
+  name: "Warp Generator"
+  deck: "Derelict Ship"
+  keywords: "Artifact - Ship - Tech - Void  "
+  set: "Derelict Ship Artifacts # 1"
+  # TODO: Add card description
+
+warp_pistol:
+  name: "Warp Pistol"
+  deck: "Derelict Ship"
+  keywords: "Artifact - Ship - Gun - Pistol - Tech"
+  set: "Derelict Ship Artifacts # 1"
+  # TODO: Add card description
+
+work_light:
+  name: "Work Light"
+  deck: "Derelict Ship"
+  keywords: "Artifact - Ship - Light  "
+  set: "Derelict Ship Artifacts # 1"
+  # TODO: Add card description
+
+# === NORSE LANDS ARTIFACTS (36 items) ===
+
+amulet_of_mjolnir:
+  name: "Amulet of Mjolnir"
+  deck: "Norse Lands"
+  keywords: "Norse - Artifact - Relic - Myth"
+  set: "Frozen Gates"
+  # TODO: Add card description
+
+ancient_norse_sword:
+  name: "Ancient Norse Sword"
+  deck: "Norse Lands"
+  keywords: "Norse - Artifact - Hand Weapon - Blade - Ancient"
+  set: "Gates of Valhalla"
+  # TODO: Add card description
+
+axe_of_beomar:
+  name: "Axe of Beomar"
+  deck: "Norse Lands"
+  keywords: "Norse - Artifact - Hand Weapon"
+  set: "Gates of Valhalla"
+  # TODO: Add card description
+
+axe_of_lorgar:
+  name: "Axe of Lorgar"
+  deck: "Norse Lands"
+  keywords: "Norse - Artifact - Hand Weapon"
+  set: "Promo - Axe of Lorgar"
+  # TODO: Add card description
+
+baldur_s_ring:
+  name: "Baldur's Ring"
+  deck: "Norse Lands"
+  keywords: "Norse - Artifact - Ring - Myth"
+  set: "Norse Lands Artifacts # 1"
+  # TODO: Add card description
+
+beomar_s_ring:
+  name: "Beomar's Ring"
+  deck: "Norse Lands"
+  keywords: "Norse - Artifact - Ring"
+  set: "Frozen Gates"
+  # TODO: Add card description
+
+blade_of_beowulf:
+  name: "Blade of Beowulf"
+  deck: "Norse Lands"
+  keywords: "Norse - Artifact - Hand Weapon - Blade - Magik - Legendary"
+  set: "Norse Lands Artifacts # 1"
+  # TODO: Add card description
+
+bow_of_grimni:
+  name: "Bow of Grimni"
+  deck: "Norse Lands"
+  keywords: "Norse - Artifact - Runic - Bow"
+  set: "Gates of Valhalla"
+  # TODO: Add card description
+
+cape_of_exploration:
+  name: "Cape of Exploration"
+  deck: "Norse Lands"
+  keywords: "Norse - Artifact - Clothing - Shoulders"
+  set: "Norse Lands Artifacts # 1"
+  # TODO: Add card description
+
+cape_of_freya:
+  name: "Cape of Freya"
+  deck: "Norse Lands"
+  keywords: "Norse - Artifact - Clothing - Shoulders"
+  set: "Gates of Valhalla"
+  # TODO: Add card description
+
+dragon_helm:
+  name: "Dragon Helm"
+  deck: "Norse Lands"
+  keywords: "Norse - Artifact - Clothing - Hat"
+  set: "Norse Lands Artifacts # 1"
+  # TODO: Add card description
+
+dragon_sword:
+  name: "Dragon Sword"
+  deck: "Norse Lands"
+  keywords: "Norse - Artifact  - Hand Weapon - Blade"
+  set: "Flames of Ragnarok"
+  # TODO: Add card description
+
+fenris_axe:
+  name: "Fenris Axe"
+  deck: "Norse Lands"
+  keywords: "Norse - Artifact - Hand Weapon"
+  set: "Norse Lands Artifacts # 1"
+  # TODO: Add card description
+
+grendel_cloak:
+  name: "Grendel Cloak"
+  deck: "Norse Lands"
+  keywords: "Norse - Artifact - Clothing - Shoulders - Magik"
+  set: "Norse Lands Artifacts # 1"
+  # TODO: Add card description
+
+hell_bear_claw:
+  name: "Hell Bear Claw"
+  deck: "Norse Lands"
+  keywords: "Norse - Artifact - Upgrade"
+  set: "Norse Lands Artifacts # 1"
+  # TODO: Add card description
+
+helm_of_muspelheim:
+  name: "Helm of Muspelheim"
+  deck: "Norse Lands"
+  keywords: "Norse - Artifact - Clothing - Hat - Cynder"
+  set: "Gates of Valhalla"
+  # TODO: Add card description
+
+horn_of_heimdall:
+  name: "Horn of Heimdall"
+  deck: "Norse Lands"
+  keywords: "Norse - Artifact - Horn"
+  set: "Gates of Valhalla"
+  # TODO: Add card description
+
+icy_arrows:
+  name: "Icy Arrows"
+  deck: "Norse Lands"
+  keywords: "Norse - Artifact - Ammo - Ice - Magik"
+  set: "Flames of Ragnarok"
+  # TODO: Add card description
+
+mark_of_the_world_s_end:
+  name: "Mark of the World's End"
+  deck: "Norse Lands"
+  keywords: "Norse - Artifact  - Upgrade"
+  set: "Flames of Ragnarok"
+  # TODO: Add card description
+
+nidhogg_ring:
+  name: "Nidhogg Ring"
+  deck: "Norse Lands"
+  keywords: "Norse - Artifact - Ring"
+  set: "Gates of Valhalla"
+  # TODO: Add card description
+
+oath_shield:
+  name: "Oath Shield"
+  deck: "Norse Lands"
+  keywords: "Norse - Artifact - Shield"
+  set: "Norse Lands Artifacts # 1"
+  # TODO: Add card description
+
+odin_stone:
+  name: "Odin Stone"
+  deck: "Norse Lands"
+  keywords: "Norse - Artifact - Runic - Charm"
+  set: "Gates of Valhalla"
+  # TODO: Add card description
+
+odinsword:
+  name: "Odinsword"
+  deck: "Norse Lands"
+  keywords: "Norse - Artifact  - Hand Weapon - Blade - Magik - Legendary"
+  set: "Flames of Ragnarok"
+  # TODO: Add card description
+
+rune_of_the_trickster:
+  name: "Rune of the Trickster"
+  deck: "Norse Lands"
+  keywords: "Norse - Artifact - Upgrade"
+  set: "Gates of Valhalla"
+  # TODO: Add card description
+
+rune_of_thunder:
+  name: "Rune of Thunder"
+  deck: "Norse Lands"
+  keywords: "Norse - Artifact - Upgrade"
+  set: "Gates of Valhalla"
+  # TODO: Add card description
+
+rune_stones:
+  name: "Rune Stones"
+  deck: "Norse Lands"
+  keywords: "Norse - Artifact - Runic"
+  set: "Gates of Valhalla"
+  # TODO: Add card description
+
+runic_blade:
+  name: "Runic Blade"
+  deck: "Norse Lands"
+  keywords: "Norse - Artifact - Runic - Hand Weapon - Blade"
+  set: "Gates of Valhalla"
+  # TODO: Add card description
+
+sigurd_s_armor:
+  name: "Sigurd's Armor"
+  deck: "Norse Lands"
+  keywords: "Norse - Artifact - Clothing - Torso"
+  set: "Norse Lands Artifacts # 1"
+  # TODO: Add card description
+
+song_of_battle:
+  name: "Song of Battle"
+  deck: "Norse Lands"
+  keywords: "Norse - Artifact - Song"
+  set: "Norse Lands Artifacts # 1"
+  # TODO: Add card description
+
+song_of_rage:
+  name: "Song of Rage"
+  deck: "Norse Lands"
+  keywords: "Norse - Artifact - Song"
+  set: "Norse Lands Artifacts # 1"
+  # TODO: Add card description
+
+song_of_ragnarok:
+  name: "Song of Ragnarok"
+  deck: "Norse Lands"
+  keywords: "Norse - Artifact  - Song"
+  set: "Flames of Ragnarok"
+  # TODO: Add card description
+
+song_of_valhalla:
+  name: "Song of Valhalla"
+  deck: "Norse Lands"
+  keywords: "Norse - Artifact - Song"
+  set: "Norse Lands Artifacts # 1"
+  # TODO: Add card description
+
+sorren_s_huscarl_blade:
+  name: "Sorren's Huscarl Blade"
+  deck: "Norse Lands"
+  keywords: "Norse - Artifact - Hand Weapon - Blade"
+  set: "Dark Stone Magazine - Issue # 1 - Fall 2024"
+  # TODO: Add card description
+
+surtr_s_crown:
+  name: "Surtr's Crown"
+  deck: "Norse Lands"
+  keywords: "Norse - Artifact  - Cynder - Clothing - Hat - Legendary"
+  set: "Flames of Ragnarok"
+  # TODO: Add card description
+
+sword_of_asgard:
+  name: "Sword of Asgard"
+  deck: "Norse Lands"
+  keywords: "Norse - Artifact - Hand Weapon - Blade - Myth"
+  set: "Norse Lands Artifacts # 1"
+  # TODO: Add card description
+
+troll_blood:
+  name: "Troll Blood"
+  deck: "Norse Lands"
+  keywords: "Norse - Artifact - Blood - Tonic"
+  set: "Gates of Valhalla"
+  # TODO: Add card description
+
+# === SPANISH FORT ARTIFACTS (29 items) ===
+
+armory_scroll:
+  name: "Armory Scroll"
+  deck: "Spanish Fort"
+  keywords: "Spanish - Artifact - Scroll"
+  set: "Spanish Fort Artifacts # 1"
+  # TODO: Add card description
+
+boarding_pistol:
+  name: "Boarding Pistol"
+  deck: "Spanish Fort"
+  keywords: "Spanish - Artifact - Gun - Pistol"
+  set: "Valley of the Serpent Kings"
+  # TODO: Add card description
+
+book_of_martyrs:
+  name: "Book of Martyrs"
+  deck: "Spanish Fort"
+  keywords: "Spanish - Artifact - Book"
+  set: "Spanish Fort Artifacts # 1"
+  # TODO: Add card description
+
+book_of_san_miguel:
+  name: "Book of San Miguel"
+  deck: "Spanish Fort"
+  keywords: "Spanish - Artifact - Book - Holy"
+  set: "Valley of the Serpent Kings"
+  # TODO: Add card description
+
+book_of_scorn:
+  name: "Book of Scorn"
+  deck: "Spanish Fort"
+  keywords: "Spanish - Artifact - Book"
+  set: "Spanish Fort Artifacts # 1"
+  # TODO: Add card description
+
+dark_stone_skull:
+  name: "Dark Stone Skull"
+  deck: "Spanish Fort"
+  keywords: "Spanish - Artifact - Dark Stone - Relic"
+  set: "Valley of the Serpent Kings"
+  # TODO: Add card description
+
+dueling_dagger:
+  name: "Dueling Dagger"
+  deck: "Spanish Fort"
+  keywords: "Spanish - Artifact - Hand Weapon - Blade"
+  set: "Spanish Fort Artifacts # 1"
+  # TODO: Add card description
+
+dungeon_candle:
+  name: "Dungeon Candle"
+  deck: "Spanish Fort"
+  keywords: "Spanish - Artifact - Fire"
+  set: "Spanish Fort Artifacts # 1"
+  # TODO: Add card description
+
+faithful_cross:
+  name: "Faithful Cross"
+  deck: "Spanish Fort"
+  keywords: "Spanish - Artifact - Upgrade - Holy"
+  set: "Valley of the Serpent Kings"
+  # TODO: Add card description
+
+flag_of_exploration:
+  name: "Flag of Exploration"
+  deck: "Spanish Fort"
+  keywords: "Spanish - Artifact - Flag"
+  set: "Spanish Fort Artifacts # 1"
+  # TODO: Add card description
+
+fort_harquebus:
+  name: "Fort Harquebus"
+  deck: "Spanish Fort"
+  keywords: "Spanish - Artifact - Gun - Rifle"
+  set: "Valley of the Serpent Kings"
+  # TODO: Add card description
+
+golden_coin:
+  name: "Golden Coin"
+  deck: "Spanish Fort"
+  keywords: "Spanish - Artifact - Charm"
+  set: "Valley of the Serpent Kings"
+  # TODO: Add card description
+
+governor_s_stamp:
+  name: "Governor's Stamp"
+  deck: "Spanish Fort"
+  keywords: "Spanish - Artifact - Stamp"
+  set: "Spanish Fort Artifacts # 1"
+  # TODO: Add card description
+
+helm_of_orello:
+  name: "Helm of Orello"
+  deck: "Spanish Fort"
+  keywords: "Spanish - Artifact - Clothing - Hat "
+  set: "Promo - Helm of Orello"
+  # TODO: Add card description
+
+helm_of_santiago:
+  name: "Helm of Santiago"
+  deck: "Spanish Fort"
+  keywords: "Spanish - Artifact - Clothing - Hat "
+  set: "Valley of the Serpent Kings"
+  # TODO: Add card description
+
+higaldo_s_brace_of_pistols:
+  name: "Higaldo's Brace of Pistols"
+  deck: "Spanish Fort"
+  keywords: "Spanish - Artifact - Gun - Pistol"
+  set: "Spanish Fort Artifacts # 1"
+  # TODO: Add card description
+
+jailor_s_keys:
+  name: "Jailor's Keys"
+  deck: "Spanish Fort"
+  keywords: "Spanish - Artifact - Key"
+  set: "Spanish Fort Artifacts # 1"
+  # TODO: Add card description
+
+orders_from_the_crown:
+  name: "Orders from the Crown"
+  deck: "Spanish Fort"
+  keywords: "Spanish - Artifact - Letter"
+  set: "Valley of the Serpent Kings"
+  # TODO: Add card description
+
+prisoner_s_letter:
+  name: "Prisoner's Letter"
+  deck: "Spanish Fort"
+  keywords: "Spanish - Artifact - Letter"
+  set: "Stone Portals"
+  # TODO: Add card description
+
+ship_s_manifest:
+  name: "Ship's Manifest"
+  deck: "Spanish Fort"
+  keywords: "Spanish - Artifact - Book"
+  set: "Spanish Fort Artifacts # 1"
+  # TODO: Add card description
+
+silver_rapier:
+  name: "Silver Rapier"
+  deck: "Spanish Fort"
+  keywords: "Spanish - Artifact - Hand Weapon - Blade"
+  set: "Valley of the Serpent Kings"
+  # TODO: Add card description
+
+skeleton_key:
+  name: "Skeleton Key"
+  deck: "Spanish Fort"
+  keywords: "Spanish - Artifact - Key"
+  set: "Stone Portals"
+  # TODO: Add card description
+
+spanish_riding_boots:
+  name: "Spanish Riding Boots"
+  deck: "Spanish Fort"
+  keywords: "Spanish - Artifact - Clothing - Boots"
+  set: "Spanish Fort Artifacts # 1"
+  # TODO: Add card description
+
+sword_of_victory:
+  name: "Sword of Victory"
+  deck: "Spanish Fort"
+  keywords: "Spanish - Artifact - Hand Weapon - Blade"
+  set: "Valley of the Serpent Kings"
+  # TODO: Add card description
+
+swordsman_s_trousers:
+  name: "Swordsman's Trousers"
+  deck: "Spanish Fort"
+  keywords: "Spanish - Artifact - Clothing - Pants"
+  set: "Spanish Fort Artifacts # 1"
+  # TODO: Add card description
+
+tarnished_sextant:
+  name: "Tarnished Sextant"
+  deck: "Spanish Fort"
+  keywords: "Spanish - Artifact - Navigation"
+  set: "Valley of the Serpent Kings"
+  # TODO: Add card description
+
+templar_ring:
+  name: "Templar Ring"
+  deck: "Spanish Fort"
+  keywords: "Spanish - Artifact - Ring - Templar"
+  set: "Valley of the Serpent Kings"
+  # TODO: Add card description
+
+the_light_of_faith:
+  name: "The Light of Faith"
+  deck: "Spanish Fort"
+  keywords: "Spanish - Artifact - Holy - Charm"
+  set: "Spanish Fort Artifacts # 1"
+  # TODO: Add card description
+
+tome_of_dark_prophecy:
+  name: "Tome of Dark Prophecy"
+  deck: "Spanish Fort"
+  keywords: "Spanish - Artifact - Book"
+  set: "Valley of the Serpent Kings"
+  # TODO: Add card description
+
+# === TREDERRA ARTIFACTS (27 items) ===
+
+dark_stone_bayonet:
+  name: "Dark Stone Bayonet"
+  deck: "Trederra"
+  keywords: "Artifact - Trederra - Upgrade"
+  set: "Fields of War"
+  # TODO: Add card description
+
+dark_stone_carbine:
+  name: "Dark Stone Carbine"
+  deck: "Trederra"
+  keywords: "Artifact - Trederra - Gun - Shotgun"
+  set: "Trederra"
+  # TODO: Add card description
+
+emergency_surgery_kit:
+  name: "Emergency Surgery Kit"
+  deck: "Trederra"
+  keywords: "Artifact - Trederra - Medical"
+  set: "Trederra Artifacts # 1"
+  # TODO: Add card description
+
+field_radio:
+  name: "Field Radio"
+  deck: "Trederra"
+  keywords: "Artifact - Trederra - Tech"
+  set: "Trederra Artifacts # 1"
+  # TODO: Add card description
+
+k_1_dragon_firethrower:
+  name: "K-1 'Dragon' Firethrower"
+  deck: "Trederra"
+  keywords: "Artifact - Trederra - Tech - Fire"
+  set: "Trederra"
+  # TODO: Add card description
+
+military_field_rations:
+  name: "Military Field Rations"
+  deck: "Trederra"
+  keywords: "Artifact - Trederra - Food"
+  set: "Trederra Artifacts # 1"
+  # TODO: Add card description
+
+scolarrin_scanner:
+  name: "Scolarrin Scanner"
+  deck: "Trederra"
+  keywords: "Artifact - Trederra"
+  set: "Trederra"
+  # TODO: Add card description
+
+scorch_pistol:
+  name: "Scorch Pistol"
+  deck: "Trederra"
+  keywords: "Artifact - Trederra - Tech - Fire"
+  set: "Promo - Scorch Pistol"
+  # TODO: Add card description
+
+shatter_grenade:
+  name: "Shatter Grenade"
+  deck: "Trederra"
+  keywords: "Artifact - Trederra - Explosive - Tokens"
+  set: "Trederra"
+  # TODO: Add card description
+
+squid_canary:
+  name: "Squid Canary"
+  deck: "Trederra"
+  keywords: "Artifact - Trederra - Creature"
+  set: "Trederra"
+  # TODO: Add card description
+
+stabilizer_injection:
+  name: "Stabilizer Injection"
+  deck: "Trederra"
+  keywords: "Artifact - Trederra - Medical - Tokens"
+  set: "Trederra"
+  # TODO: Add card description
+
+thermal_charge:
+  name: "Thermal Charge"
+  deck: "Trederra"
+  keywords: "Artifact - Trederra - Explosive"
+  set: "Trederra"
+  # TODO: Add card description
+
+thump_gun:
+  name: "Thump Gun"
+  deck: "Trederra"
+  keywords: "Artifact - Trederra - Gun - Explosive"
+  set: "Trederra Artifacts # 1"
+  # TODO: Add card description
+
+trederran_breath_mask:
+  name: "Trederran Breath Mask"
+  deck: "Trederra"
+  keywords: "Artifact - Trederra - Clothing - Face"
+  set: "Trederra"
+  # TODO: Add card description
+
+trederran_field_manual:
+  name: "Trederran Field Manual"
+  deck: "Trederra"
+  keywords: "Artifact - Trederra - Book"
+  set: "Trederra Artifacts # 1"
+  # TODO: Add card description
+
+trederran_field_whistle:
+  name: "Trederran Field Whistle"
+  deck: "Trederra"
+  keywords: "Artifact - Trederra - Music"
+  set: "Fields of War"
+  # TODO: Add card description
+
+trederran_gear_harness:
+  name: "Trederran Gear Harness"
+  deck: "Trederra"
+  keywords: "Artifact - Trederra - Clothing - Torso"
+  set: "Trederra Artifacts # 1"
+  # TODO: Add card description
+
+trederran_gloves:
+  name: "Trederran Gloves"
+  deck: "Trederra"
+  keywords: "Artifact - Trederra - Clothing - Gloves"
+  set: "Trederra Artifacts # 1"
+  # TODO: Add card description
+
+trederran_helmet:
+  name: "Trederran Helmet"
+  deck: "Trederra"
+  keywords: "Artifact - Trederra - Clothing - Hat "
+  set: "Trederra"
+  # TODO: Add card description
+
+trederran_sniper_rifle:
+  name: "Trederran Sniper Rifle"
+  deck: "Trederra"
+  keywords: "Artifact - Trederra - Gun - Rifle"
+  set: "Trederra Artifacts # 1"
+  # TODO: Add card description
+
+trederran_trench_coat:
+  name: "Trederran Trench Coat"
+  deck: "Trederra"
+  keywords: "Artifact - Trederra - Clothing - Coat"
+  set: "Trederra"
+  # TODO: Add card description
+
+trench_boots:
+  name: "Trench Boots"
+  deck: "Trederra"
+  keywords: "Artifact - Trederra - Clothing - Boots"
+  set: "Trederra"
+  # TODO: Add card description
+
+trench_shovel:
+  name: "Trench Shovel"
+  deck: "Trederra"
+  keywords: "Artifact - Trederra"
+  set: "Trederra Artifacts # 1"
+  # TODO: Add card description
+
+trench_soldier_s_boots:
+  name: "Trench Soldier's Boots"
+  deck: "Trederra"
+  keywords: "Artifact - Trederra - Clothing - Boots"
+  set: "Fields of War"
+  # TODO: Add card description
+
+tri_noculars:
+  name: "Tri-Noculars"
+  deck: "Trederra"
+  keywords: "Artifact - Trederra"
+  set: "Trederra Artifacts # 1"
+  # TODO: Add card description
+
+void_sabre:
+  name: "Void Sabre"
+  deck: "Trederra"
+  keywords: "Artifact - Trederra - Hand Weapon - Blade - Void  "
+  set: "Trederra Artifacts # 1"
+  # TODO: Add card description
+
+war_maps:
+  name: "War Maps"
+  deck: "Trederra"
+  keywords: "Artifact - Trederra - Map"
+  set: "Trederra Artifacts # 1"
+  # TODO: Add card description
+
+# === CAVERNS OF CYNDER ARTIFACTS (24 items) ===
+
+amulet_of_cynder:
+  name: "Amulet of Cynder"
+  deck: "Caverns of Cynder"
+  keywords: "Artifact - Cynder - Amulet - Magik"
+  set: "Caverns of Cynder Artifacts # 1"
+  # TODO: Add card description
+
+amulet_of_styx:
+  name: "Amulet of Styx"
+  deck: "Caverns of Cynder"
+  keywords: "Artifact - Cynder - Amulet"
+  set: "Caverns of Cynder"
+  # TODO: Add card description
+
+armor_of_the_fallen:
+  name: "Armor of the Fallen"
+  deck: "Caverns of Cynder"
+  keywords: "Artifact - Cynder - Clothing - Torso"
+  set: "Caverns of Cynder Artifacts # 1"
+  # TODO: Add card description
+
+ash_of_shadow:
+  name: "Ash of Shadow"
+  deck: "Caverns of Cynder"
+  keywords: "Artifact - Cynder - Glass - Darkness"
+  set: "Caverns of Cynder Artifacts # 1"
+  # TODO: Add card description
+
+belian_robes:
+  name: "Belian Robes"
+  deck: "Caverns of Cynder"
+  keywords: "Artifact - Cynder - Clothing - Coat"
+  set: "Caverns of Cynder Artifacts # 1"
+  # TODO: Add card description
+
+book_of_the_ancients:
+  name: "Book of the Ancients"
+  deck: "Caverns of Cynder"
+  keywords: "Artifact - Cynder - Book"
+  set: "Caverns of Cynder"
+  # TODO: Add card description
+
+book_of_the_lost:
+  name: "Book of the Lost"
+  deck: "Caverns of Cynder"
+  keywords: "Artifact - Cynder - Book - Darkness"
+  set: "Beli'al - Last of the Shadow Kings"
+  # TODO: Add card description
+
+chains_of_conquest:
+  name: "Chains of Conquest"
+  deck: "Caverns of Cynder"
+  keywords: "Artifact - Cynder - Magik"
+  set: "Caverns of Cynder Artifacts # 1"
+  # TODO: Add card description
+
+chronicle_of_the_fall:
+  name: "Chronicle of the Fall"
+  deck: "Caverns of Cynder"
+  keywords: "Artifact - Cynder"
+  set: "Caverns of Cynder Artifacts # 1"
+  # TODO: Add card description
+
+faustian_jar:
+  name: "Faustian Jar"
+  deck: "Caverns of Cynder"
+  keywords: "Artifact - Cynder - Container"
+  set: "Caverns of Cynder"
+  # TODO: Add card description
+
+fire_axe:
+  name: "Fire Axe"
+  deck: "Caverns of Cynder"
+  keywords: "Artifact - Cynder - Hand Weapon"
+  set: "Caverns of Cynder Artifacts # 1"
+  # TODO: Add card description
+
+fire_blade:
+  name: "Fire Blade"
+  deck: "Caverns of Cynder"
+  keywords: "Artifact - Cynder - Hand Weapon - Blade"
+  set: "Caverns of Cynder"
+  # TODO: Add card description
+
+fire_parasite:
+  name: "Fire Parasite"
+  deck: "Caverns of Cynder"
+  keywords: "Artifact - Cynder - Magik - Creature"
+  set: "Caverns of Cynder Artifacts # 1"
+  # TODO: Add card description
+
+fire_whip:
+  name: "Fire Whip"
+  deck: "Caverns of Cynder"
+  keywords: "Artifact - Cynder - Hand Weapon"
+  set: "Caverns of Cynder"
+  # TODO: Add card description
+
+hood_of_the_blind_traveler:
+  name: "Hood of the Blind Traveler"
+  deck: "Caverns of Cynder"
+  keywords: "Artifact - Cynder - Clothing - Hat "
+  set: "Beli'al - Last of the Shadow Kings"
+  # TODO: Add card description
+
+ring_of_oro_sia:
+  name: "Ring of Oro’sia"
+  deck: "Caverns of Cynder"
+  keywords: "Artifact - Cynder - Ring - Magik"
+  set: "Caverns of Cynder Artifacts # 1"
+  # TODO: Add card description
+
+scroll_of_darkness:
+  name: "Scroll of Darkness"
+  deck: "Caverns of Cynder"
+  keywords: "Artifact - Cynder - Scroll - Magik"
+  set: "Beli'al - Last of the Shadow Kings"
+  # TODO: Add card description
+
+scroll_of_e_scaro:
+  name: "Scroll of E'scaro"
+  deck: "Caverns of Cynder"
+  keywords: "Artifact - Cynder - Scroll - Magik"
+  set: "Caverns of Cynder"
+  # TODO: Add card description
+
+shadow_sword:
+  name: "Shadow Sword"
+  deck: "Caverns of Cynder"
+  keywords: "Artifact - Cynder - Hand Weapon - Blade"
+  set: "Beli'al - Last of the Shadow Kings"
+  # TODO: Add card description
+
+statue_of_the_shadow_king:
+  name: "Statue of the Shadow King"
+  deck: "Caverns of Cynder"
+  keywords: "Artifact - Cynder - Charm"
+  set: "Caverns of Cynder"
+  # TODO: Add card description
+
+stone_blade:
+  name: "Stone Blade"
+  deck: "Caverns of Cynder"
+  keywords: "Artifact - Cynder - Hand Weapon - Blade"
+  set: "Caverns of Cynder Artifacts # 1"
+  # TODO: Add card description
+
+stone_gauntlets:
+  name: "Stone Gauntlets"
+  deck: "Caverns of Cynder"
+  keywords: "Artifact - Cynder - Clothing - Gloves"
+  set: "Caverns of Cynder"
+  # TODO: Add card description
+
+stone_polearm:
+  name: "Stone Polearm"
+  deck: "Caverns of Cynder"
+  keywords: "Artifact - Cynder - Hand Weapon"
+  set: "Caverns of Cynder Artifacts # 1"
+  # TODO: Add card description
+
+stone_shield:
+  name: "Stone Shield"
+  deck: "Caverns of Cynder"
+  keywords: "Artifact - Cynder - Shield"
+  set: "Caverns of Cynder Artifacts # 1"
+  # TODO: Add card description
+
