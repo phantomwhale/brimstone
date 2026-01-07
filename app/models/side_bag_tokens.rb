@@ -13,7 +13,7 @@ class SideBagTokens
     end
 
     def keys
-      all.keys
+      all.keys.sort_by { |key| [all[key]["slots"] == 2 ? 1 : 0, key] }
     end
 
     # Reload configuration (useful for development/testing)
