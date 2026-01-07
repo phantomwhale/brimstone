@@ -1,0 +1,45 @@
+# Town Location Items for Shadows of Brimstone
+# Extracted from card images using OCR
+# Generated on 2025-12-12 15:41:49
+#
+# Fields:
+#   name: Display name of the item
+#   location: Town location where this item is available
+#   price: Cost in gold
+#   keywords: Item keywords (array)
+#   slots: Equipment slot(s)
+#   description: Card text
+#   weight: Item weight
+#   damage: Damage dice (for weapons)
+#   range: Range value (for ranged weapons)
+
+
+# === BLACKSMITH ===
+
+dark_stone_barrel:
+  name: "Dark Stone Barrel"
+  location: "blacksmith"
+  price: 225
+  keywords: ["Upgrade"]
+  description: |
+    Attach to any Gun
+    Bonus: The Gun is now +4 Range.
+  source_file: "Dark Stone Barrel !.png"
+
+dark_stone_buckle:
+  name: "Dark Stone Buckle"
+  location: "blacksmith"
+  price: 450
+  keywords: ["Gear", "Dark Stone", "Clothing", "Belt"]
+  slots: "Belt"
+  description: "When rolling on the Mutation Chart, you may roll twice and choose which result to keep."
+  source_file: "Dark Stone Buckle !.png"
+
+dark_stone_bullets:
+  name: "Dark Stone Bullets"
+  location: "blacksmith"
+  price: 200
+  keywords: ["Gear", "Dark Stone", "Ammo"]
+  description: "Discard to make all of your Gun Hits: +1 Damage until the end of the Adventure."
+  source_file: "Dark Stone Bullets !.png"
+

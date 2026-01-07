@@ -51,7 +51,3 @@ playwright.output
 
 # Session notes (local development notes)
 session-*.md
-
-# Reference materials and utility scripts (large files, not needed in repo)
-/reference/
-/scripts/
