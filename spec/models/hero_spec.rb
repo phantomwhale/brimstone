@@ -59,12 +59,17 @@ RSpec.describe Hero, type: :model do
     let(:hero) { create(:hero, sidebag_capacity: 3) }
 
     it 'returns false when sidebag has room' do
-      hero.sidebag_contents = ["Grit"]
+      hero.sidebag_contents = ["ale"]
       expect(hero.sidebag_full?).to be false
     end
 
     it 'returns true when sidebag is at capacity' do
-      hero.sidebag_contents = ["Grit", "Grit", "Grit"]
+      hero.sidebag_contents = ["ale", "bomb", "herbs"]
+      expect(hero.sidebag_full?).to be true
+    end
+
+    it 'returns true when a 2-slot token fills remaining capacity' do
+      hero.sidebag_contents = ["ale", "amulet_of_light"] # 1 + 2 = 3 slots
       expect(hero.sidebag_full?).to be true
     end
   end
@@ -73,17 +78,65 @@ RSpec.describe Hero, type: :model do
     let(:hero) { create(:hero) }
 
     it 'returns the number of tokens in the sidebag' do
-      hero.sidebag_contents = ["Grit", "Health"]
+      hero.sidebag_contents = ["ale", "bomb"]
       expect(hero.sidebag_count).to eq(2)
+    end
+  end
+
+  describe '#sidebag_slots_used' do
+    let(:hero) { create(:hero) }
+
+    it 'returns 1 for each 1-slot token' do
+      hero.sidebag_contents = ["ale", "bomb", "herbs"]
+      expect(hero.sidebag_slots_used).to eq(3)
+    end
+
+    it 'returns 2 for each 2-slot token' do
+      hero.sidebag_contents = ["amulet_of_light"]
+      expect(hero.sidebag_slots_used).to eq(2)
+    end
+
+    it 'correctly sums mixed 1-slot and 2-slot tokens' do
+      hero.sidebag_contents = ["ale", "amulet_of_light", "bomb"] # 1 + 2 + 1 = 4
+      expect(hero.sidebag_slots_used).to eq(4)
     end
   end
 
   describe '#sidebag_slots_remaining' do
     let(:hero) { create(:hero, sidebag_capacity: 5) }
 
-    it 'returns remaining slots' do
-      hero.sidebag_contents = ["Grit", "Grit"]
+    it 'returns remaining slots with 1-slot tokens' do
+      hero.sidebag_contents = ["ale", "bomb"]
       expect(hero.sidebag_slots_remaining).to eq(3)
+    end
+
+    it 'returns remaining slots accounting for 2-slot tokens' do
+      hero.sidebag_contents = ["ale", "amulet_of_light"] # 1 + 2 = 3 used
+      expect(hero.sidebag_slots_remaining).to eq(2)
+    end
+  end
+
+  describe '#can_add_token?' do
+    let(:hero) { create(:hero, sidebag_capacity: 3) }
+
+    it 'returns true when there is room for a 1-slot token' do
+      hero.sidebag_contents = ["ale", "bomb"] # 2 slots used
+      expect(hero.can_add_token?("herbs")).to be true
+    end
+
+    it 'returns false when there is no room for a 1-slot token' do
+      hero.sidebag_contents = ["ale", "bomb", "herbs"] # 3 slots used
+      expect(hero.can_add_token?("whiskey")).to be false
+    end
+
+    it 'returns true when there is room for a 2-slot token' do
+      hero.sidebag_contents = ["ale"] # 1 slot used, 2 remaining
+      expect(hero.can_add_token?("amulet_of_light")).to be true
+    end
+
+    it 'returns false when there is only 1 slot left for a 2-slot token' do
+      hero.sidebag_contents = ["ale", "bomb"] # 2 slots used, 1 remaining
+      expect(hero.can_add_token?("amulet_of_light")).to be false
     end
   end
 

@@ -39,7 +39,7 @@ class Hero < ApplicationRecord
   
   # Check if sidebag has room for more tokens (using adjusted capacity)
   def sidebag_full?
-    sidebag_tokens.length >= adjusted_sidebag_capacity
+    sidebag_slots_used >= adjusted_sidebag_capacity
   end
   
   # Number of tokens currently in sidebag
@@ -47,9 +47,20 @@ class Hero < ApplicationRecord
     sidebag_tokens.length
   end
   
+  # Total slots used by tokens (accounts for 2-slot tokens)
+  def sidebag_slots_used
+    sidebag_tokens.sum { |token| SideBagTokens.find(token)&.dig("slots") || 1 }
+  end
+  
   # Available slots in sidebag (using adjusted capacity)
   def sidebag_slots_remaining
-    adjusted_sidebag_capacity - sidebag_count
+    adjusted_sidebag_capacity - sidebag_slots_used
+  end
+  
+  # Check if a specific token can fit in the sidebag
+  def can_add_token?(token)
+    token_slots = SideBagTokens.find(token)&.dig("slots") || 1
+    sidebag_slots_remaining >= token_slots
   end
   
   # Calculate total adjustment for a given attribute from all effectively active adjustments

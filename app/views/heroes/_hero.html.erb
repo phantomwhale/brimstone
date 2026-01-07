@@ -234,6 +234,9 @@
             <% hero.sidebag_tokens.each_with_index do |token, index| %>
               <div class="sidebag-token" title="<%= token_display_name(token) %>">
                 <%= image_tag "tokens/sidebag/#{token}.png", alt: token_display_name(token), class: "sidebag-token-image" %>
+                <% if token_slots(token) > 1 %>
+                  <span class="sidebag-token-slots-badge"><%= token_slots(token) %></span>
+                <% end %>
                 <span class="sidebag-token-name"><%= token_display_name(token) %></span>
                 <%= button_to hero_sidebag_token_path(hero, index), 
                     method: :delete, 

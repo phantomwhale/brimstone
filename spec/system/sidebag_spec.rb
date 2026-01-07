@@ -41,15 +41,24 @@ RSpec.describe "Sidebag", type: :system do
   end
 
   describe "sidebag full state" do
-    it "identifies when sidebag is full" do
-      hero.update(sidebag_contents: ["Grit", "Grit", "Grit", "Grit", "Grit"])
+    it "identifies when sidebag is full with 1-slot tokens" do
+      hero.update(sidebag_contents: ["ale", "bomb", "herbs", "whiskey", "rum"])
 
       expect(hero.sidebag_full?).to be true
       expect(hero.sidebag_slots_remaining).to eq(0)
     end
 
+    it "identifies when sidebag is full with mixed slot tokens" do
+      # 1 + 2 + 2 = 5 slots
+      hero.update(sidebag_contents: ["ale", "amulet_of_light", "elixer_of_fortitude"])
+
+      expect(hero.sidebag_full?).to be true
+      expect(hero.sidebag_slots_remaining).to eq(0)
+      expect(hero.sidebag_count).to eq(3) # Only 3 tokens, but 5 slots used
+    end
+
     it "identifies when sidebag has room" do
-      hero.update(sidebag_contents: ["Grit", "Grit"])
+      hero.update(sidebag_contents: ["ale", "bomb"])
 
       expect(hero.sidebag_full?).to be false
     end
@@ -59,17 +68,25 @@ RSpec.describe "Sidebag", type: :system do
     it "can add a token to the sidebag via model" do
       # Test at model level to avoid asset loading issues
       tokens = hero.sidebag_tokens
-      tokens << "grit"
+      tokens << "ale"
       hero.update(sidebag_contents: tokens)
 
-      expect(hero.reload.sidebag_tokens).to include("grit")
+      expect(hero.reload.sidebag_tokens).to include("ale")
     end
 
-    it "cannot add token when sidebag is full" do
-      hero.update(sidebag_contents: ["grit", "grit", "grit", "grit", "grit"])
+    it "cannot add 1-slot token when sidebag is full" do
+      hero.update(sidebag_contents: ["ale", "bomb", "herbs", "whiskey", "rum"])
 
       expect(hero.sidebag_full?).to be true
-      # Model should prevent adding more when full
+      expect(hero.can_add_token?("salt")).to be false
+    end
+
+    it "cannot add 2-slot token when only 1 slot remaining" do
+      hero.update(sidebag_contents: ["ale", "bomb", "herbs", "whiskey"]) # 4 slots used
+
+      expect(hero.sidebag_slots_remaining).to eq(1)
+      expect(hero.can_add_token?("amulet_of_light")).to be false
+      expect(hero.can_add_token?("salt")).to be true # But can still add 1-slot token
     end
   end
 

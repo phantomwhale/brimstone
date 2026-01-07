@@ -4,7 +4,7 @@ class SidebagTokensController < ApplicationController
   def create
     token = params[:token]
     
-    unless @hero.sidebag_full?
+    if @hero.can_add_token?(token)
       tokens = @hero.sidebag_tokens
       tokens << token
       @hero.update(sidebag_contents: tokens)

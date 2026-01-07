@@ -1193,6 +1193,25 @@
   transform: scale(1.1);
 }
 
+/* Badge for 2-slot tokens in sidebag */
+.sidebag-token-slots-badge {
+  position: absolute;
+  bottom: 22px;
+  right: 2px;
+  width: 18px;
+  height: 18px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.75rem;
+  font-weight: bold;
+  color: white;
+  background: #d97706;
+  border: 2px solid #b45309;
+  border-radius: 50%;
+  line-height: 1;
+}
+
 /* Sidebag tokens display (show mode) */
 .sidebag-tokens-display {
   display: flex;
