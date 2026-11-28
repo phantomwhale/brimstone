@@ -4,19 +4,26 @@ assassin:
     defense: 4
     sanity: 10
     willpower: 4
-    agility: 2
-    cunning: 2
-    spirit: 2
+    agility: 4
+    cunning: 3
+    spirit: 1
     strength: 2
-    lore: 2
+    lore: 3
     luck: 2
-    initiative: 3
-    range_to_hit: 3
-    melee_to_hit: 4
+    initiative: 6
+    range_to_hit: 4
+    melee_to_hit: 3
     combat: 2
     max_grit: 2
     corrupt_resist: 5
     side_bag_tokens: 5
+  stats_source: reference/TTS-files/BWOEVJH.jpg
+  keywords:
+  - Outlaw
+  - Stealth
+  starting_items:
+  - Ninjatō
+  - Shuriken
   abilities:
     starting_abilities:
       nimble:
@@ -256,23 +263,28 @@ bandido:
   male_display_name: Bandido
   female_display_name: Bandida
   attributes:
-    health: 10
+    health: 16
     defense: 4
-    sanity: 10
-    willpower: 4
+    sanity: 8
+    willpower: 5
     agility: 2
-    cunning: 2
-    spirit: 2
-    strength: 2
-    lore: 2
+    cunning: 1
+    spirit: 3
+    strength: 4
+    lore: 3
     luck: 2
     initiative: 3
-    range_to_hit: 3
+    range_to_hit: 5
     melee_to_hit: 4
     combat: 2
     max_grit: 2
     corrupt_resist: 5
     side_bag_tokens: 5
+  stats_source: reference/TTS-files/VZZ6zrj.jpg
+  keywords:
+  - Outlaw
+  starting_items:
+  - Pistol
   abilities:
     starting_abilities: {}
     skill_trees:
@@ -440,23 +452,31 @@ bandido:
         description: ''
 cowboy:
   attributes:
-    health: 10
+    health: 14
     defense: 4
-    sanity: 10
+    sanity: 12
     willpower: 4
     agility: 2
-    cunning: 2
-    spirit: 2
-    strength: 2
-    lore: 2
+    cunning: 3
+    spirit: 1
+    strength: 4
+    lore: 3
     luck: 2
     initiative: 3
-    range_to_hit: 3
+    range_to_hit: 4
     melee_to_hit: 4
     combat: 2
     max_grit: 2
     corrupt_resist: 5
     side_bag_tokens: 5
+  stats_source: reference/TTS-files/gPiCEd2.jpg
+  keywords:
+  - Frontier
+  - Showman
+  starting_items:
+  - Pistol
+  - Lasso
+  - Bandana
   abilities:
     starting_abilities:
       rough_rider:
@@ -611,21 +631,30 @@ dark_stone_shaman:
   attributes:
     health: 10
     defense: 4
-    sanity: 10
-    willpower: 4
+    sanity: 12
+    willpower: 3
     agility: 2
-    cunning: 2
-    spirit: 2
+    cunning: 1
+    spirit: 4
     strength: 2
-    lore: 2
-    luck: 2
+    lore: 4
+    luck: 1
     initiative: 3
-    range_to_hit: 3
+    range_to_hit: 5
     melee_to_hit: 4
     combat: 2
     max_grit: 2
     corrupt_resist: 5
     side_bag_tokens: 5
+  stats_source: reference/TTS-files/6AIGE5M.jpg
+  keywords:
+  - Tribal
+  - Magik
+  class_resources:
+    magik: 3
+  starting_items:
+  - Shaman Staff
+  - Dark Stone Satchel
   abilities:
     starting_abilities:
       tribal_shaman:
@@ -820,21 +849,29 @@ drifter:
   attributes:
     health: 10
     defense: 4
-    sanity: 10
-    willpower: 4
+    sanity: 12
+    willpower: 3
     agility: 2
-    cunning: 2
-    spirit: 2
+    cunning: 3
+    spirit: 3
     strength: 2
-    lore: 2
-    luck: 2
-    initiative: 3
+    lore: 4
+    luck: 1
+    initiative: 5
     range_to_hit: 3
     melee_to_hit: 4
     combat: 2
-    max_grit: 2
+    max_grit: 3
     corrupt_resist: 5
     side_bag_tokens: 5
+  stats_source: reference/TTS-files/MBnYjLl.jpg
+  keywords:
+  - Traveler
+  - Frontier
+  - Strange
+  starting_items:
+  - Trusty Pistol
+  - "Starting Upgrade: Drifter's Secret"
   abilities:
     starting_abilities:
       distrustful:
@@ -1039,23 +1076,29 @@ drifter:
         description: ''
 frontier_doc:
   attributes:
-    health: 10
-    defense: 4
-    sanity: 10
-    willpower: 4
+    health: 12
+    defense: 5
+    sanity: 12
+    willpower: 3
     agility: 2
-    cunning: 2
+    cunning: 4
     spirit: 2
     strength: 2
-    lore: 2
-    luck: 2
-    initiative: 3
-    range_to_hit: 3
+    lore: 3
+    luck: 1
+    initiative: 4
+    range_to_hit: 5
     melee_to_hit: 4
     combat: 2
     max_grit: 2
     corrupt_resist: 5
     side_bag_tokens: 5
+  stats_source: reference/TTS-files/xDsy5hY.jpg
+  keywords:
+  - Frontier
+  - Medical
+  starting_items:
+  - "Doc's Bag"
   abilities:
     starting_abilities:
       medical_training:
@@ -1223,19 +1266,28 @@ gambler:
     defense: 4
     sanity: 10
     willpower: 4
-    agility: 2
-    cunning: 2
-    spirit: 2
+    agility: 3
+    cunning: 4
+    spirit: 1
     strength: 2
     lore: 2
-    luck: 2
-    initiative: 3
-    range_to_hit: 3
-    melee_to_hit: 4
+    luck: 3
+    initiative: 5
+    range_to_hit: 4
+    melee_to_hit: 5
     combat: 2
     max_grit: 2
     corrupt_resist: 5
     side_bag_tokens: 5
+  stats_source: reference/TTS-files/cTxnAw5.jpg
+  keywords:
+  - Performer
+  - Showman
+  class_resources:
+    fortune: 3
+  starting_items:
+  - Pistol
+  - "Gambling Trick: Fortune's Favor"
   abilities:
     starting_abilities:
       lady_luck:
@@ -1420,23 +1472,31 @@ geisha:
   male_display_name: Kabuki
   female_display_name: Geisha
   attributes:
-    health: 10
-    defense: 4
-    sanity: 10
+    health: 8
+    defense: 3
+    sanity: 12
     willpower: 4
-    agility: 2
-    cunning: 2
-    spirit: 2
-    strength: 2
+    agility: 3
+    cunning: 4
+    spirit: 3
+    strength: 1
     lore: 2
     luck: 2
-    initiative: 3
-    range_to_hit: 3
+    initiative: 5
+    range_to_hit: 4
     melee_to_hit: 4
     combat: 2
     max_grit: 2
     corrupt_resist: 5
     side_bag_tokens: 5
+  stats_source: reference/TTS-files/mnNXU1U.png
+  keywords:
+  - Stealth
+  - Showman
+  - Performer
+  starting_items:
+  - Parasol
+  - Hidden Dagger
   abilities:
     starting_abilities:
       dainty:
@@ -1628,22 +1688,27 @@ geisha:
 gunslinger:
   attributes:
     health: 10
-    defense: 4
-    sanity: 10
+    defense: 5
+    sanity: 12
     willpower: 4
-    agility: 2
-    cunning: 2
+    agility: 3
+    cunning: 3
     spirit: 2
     strength: 2
     lore: 2
-    luck: 2
-    initiative: 3
+    luck: 4
+    initiative: 6
     range_to_hit: 3
-    melee_to_hit: 4
-    combat: 2
+    melee_to_hit: 5
+    combat: 1
     max_grit: 2
     corrupt_resist: 5
     side_bag_tokens: 5
+  stats_source: reference/TTS-files/XQHYr8K.jpg
+  keywords:
+  - Showman
+  starting_items:
+  - Pistol
   abilities:
     starting_abilities: {}
     skill_trees:
@@ -1804,19 +1869,26 @@ indian_scout:
     defense: 4
     sanity: 10
     willpower: 4
-    agility: 2
+    agility: 3
     cunning: 2
-    spirit: 2
+    spirit: 3
     strength: 2
-    lore: 2
+    lore: 3
     luck: 2
-    initiative: 3
-    range_to_hit: 3
+    initiative: 5
+    range_to_hit: 4
     melee_to_hit: 4
     combat: 2
     max_grit: 2
     corrupt_resist: 5
     side_bag_tokens: 5
+  stats_source: reference/TTS-files/00apQOx.jpg
+  keywords:
+  - Scout
+  - Tribal
+  starting_items:
+  - Carbine
+  - Indian Hatchet
   abilities:
     starting_abilities:
       this_way:
@@ -1996,23 +2068,30 @@ indian_scout:
         description: ''
 jargono_native:
   attributes:
-    health: 10
+    health: 11
     defense: 4
-    sanity: 10
+    sanity: 11
     willpower: 4
-    agility: 2
+    agility: 4
     cunning: 2
-    spirit: 2
-    strength: 2
-    lore: 2
+    spirit: 3
+    strength: 3
+    lore: 1
     luck: 2
-    initiative: 3
-    range_to_hit: 3
+    initiative: 4
+    range_to_hit: 5
     melee_to_hit: 4
     combat: 2
     max_grit: 2
     corrupt_resist: 5
     side_bag_tokens: 5
+  stats_source: reference/TTS-files/bPPpVWJ.jpg
+  keywords:
+  - OtherWorld - Jargono
+  - Tribal
+  starting_items:
+  - Tribal Shield
+  - Dark Stone Blade
   abilities:
     starting_abilities:
       primitive:
@@ -2216,23 +2295,30 @@ jargono_native:
         description: ''
 lawman:
   attributes:
-    health: 10
+    health: 12
     defense: 4
-    sanity: 10
+    sanity: 12
     willpower: 4
     agility: 2
-    cunning: 2
-    spirit: 2
-    strength: 2
+    cunning: 4
+    spirit: 1
+    strength: 3
     lore: 2
-    luck: 2
-    initiative: 3
-    range_to_hit: 3
+    luck: 3
+    initiative: 4
+    range_to_hit: 4
     melee_to_hit: 4
     combat: 2
     max_grit: 2
     corrupt_resist: 5
     side_bag_tokens: 5
+  stats_source: reference/TTS-files/m3rXo5n.jpg
+  keywords:
+  - Law
+  - Frontier
+  starting_items:
+  - Peacekeeper Pistol
+  - "Sheriff's Badge"
   abilities:
     starting_abilities: {}
     skill_trees:
@@ -2387,23 +2473,28 @@ lawman:
         description: ''
 orphan:
   attributes:
-    health: 10
+    health: 8
     defense: 4
     sanity: 10
-    willpower: 4
-    agility: 2
+    willpower: 3
+    agility: 4
     cunning: 2
-    spirit: 2
-    strength: 2
+    spirit: 3
+    strength: 1
     lore: 2
-    luck: 2
-    initiative: 3
-    range_to_hit: 3
+    luck: 3
+    initiative: 4
+    range_to_hit: 4
     melee_to_hit: 4
-    combat: 2
+    combat: 1
     max_grit: 2
     corrupt_resist: 5
     side_bag_tokens: 5
+  stats_source: reference/TTS-files/3oBCqvs.jpg
+  keywords:
+  - Youth
+  starting_items:
+  - Pistol
   abilities:
     starting_abilities:
       quick:
@@ -2639,23 +2730,30 @@ orphan:
         description: ''
 outlaw:
   attributes:
-    health: 10
+    health: 12
     defense: 4
-    sanity: 10
+    sanity: 12
     willpower: 4
-    agility: 2
+    agility: 3
     cunning: 2
-    spirit: 2
+    spirit: 1
     strength: 2
-    lore: 2
-    luck: 2
-    initiative: 3
-    range_to_hit: 3
+    lore: 3
+    luck: 4
+    initiative: 4
+    range_to_hit: 5
     melee_to_hit: 4
     combat: 2
     max_grit: 2
     corrupt_resist: 5
     side_bag_tokens: 5
+  stats_source: reference/TTS-files/Gdox00H.jpg
+  keywords:
+  - Outlaw
+  - Showman
+  starting_items:
+  - "2 Outlaw Pistols"
+  - Bandana
   abilities:
     starting_abilities:
       wanted:
@@ -2840,23 +2938,31 @@ preacher:
   male_display_name: Preacher
   female_display_name: Nun
   attributes:
-    health: 10
-    defense: 4
+    health: 12
+    defense: 5
     sanity: 10
-    willpower: 4
-    agility: 2
+    willpower: 3
+    agility: 1
     cunning: 2
-    spirit: 2
-    strength: 2
-    lore: 2
+    spirit: 4
+    strength: 3
+    lore: 3
     luck: 2
-    initiative: 3
-    range_to_hit: 3
+    initiative: 2
+    range_to_hit: 5
     melee_to_hit: 4
     combat: 2
     max_grit: 2
     corrupt_resist: 5
     side_bag_tokens: 5
+  stats_source: reference/TTS-files/p0j51J1.jpg
+  keywords:
+  - Holy
+  class_resources:
+    faith: 2
+  starting_items:
+  - Holy Book
+  - "Blessing Sermon: Faith Healing"
   abilities:
     starting_abilities:
       holy_man:
@@ -3089,23 +3195,29 @@ preacher:
         description: ''
 prospector:
   attributes:
-    health: 10
+    health: 16
     defense: 4
-    sanity: 10
-    willpower: 4
-    agility: 2
+    sanity: 14
+    willpower: 5
+    agility: 1
     cunning: 2
     spirit: 2
-    strength: 2
-    lore: 2
-    luck: 2
-    initiative: 3
-    range_to_hit: 3
+    strength: 4
+    lore: 3
+    luck: 3
+    initiative: 2
+    range_to_hit: 5
     melee_to_hit: 4
     combat: 2
     max_grit: 2
     corrupt_resist: 5
     side_bag_tokens: 5
+  stats_source: reference/TTS-files/bzn6XuN.jpg
+  keywords:
+  - Frontier
+  starting_items:
+  - Heavy Pick Axe
+  - "Miner's Canteen"
   abilities:
     starting_abilities:
       expert_miner:
@@ -3288,23 +3400,28 @@ prospector:
         description: ''
 rancher:
   attributes:
-    health: 10
+    health: 14
     defense: 4
     sanity: 10
     willpower: 4
     agility: 2
     cunning: 2
-    spirit: 2
-    strength: 2
-    lore: 2
-    luck: 2
+    spirit: 3
+    strength: 3
+    lore: 4
+    luck: 1
     initiative: 3
-    range_to_hit: 3
+    range_to_hit: 4
     melee_to_hit: 4
     combat: 2
     max_grit: 2
     corrupt_resist: 5
     side_bag_tokens: 5
+  stats_source: reference/TTS-files/Sq0ewE7.jpg
+  keywords:
+  - Frontier
+  starting_items:
+  - Hunting Rifle
   abilities:
     starting_abilities:
       evasion:
@@ -3472,23 +3589,28 @@ saloon_girl:
   male_display_name: Piano Player
   female_display_name: Saloon Girl
   attributes:
-    health: 10
-    defense: 4
-    sanity: 10
+    health: 8
+    defense: 3
+    sanity: 14
     willpower: 4
-    agility: 2
-    cunning: 2
-    spirit: 2
-    strength: 2
+    agility: 4
+    cunning: 3
+    spirit: 3
+    strength: 1
     lore: 2
-    luck: 2
-    initiative: 3
-    range_to_hit: 3
+    luck: 3
+    initiative: 5
+    range_to_hit: 4
     melee_to_hit: 4
     combat: 2
     max_grit: 2
     corrupt_resist: 5
     side_bag_tokens: 5
+  stats_source: reference/TTS-files/K7Vjs3F.jpg
+  keywords:
+  - Performer
+  starting_items:
+  - Hold-Out Pistol
   abilities:
     starting_abilities:
       lightweight:
@@ -3672,23 +3794,34 @@ saloon_girl:
         description: ''
 samurai_warrior:
   attributes:
-    health: 10
-    defense: 4
+    health: 12
+    defense: 3
     sanity: 10
     willpower: 4
-    agility: 2
-    cunning: 2
+    agility: 3
+    cunning: 3
     spirit: 2
-    strength: 2
+    strength: 4
     lore: 2
-    luck: 2
+    luck: 1
     initiative: 3
-    range_to_hit: 3
+    range_to_hit: 4
     melee_to_hit: 4
     combat: 2
     max_grit: 2
     corrupt_resist: 5
     side_bag_tokens: 5
+  stats_source: reference/TTS-files/ueEmVxS.jpg
+  keywords:
+  - Samurai
+  - Showman
+  - Soldier
+  class_resources:
+    max_fury: 6
+  starting_items:
+  - "Warrior's Katana"
+  - Samurai Armor
+  - Samurai Helmet
   abilities:
     starting_abilities:
       battle_fury:
@@ -3875,14 +4008,14 @@ soldier:
   attributes:
     health: 10
     defense: 4
-    sanity: 10
+    sanity: 12
     willpower: 4
     agility: 2
-    cunning: 2
+    cunning: 3
     spirit: 2
-    strength: 2
-    lore: 2
-    luck: 2
+    strength: 3
+    lore: 1
+    luck: 4
     initiative: 3
     range_to_hit: 3
     melee_to_hit: 4
@@ -3890,6 +4023,13 @@ soldier:
     max_grit: 2
     corrupt_resist: 5
     side_bag_tokens: 5
+  stats_source: reference/TTS-files/WKu6kyB.png
+  keywords:
+  - Soldier
+  - Scout
+  starting_items:
+  - Flintlock Rifle
+  - "Soldier's Armor"
   abilities:
     starting_abilities:
       fire_disciplne:
@@ -4062,23 +4202,32 @@ soldier:
         - TT
 traveling_monk:
   attributes:
-    health: 10
+    health: 12
     defense: 4
-    sanity: 10
-    willpower: 4
+    sanity: 12
+    willpower: 3
     agility: 2
-    cunning: 2
-    spirit: 2
-    strength: 2
-    lore: 2
+    cunning: 1
+    spirit: 4
+    strength: 3
+    lore: 3
     luck: 2
-    initiative: 3
-    range_to_hit: 3
+    initiative: 4
+    range_to_hit: 5
     melee_to_hit: 4
     combat: 2
     max_grit: 2
     corrupt_resist: 5
     side_bag_tokens: 5
+  stats_source: reference/TTS-files/Rc27rGg.jpg
+  keywords:
+  - Traveler
+  - Holy
+  class_resources:
+    max_ki: 6
+  starting_items:
+  - Monk Staff
+  - Sacred Bell
   abilities:
     starting_abilities:
       sacred_order:
@@ -4257,22 +4406,29 @@ us_marshal:
   female_display_name: US Marshal
   attributes:
     health: 10
-    defense: 4
+    defense: 3
     sanity: 10
     willpower: 4
-    agility: 2
-    cunning: 2
+    agility: 3
+    cunning: 4
     spirit: 2
     strength: 2
-    lore: 2
-    luck: 2
-    initiative: 3
-    range_to_hit: 3
+    lore: 1
+    luck: 3
+    initiative: 4
+    range_to_hit: 4
     melee_to_hit: 4
     combat: 2
     max_grit: 2
     corrupt_resist: 5
     side_bag_tokens: 5
+  stats_source: reference/TTS-files/RuxgGcz.jpg
+  keywords:
+  - Law
+  - Traveler
+  starting_items:
+  - Shotgun
+  - US Marshal Badge
   abilities:
     starting_abilities: {}
     skill_trees:
@@ -4433,22 +4589,31 @@ us_marshal:
 wandering_samurai:
   attributes:
     health: 10
-    defense: 4
+    defense: 3
     sanity: 10
     willpower: 4
-    agility: 2
-    cunning: 2
+    agility: 3
+    cunning: 3
     spirit: 2
-    strength: 2
+    strength: 3
     lore: 2
     luck: 2
-    initiative: 3
-    range_to_hit: 3
-    melee_to_hit: 4
+    initiative: 5
+    range_to_hit: 4
+    melee_to_hit: 3
     combat: 2
     max_grit: 2
     corrupt_resist: 5
     side_bag_tokens: 5
+  stats_source: reference/TTS-files/Qn8ajGA.jpg
+  keywords:
+  - Traveler
+  - Showman
+  - Samurai
+  class_resources:
+    max_fury: 5
+  starting_items:
+  - "Wanderer's Katana"
   abilities:
     starting_abilities:
       samurai_battle_tactics:
@@ -4632,22 +4797,31 @@ sorceress:
   female_display_name: Sorceress
   attributes:
     health: 10
-    defense: 4
-    sanity: 10
+    defense: 5
+    sanity: 14
     willpower: 4
     agility: 2
     cunning: 2
-    spirit: 2
-    strength: 2
-    lore: 2
-    luck: 2
+    spirit: 3
+    strength: 1
+    lore: 4
+    luck: 3
     initiative: 3
-    range_to_hit: 3
-    melee_to_hit: 4
+    range_to_hit: 4
+    melee_to_hit: 5
     combat: 2
     max_grit: 2
     corrupt_resist: 5
     side_bag_tokens: 5
+  stats_source: reference/TTS-files/jlCP70E.jpg
+  keywords:
+  - Magik
+  - Strange
+  class_resources:
+    mana: 4
+  starting_items:
+  - Roku Demon Bag
+  - "Starting Upgrade: Elemental Blast"
   abilities:
     starting_abilities:
       magik_focus:
@@ -5366,21 +5540,32 @@ daimyo:
   attributes:
     health: 10
     defense: 4
-    sanity: 10
+    sanity: 12
     willpower: 4
-    agility: 2
-    cunning: 2
-    spirit: 2
-    strength: 2
+    agility: 3
+    cunning: 4
+    spirit: 1
+    strength: 3
     lore: 2
     luck: 2
     initiative: 3
-    range_to_hit: 3
+    range_to_hit: 4
     melee_to_hit: 4
     combat: 2
     max_grit: 2
     corrupt_resist: 5
     side_bag_tokens: 5
+  stats_source: reference/TTS-files/89GrNPu.png
+  keywords:
+  - Samurai
+  - Showman
+  - Soldier
+  class_resources:
+    max_fury: 5
+  starting_items:
+  - Daimyo Pistol
+  - "General's Armor"
+  - "Warlord's Katana"
   abilities:
     starting_upgrades:
       battlefield_general:
@@ -5525,23 +5710,30 @@ daimyo:
         - BT
 sumo:
   attributes:
-    health: 10
+    health: 20
     defense: 4
     sanity: 10
     willpower: 4
     agility: 2
     cunning: 2
-    spirit: 2
-    strength: 2
+    spirit: 3
+    strength: 4
     lore: 2
-    luck: 2
-    initiative: 3
-    range_to_hit: 3
+    luck: 1
+    initiative: 2
+    range_to_hit: 5
     melee_to_hit: 4
     combat: 2
     max_grit: 2
     corrupt_resist: 5
     side_bag_tokens: 5
+  stats_source: reference/TTS-files/NmlU2zP.png
+  keywords:
+  - Samurai
+  - Showman
+  - Performer
+  starting_items:
+  - Sumo Mawashi
   abilities:
     starting_abilities:
       push:
@@ -5723,23 +5915,32 @@ sumo:
         - FA
 trederran_veteran:
   attributes:
-    health: 10
+    health: 11
     defense: 4
-    sanity: 10
+    sanity: 11
     willpower: 4
     agility: 2
-    cunning: 2
+    cunning: 3
     spirit: 2
-    strength: 2
-    lore: 2
-    luck: 2
-    initiative: 3
+    strength: 3
+    lore: 1
+    luck: 4
+    initiative: 4
     range_to_hit: 3
     melee_to_hit: 4
     combat: 2
     max_grit: 2
     corrupt_resist: 5
     side_bag_tokens: 5
+  stats_source: reference/TTS-files/Aq9s50J.jpg
+  keywords:
+  - OtherWorld - Trederra
+  - Alien
+  - Soldier
+  starting_items:
+  - Trusty Trench Pistol
+  - Worn Trench Coat
+  - "Veteran's Breath Mask"
   abilities:
     starting_abilities:
       battle_hardened:
@@ -6299,22 +6500,29 @@ trederran_specialist:
 enforcer:
   attributes:
     health: 10
-    defense: 4
+    defense: 3
     sanity: 10
-    willpower: 4
-    agility: 2
+    willpower: 5
+    agility: 1
     cunning: 2
     spirit: 2
-    strength: 2
-    lore: 2
-    luck: 2
-    initiative: 3
-    range_to_hit: 3
-    melee_to_hit: 4
+    strength: 4
+    lore: 3
+    luck: 3
+    initiative: 2
+    range_to_hit: 5
+    melee_to_hit: 3
     combat: 2
     max_grit: 2
     corrupt_resist: 5
     side_bag_tokens: 5
+  stats_source: reference/TTS-files/mggiQT9.png
+  keywords:
+  - Outlaw
+  - Showman
+  starting_items:
+  - Outlaw Club
+  - Shoulder Tattoo
   abilities:
     starting_abilities:
       mercenary:
@@ -6473,23 +6681,30 @@ enforcer:
         description: ''
 kitsune:
   attributes:
-    health: 10
+    health: 11
     defense: 4
-    sanity: 10
-    willpower: 4
-    agility: 2
+    sanity: 13
+    willpower: 3
+    agility: 3
     cunning: 2
-    spirit: 2
+    spirit: 4
     strength: 2
-    lore: 2
-    luck: 2
-    initiative: 3
-    range_to_hit: 3
+    lore: 3
+    luck: 1
+    initiative: 4
+    range_to_hit: 4
     melee_to_hit: 4
     combat: 2
     max_grit: 2
     corrupt_resist: 5
     side_bag_tokens: 5
+  stats_source: reference/TTS-files/ST2TADL.png
+  keywords:
+  - Stealth
+  - Traveler
+  - OtherWorld - Myth
+  starting_items:
+  - Kama Knives
   abilities:
     starting_abilities:
       quick:

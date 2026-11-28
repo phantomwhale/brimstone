@@ -101,6 +101,11 @@ class Hero < ApplicationRecord
     summary
   end
   
+  def keywords
+    return [] unless hero_class.present?
+    HeroClasses.keywords_for(hero_class)
+  end
+
   # ==================
   # Abilities Methods
   # ==================

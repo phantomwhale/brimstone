@@ -25,4 +25,10 @@ module HeroClasses
     data = all[class_name.to_s] || all[class_name.to_sym]
     data&.dig('attributes')
   end
+
+  # Keywords printed on the class card (e.g. "Outlaw", "Showman"); empty for
+  # classes whose card hasn't been transcribed yet.
+  def self.keywords_for(class_name)
+    all.dig(class_name.to_s, 'keywords') || []
+  end
 end

@@ -25,9 +25,11 @@
       </div>
       <div class="info-box">
         <h3 class="info-box-title">Keywords</h3>
-        <div class="min-h-[40px] text-center text-sm text-parchment-border italic">
-          <em>No keywords assigned</em>
-        </div>
+        <% if hero.keywords.any? %>
+          <p class="keyword-list"><%= safe_join(hero.keywords, " ◆ ") %></p>
+        <% else %>
+          <p class="text-center text-sm text-parchment-border italic">No keywords assigned</p>
+        <% end %>
       </div>
     </aside>
 

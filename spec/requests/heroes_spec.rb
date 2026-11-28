@@ -105,10 +105,15 @@ RSpec.describe "Heroes", type: :request do
         }
       end
 
-      it "creates hero with class attributes" do
+      it "copies the class card's starting stats onto the hero" do
         post heroes_path, params: params_with_class
         hero = Hero.last
-        expect(hero.hero_class).to eq("gunslinger")
+        expect(hero).to have_attributes(
+          hero_class: "gunslinger",
+          agility: 3, cunning: 3, spirit: 2, strength: 2, lore: 2, luck: 4,
+          initiative: 6, range_to_hit: 3, melee_to_hit: 5, combat: 1, max_grit: 2,
+          health: 10, defense: 5, sanity: 12, willpower: 4
+        )
       end
     end
 
