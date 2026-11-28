@@ -1,27 +1,21 @@
-<div id="<%= dom_id hero %>" class="hero-sheet max-w-4xl mx-auto">
+<div id="<%= dom_id hero %>" class="hero-sheet">
   <%# Header Section %>
   <header class="sheet-header">
-    <div class="flex-1">
-      <div class="flex items-center gap-2 mb-2">
-        <span class="font-serif font-bold text-parchment-light">Name:</span>
-        <span class="font-body text-xl text-gold"><%= hero.name %></span>
-      </div>
-      <div class="flex items-center gap-2">
-        <span class="font-serif font-bold text-parchment-light text-sm">Class:</span>
-        <span class="font-body text-lg text-parchment-light"><%= hero.hero_class&.titleize&.gsub('_', ' ') %></span>
-      </div>
+    <div class="min-w-0">
+      <h1 class="sheet-hero-name"><%= hero.name.presence || "Unnamed Hero" %></h1>
+      <p class="sheet-hero-class"><%= hero_class_display_name(hero) %></p>
     </div>
-    <div class="sheet-header-title">
-      <h1>Shadows of Brimstone</h1>
-      <h2>Hero Sheet</h2>
+    <div class="sheet-header-title hidden sm:block">
+      <h2>Shadows of Brimstone</h2>
+      <p>Hero Sheet</p>
     </div>
   </header>
 
-  <div class="grid grid-cols-1 md:grid-cols-[240px_1fr] gap-6 p-6">
+  <div class="sheet-core">
     <%# Left Column: Portrait Area %>
-    <aside class="flex flex-col gap-4">
+    <aside class="sheet-aside">
       <div class="portrait-frame">
-        <% if hero.portrait.present? %>
+        <% if hero_portrait?(hero) %>
           <%= image_tag "portraits/#{hero.portrait}.jpg", class: "portrait-image", alt: portrait_display_name(hero.portrait) %>
         <% else %>
           <div class="portrait-placeholder">
@@ -38,30 +32,15 @@
     </aside>
 
     <%# Main Stats Area %>
-    <main class="flex flex-col gap-5">
-      <%# Top row: Attributes + Initiative/Corruption %>
-      <div class="flex gap-4">
-        <%# Core Attributes (6 stats in 2 rows of 3) %>
-        <section class="attributes-section flex-1">
-          <div class="grid grid-cols-3 gap-4 mb-4">
+    <div class="sheet-stats">
+      <%# Attributes + Initiative/Corruption %>
+      <div class="flex flex-col sm:flex-row gap-4">
+        <section class="attributes-section flex-1" aria-label="Attributes">
+          <div class="grid grid-cols-3 gap-x-2 gap-y-4">
             <% [
               ['Agility', 'agility'],
               ['Cunning', 'cunning'],
-              ['Spirit', 'spirit']
-            ].each do |attr_name, attr_key| %>
-              <div class="flex flex-col items-center gap-2">
-                <span class="attribute-label"><%= attr_name %></span>
-                <div class="attribute-display <%= adjustment_indicator_class(hero, attr_key) %>">
-                  <%= hero.adjusted_value_for(attr_key) %>
-                  <% if (adj = adjustment_amount(hero, attr_key)) %>
-                    <span class="adjustment-indicator"><%= adj %></span>
-                  <% end %>
-                </div>
-              </div>
-            <% end %>
-          </div>
-          <div class="grid grid-cols-3 gap-4">
-            <% [
+              ['Spirit', 'spirit'],
               ['Strength', 'strength'],
               ['Lore', 'lore'],
               ['Luck', 'luck']
@@ -79,8 +58,7 @@
           </div>
         </section>
 
-        <%# Initiative & Corruption (stacked on right) %>
-        <div class="flex flex-col gap-4">
+        <div class="grid grid-cols-2 sm:grid-cols-1 sm:content-start gap-4">
           <div class="initiative-box">
             <span class="font-western text-xs text-parchment-light uppercase">Initiative</span>
             <div class="initiative-display <%= adjustment_indicator_class(hero, 'initiative') %>">
@@ -102,7 +80,8 @@
         </div>
       </div>
 
-      <%# Combat Stats Section %>
+      <div class="grid grid-cols-1 xl:grid-cols-[auto_minmax(0,1fr)] gap-4">
+      <%# Combat Stats %>
       <section class="combat-section">
         <div class="flex flex-wrap gap-6 items-start">
           <div>
@@ -110,21 +89,17 @@
             <div class="flex gap-6">
               <div class="flex flex-col items-center gap-2">
                 <span class="font-serif text-sm font-bold text-wood-dark">Ranged</span>
-                <div class="to-hit-display">
-                  <%= format_dice_target(hero.range_to_hit) %>
-                </div>
+                <div class="to-hit-display"><%= format_dice_target(hero.range_to_hit) %></div>
               </div>
               <div class="flex flex-col items-center gap-2">
                 <span class="font-serif text-sm font-bold text-wood-dark">Melee</span>
-                <div class="to-hit-display">
-                  <%= format_dice_target(hero.melee_to_hit) %>
-                </div>
+                <div class="to-hit-display"><%= format_dice_target(hero.melee_to_hit) %></div>
               </div>
             </div>
           </div>
           <div class="flex flex-col gap-3">
-            <div class="flex items-center gap-2 bg-parchment-light border-2 border-wood rounded-md px-3 py-2">
-              <span class="font-serif text-sm font-bold text-wood-dark whitespace-nowrap">Combat:</span>
+            <div class="stat-chip">
+              <span class="stat-chip-label">Combat</span>
               <div class="combat-display <%= adjustment_indicator_class(hero, 'combat') %>">
                 <%= hero.adjusted_combat %>
                 <% if (adj = adjustment_amount(hero, 'combat')) %>
@@ -132,8 +107,8 @@
                 <% end %>
               </div>
             </div>
-            <div class="flex items-center gap-2 bg-parchment-light border-2 border-wood rounded-md px-3 py-2">
-              <span class="font-serif text-sm font-bold text-wood-dark whitespace-nowrap">Max Grit:</span>
+            <div class="stat-chip">
+              <span class="stat-chip-label">Max Grit</span>
               <div class="combat-display <%= adjustment_indicator_class(hero, 'max_grit') %>">
                 <%= hero.adjusted_max_grit %>
                 <% if (adj = adjustment_amount(hero, 'max_grit')) %>
@@ -145,13 +120,11 @@
         </div>
       </section>
 
-      <%# Health and Sanity Section %>
-      <section class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+      <%# Health and Sanity %>
+      <section class="grid grid-cols-2 gap-4">
         <div class="health-section">
-          <div class="font-western text-lg text-parchment-light uppercase text-center mb-3" style="text-shadow: 1px 1px 2px rgba(0,0,0,0.5);">
-            Health
-          </div>
-          <div class="flex items-center gap-4">
+          <div class="vital-title">Health</div>
+          <div class="flex items-center justify-center gap-4">
             <div class="health-display <%= adjustment_indicator_class(hero, 'health') %>">
               <%= hero.adjusted_health %>
               <% if (adj = adjustment_amount(hero, 'health')) %>
@@ -160,17 +133,13 @@
             </div>
             <div class="flex flex-col items-center gap-1">
               <span class="font-serif text-xs text-parchment-light uppercase">Defense</span>
-              <div class="defense-display">
-                <%= format_dice_target(hero.defense) %>
-              </div>
+              <div class="defense-display"><%= format_dice_target(hero.defense) %></div>
             </div>
           </div>
         </div>
         <div class="sanity-section">
-          <div class="font-western text-lg text-parchment-light uppercase text-center mb-3" style="text-shadow: 1px 1px 2px rgba(0,0,0,0.5);">
-            Sanity
-          </div>
-          <div class="flex items-center gap-4">
+          <div class="vital-title">Sanity</div>
+          <div class="flex items-center justify-center gap-4">
             <div class="sanity-display <%= adjustment_indicator_class(hero, 'sanity') %>">
               <%= hero.adjusted_sanity %>
               <% if (adj = adjustment_amount(hero, 'sanity')) %>
@@ -179,305 +148,270 @@
             </div>
             <div class="flex flex-col items-center gap-1">
               <span class="font-serif text-xs text-parchment-light uppercase">Willpower</span>
-              <div class="willpower-display">
-                <%= format_dice_target(hero.willpower) %>
-              </div>
+              <div class="willpower-display"><%= format_dice_target(hero.willpower) %></div>
             </div>
           </div>
         </div>
       </section>
+      </div>
 
-      <%# Resources Section %>
-      <section class="resources-section">
-        <h3 class="font-western text-lg text-wood-dark text-center border-b-2 border-parchment-border pb-2 mb-4">
-          Resources
-        </h3>
-        <div class="grid grid-cols-2 sm:grid-cols-3 gap-4">
-          <div class="flex flex-col items-center gap-2">
-            <span class="font-serif text-sm font-bold text-wood-dark text-center">Experience</span>
-            <div class="resource-display"><%= hero.experience %></div>
+      <div class="grid grid-cols-1 lg:grid-cols-[minmax(0,2fr)_minmax(0,3fr)] gap-4">
+        <%# Resources %>
+        <section class="resources-section">
+          <div class="section-header">
+            <h3 class="section-title">Resources</h3>
           </div>
-          <div class="flex flex-col items-center gap-2">
-            <span class="font-serif text-sm font-bold text-wood-dark text-center">Gold</span>
-            <div class="resource-display gold"><%= hero.gold %></div>
+          <div class="grid grid-cols-3 gap-2">
+            <div class="flex flex-col items-center gap-2">
+              <span class="font-serif text-sm font-bold text-wood-dark text-center">Experience</span>
+              <div class="resource-display"><%= hero.experience %></div>
+            </div>
+            <div class="flex flex-col items-center gap-2">
+              <span class="font-serif text-sm font-bold text-wood-dark text-center">Gold</span>
+              <div class="resource-display gold"><%= hero.gold %></div>
+            </div>
+            <div class="flex flex-col items-center gap-2">
+              <span class="font-serif text-sm font-bold text-wood-dark text-center">Dark Stone</span>
+              <div class="resource-display darkstone"><%= hero.dark_stone %></div>
+            </div>
           </div>
-          <div class="flex flex-col items-center gap-2">
-            <span class="font-serif text-sm font-bold text-wood-dark text-center">Dark Stone</span>
-            <div class="resource-display darkstone"><%= hero.dark_stone %></div>
-          </div>
-        </div>
-      </section>
-      
-      <%# Side Bag Section %>
-      <section class="sidebag-section-display">
-        <div class="flex items-center justify-between border-b-2 border-parchment-border pb-2 mb-4">
-          <h3 class="font-western text-lg text-wood-dark">Side Bag</h3>
-          <div class="flex items-center gap-3">
-            <span class="font-serif text-sm text-wood-dark">
-              <%= hero.sidebag_count %> / <%= hero.adjusted_sidebag_capacity %> tokens
-              <% if hero.has_adjustment_for?('sidebag_capacity') %>
-                <span class="text-xs <%= hero.total_adjustment_for('sidebag_capacity') > 0 ? 'text-green-700' : 'text-red-500' %>">
+        </section>
+
+        <%# Side Bag %>
+        <section class="sidebag-section-display" data-controller="dialog">
+          <div class="section-header">
+            <h3 class="section-title">Side Bag</h3>
+            <div class="flex items-center gap-2">
+              <span class="section-count">
+                <%= hero.sidebag_count %> / <%= hero.adjusted_sidebag_capacity %>
+                <% if hero.has_adjustment_for?('sidebag_capacity') %>
                   (<%= adjustment_amount(hero, 'sidebag_capacity') %>)
-                </span>
+                <% end %>
+              </span>
+              <% unless hero.sidebag_full? %>
+                <button type="button" data-action="dialog#open" class="btn-add-token">+ Add Token</button>
               <% end %>
-            </span>
-            <% unless hero.sidebag_full? %>
-              <button type="button" onclick="document.getElementById('token-picker-modal-<%= hero.id %>').showModal()" class="btn-add-token">
-                + Add Token
-              </button>
-            <% end %>
+            </div>
           </div>
-        </div>
-        
-        <% if hero.sidebag_tokens.any? %>
-          <div class="sidebag-tokens-display">
-            <% hero.sidebag_tokens.each_with_index do |token, index| %>
-              <div class="sidebag-token" title="<%= token_display_name(token) %>">
-                <%= image_tag "tokens/sidebag/#{token}.png", alt: token_display_name(token), class: "sidebag-token-image" %>
-                <% if token_slots(token) > 1 %>
-                  <span class="sidebag-token-slots-badge"><%= token_slots(token) %></span>
-                <% end %>
-                <span class="sidebag-token-name"><%= token_display_name(token) %></span>
-                <%= button_to hero_sidebag_token_path(hero, index), 
-                    method: :delete, 
-                    class: "sidebag-token-remove",
-                    title: "Remove token" do %>
-                  &times;
-                <% end %>
-              </div>
-            <% end %>
-          </div>
-        <% else %>
-          <div class="text-center text-parchment-border italic py-4">
-            No tokens in side bag
-          </div>
-        <% end %>
-      </section>
-      
-      <%# Token Picker Modal %>
-      <dialog id="token-picker-modal-<%= hero.id %>" class="token-picker-modal">
-        <div class="token-picker-content">
-          <div class="token-picker-header">
-            <h2 class="font-western text-xl text-gold">Add Token to Side Bag</h2>
-            <button type="button" onclick="document.getElementById('token-picker-modal-<%= hero.id %>').close()" class="token-picker-close">&times;</button>
-          </div>
-          <div class="token-picker-body">
-            <div class="token-picker-grid">
-              <% available_sidebag_tokens.each do |token| %>
-                <%= button_to hero_sidebag_tokens_path(hero, token: token), 
-                    method: :post,
-                    class: "token-option",
-                    title: token_description(token),
-                    form: { data: { turbo_frame: "_top" } } do %>
-                  <%= image_tag "tokens/sidebag/#{token}.png", alt: token_display_name(token), class: "token-thumbnail" %>
-                  <span class="token-option-name"><%= token_display_name(token) %></span>
+
+          <% if hero.sidebag_tokens.any? %>
+            <div class="sidebag-tokens-display">
+              <% hero.sidebag_tokens.each_with_index do |token, index| %>
+                <div class="sidebag-token" title="<%= token_display_name(token) %>">
+                  <%= image_tag "tokens/sidebag/#{token}.png", alt: token_display_name(token), class: "sidebag-token-image" %>
                   <% if token_slots(token) > 1 %>
-                    <span class="token-slots-badge"><%= token_slots(token) %> slots</span>
+                    <span class="sidebag-token-slots-badge"><%= token_slots(token) %></span>
                   <% end %>
-                <% end %>
+                  <span class="sidebag-token-name"><%= token_display_name(token) %></span>
+                  <%= button_to hero_sidebag_token_path(hero, index),
+                      method: :delete,
+                      class: "sidebag-token-remove",
+                      title: "Remove #{token_display_name(token)}" do %>
+                    &times;
+                  <% end %>
+                </div>
+              <% end %>
+            </div>
+          <% else %>
+            <p class="empty-state">No tokens in side bag</p>
+          <% end %>
+
+          <%# Token Picker Modal %>
+          <dialog id="token-picker-modal-<%= hero.id %>" class="token-picker-modal" data-dialog-target="dialog" data-action="click->dialog#closeOnBackdrop turbo:submit-end->dialog#closeOnSuccess">
+            <div class="token-picker-content">
+              <div class="token-picker-header">
+                <h2 class="font-western text-xl text-gold">Add Token to Side Bag</h2>
+                <button type="button" data-action="dialog#close" class="token-picker-close" aria-label="Close">&times;</button>
+              </div>
+              <div class="token-picker-body">
+                <div class="token-picker-grid">
+                  <% available_sidebag_tokens.each do |token| %>
+                    <%= button_to hero_sidebag_tokens_path(hero, token: token),
+                        method: :post,
+                        class: "token-option",
+                        title: token_description(token) do %>
+                      <%= image_tag "tokens/sidebag/#{token}.png", alt: token_display_name(token), class: "token-thumbnail", loading: "lazy" %>
+                      <span class="token-option-name"><%= token_display_name(token) %></span>
+                      <% if token_slots(token) > 1 %>
+                        <span class="token-slots-badge"><%= token_slots(token) %> slots</span>
+                      <% end %>
+                    <% end %>
+                  <% end %>
+                </div>
+              </div>
+            </div>
+          </dialog>
+        </section>
+      </div>
+    </div>
+  </div>
+
+  <div class="sheet-sections">
+    <div class="sheet-column">
+      <%# Items %>
+      <section class="items-section">
+        <div class="section-header">
+          <h3 class="section-title">Items</h3>
+          <div class="flex flex-wrap items-center gap-2">
+            <div class="items-capacity-display <%= 'items-over-capacity' if hero.over_weight_capacity? %>">
+              <span class="items-capacity-label">Carrying:</span>
+              <span class="items-capacity-value">
+                <%= hero.total_item_weight > 0 ? anvil_icons(hero.total_item_weight) : '0' %>
+              </span>
+              <span class="items-capacity-separator">/</span>
+              <span class="items-capacity-max"><%= hero.weight_capacity %></span>
+              <% if hero.over_weight_capacity? %>
+                <span class="items-over-capacity-warning" title="Over capacity! Hero is encumbered."><i class="fa-solid fa-triangle-exclamation"></i></span>
+              <% end %>
+            </div>
+            <div class="items-hands-display">
+              <span class="items-hands-label">Hands:</span>
+              <span class="items-hands-value"><%= hero.free_hands %>/<%= hero.total_hands %></span>
+            </div>
+          </div>
+        </div>
+
+        <% if hero.over_weight_capacity? %>
+          <div class="items-encumbered-warning">
+            <% excess = hero.total_item_weight - hero.weight_capacity %>
+            <strong>Encumbered!</strong> This hero is carrying <%= pluralize(excess, "anvil") %> more than their capacity allows.
+            They may suffer penalties until items are dropped.
+          </div>
+        <% end %>
+
+        <div id="items-list" class="items-list">
+          <% if hero.items.any? %>
+            <%# Equipped items first, then unequipped %>
+            <%= render hero.items.equipped.order(:name) %>
+            <%= render hero.items.unequipped.order(:name) %>
+          <% else %>
+            <p class="empty-state" id="no-items-message">No items yet</p>
+          <% end %>
+        </div>
+
+        <div class="mt-4">
+          <%= render "items/form", hero: hero, item: hero.items.build %>
+        </div>
+      </section>
+
+      <%# Adjustments %>
+      <section class="adjustments-section">
+        <% standalone_adjustments = hero.adjustments.standalone %>
+        <div class="section-header">
+          <h3 class="section-title">Adjustments</h3>
+          <span class="section-count"><%= standalone_adjustments.active.count %> active / <%= standalone_adjustments.count %></span>
+        </div>
+
+        <div id="adjustments-list" class="adjustments-list">
+          <% if standalone_adjustments.any? %>
+            <%= render standalone_adjustments.order(active: :desc, created_at: :desc) %>
+          <% else %>
+            <p class="empty-state" id="no-adjustments-message">No adjustments yet</p>
+          <% end %>
+        </div>
+
+        <div class="mt-4">
+          <%= render "adjustments/form", hero: hero, adjustment: hero.adjustments.build %>
+        </div>
+      </section>
+    </div>
+
+    <div class="sheet-column">
+      <%# Abilities %>
+      <section class="abilities-section">
+        <div class="section-header">
+          <h3 class="section-title">Abilities</h3>
+          <span class="section-count"><%= hero.starting_abilities.count %> starting · <%= hero.acquired_abilities.count %> acquired</span>
+        </div>
+
+        <%# Starting Abilities (always shown, not removable) %>
+        <% if hero.starting_abilities.any? %>
+          <div class="mb-4">
+            <h4 class="subsection-title">Starting Abilities</h4>
+            <div class="abilities-list">
+              <% hero.starting_abilities.each do |ability| %>
+                <%= render "hero_abilities/ability", ability: ability, hero: hero, removable: false %>
               <% end %>
             </div>
           </div>
-        </div>
-      </dialog>
-    </main>
-  </div>
-
-  <%# Adjustments Section %>
-  <div class="p-6 pt-0">
-    <section class="adjustments-section">
-      <% standalone_adjustments = hero.adjustments.standalone %>
-      <div class="flex items-center justify-between border-b-2 border-parchment-border pb-2 mb-4">
-        <h3 class="font-western text-lg text-wood-dark">Adjustments</h3>
-        <span class="font-serif text-sm text-wood-dark">
-          <%= standalone_adjustments.active.count %> active / <%= standalone_adjustments.count %> total
-        </span>
-      </div>
-      
-      <div id="adjustments-list" class="adjustments-list">
-        <% if standalone_adjustments.any? %>
-          <%= render standalone_adjustments.order(active: :desc, created_at: :desc) %>
-        <% else %>
-          <div class="text-center text-parchment-border italic py-4" id="no-adjustments-message">
-            No adjustments yet
-          </div>
         <% end %>
-      </div>
-      
-      <div class="mt-4">
-        <%= render "adjustments/form", hero: hero, adjustment: hero.adjustments.build %>
-      </div>
-    </section>
-  </div>
 
-  <%# Items Section %>
-  <div class="p-6 pt-0">
-    <section class="items-section">
-      <div class="flex items-center justify-between border-b-2 border-parchment-border pb-2 mb-4">
-        <h3 class="font-western text-lg text-wood-dark">Items</h3>
-        <div class="flex items-center gap-4">
-          <%# Weight capacity display %>
-          <div class="items-capacity-display <%= hero.over_weight_capacity? ? 'items-over-capacity' : '' %>">
-            <span class="items-capacity-label">Carrying:</span>
-            <span class="items-capacity-value">
-              <%= hero.total_item_weight > 0 ? anvil_icons(hero.total_item_weight) : '0' %>
-            </span>
-            <span class="items-capacity-separator">/</span>
-            <span class="items-capacity-max"><%= hero.weight_capacity %></span>
-            <% if hero.over_weight_capacity? %>
-              <span class="items-over-capacity-warning" title="Over capacity! Hero is encumbered."><i class="fa-solid fa-triangle-exclamation"></i></span>
-            <% end %>
-          </div>
-          <%# Hands display %>
-          <div class="items-hands-display">
-            <span class="items-hands-label">Hands:</span>
-            <span class="items-hands-value"><%= hero.free_hands %>/<%= hero.total_hands %></span>
-          </div>
-        </div>
-      </div>
-      
-      <% if hero.over_weight_capacity? %>
-        <div class="items-encumbered-warning">
-          <strong>Encumbered!</strong> This hero is carrying <%= hero.total_item_weight - hero.weight_capacity %> anvil<%= (hero.total_item_weight - hero.weight_capacity) == 1 ? '' : 's' %> more than their capacity allows.
-          They may suffer penalties until items are dropped.
-        </div>
-      <% end %>
-      
-      <div id="items-list" class="items-list">
-        <% if hero.items.any? %>
-          <%# Show equipped items first, then unequipped %>
-          <% hero.items.equipped.order(:name).each do |item| %>
-            <%= render item %>
-          <% end %>
-          <% hero.items.unequipped.order(:name).each do |item| %>
-            <%= render item %>
-          <% end %>
-        <% else %>
-          <div class="text-center text-parchment-border italic py-4" id="no-items-message">
-            No items yet
-          </div>
-        <% end %>
-      </div>
-      
-      <div class="mt-4" id="item-form-container">
-        <%= render "items/form", hero: hero, item: hero.items.build %>
-      </div>
-    </section>
-  </div>
-
-  <%# Abilities Section %>
-  <div class="p-6 pt-0">
-    <section class="abilities-section">
-      <div class="flex items-center justify-between border-b-2 border-parchment-border pb-2 mb-4">
-        <h3 class="font-western text-lg text-wood-dark">Abilities</h3>
-        <span class="font-serif text-sm text-wood-dark">
-          <%= hero.starting_abilities.count %> starting, <%= hero.acquired_abilities.count %> acquired
-        </span>
-      </div>
-      
-      <%# Starting Abilities (always shown, not removable) %>
-      <% if hero.starting_abilities.any? %>
+        <%# Acquired Abilities (user selected, removable) %>
         <div class="mb-4">
-          <h4 class="font-serif text-sm font-bold text-wood-dark mb-2">Starting Abilities</h4>
-          <div class="abilities-list">
-            <% hero.starting_abilities.each do |ability| %>
-              <%= render "hero_abilities/ability", ability: ability, hero: hero, removable: false %>
+          <h4 class="subsection-title">Acquired Abilities</h4>
+          <div id="acquired-abilities-list" class="abilities-list">
+            <% if hero.acquired_abilities.any? %>
+              <% hero.acquired_abilities.each do |ability| %>
+                <%= render "hero_abilities/ability", ability: ability, hero: hero, removable: true %>
+              <% end %>
+            <% else %>
+              <p class="empty-state" id="no-abilities-message">No abilities acquired yet</p>
             <% end %>
           </div>
         </div>
-      <% end %>
-      
-      <%# Acquired Abilities (user selected, removable) %>
-      <div class="mb-4">
-        <h4 class="font-serif text-sm font-bold text-wood-dark mb-2">Acquired Abilities</h4>
-        <div id="acquired-abilities-list" class="abilities-list">
-          <% if hero.acquired_abilities.any? %>
-            <% hero.acquired_abilities.each do |ability| %>
-              <%= render "hero_abilities/ability", ability: ability, hero: hero, removable: true %>
-            <% end %>
-          <% else %>
-            <div class="text-center text-parchment-border italic py-4" id="no-abilities-message">
-              No abilities acquired yet
-            </div>
-          <% end %>
-        </div>
-      </div>
-      
-      <%# Add Ability Button and Modal %>
-      <div class="mt-4">
+
         <%= render "hero_abilities/form", hero: hero %>
-      </div>
-    </section>
-  </div>
+      </section>
 
-  <%# Injuries/Madness/Mutations Section %>
-  <div class="p-6 pt-0 grid grid-cols-1 lg:grid-cols-2 gap-6">
-    <%# Injuries Section %>
-    <div class="afflictions-section afflictions-injuries">
-      <div class="flex items-center justify-between border-b-2 border-health-border pb-2 mb-4">
-        <h3 class="font-western text-lg text-health">Injuries</h3>
-        <span class="font-serif text-sm text-health"><%= hero.injuries.count %> total</span>
-      </div>
-      
-      <% if hero.injuries.any? %>
-        <div class="afflictions-list">
-          <%= render hero.injuries.order(:created_at) %>
+      <%# Injuries %>
+      <section class="afflictions-section afflictions-injuries">
+        <div class="section-header">
+          <h3 class="section-title">Injuries</h3>
+          <span class="section-count"><%= hero.injuries.count %></span>
         </div>
-      <% else %>
-        <div class="text-center text-parchment-border italic py-4">
-          No injuries
-        </div>
-      <% end %>
-      
-      <div class="mt-4">
-        <%= render "injuries/form", hero: hero %>
-      </div>
-    </div>
 
-    <%# Madness Section %>
-    <div class="afflictions-section afflictions-madness">
-      <div class="flex items-center justify-between border-b-2 border-sanity-border pb-2 mb-4">
-        <h3 class="font-western text-lg text-sanity">Madness</h3>
-        <span class="font-serif text-sm text-sanity"><%= hero.madnesses.count %> total</span>
-      </div>
-      
-      <% if hero.madnesses.any? %>
-        <div class="afflictions-list">
-          <%= render hero.madnesses.order(:created_at) %>
+        <% if hero.injuries.any? %>
+          <div class="afflictions-list">
+            <%= render hero.injuries.order(:created_at) %>
+          </div>
+        <% else %>
+          <p class="empty-state">No injuries</p>
+        <% end %>
+
+        <div class="mt-4">
+          <%= render "injuries/form", hero: hero %>
         </div>
-      <% else %>
-        <div class="text-center text-parchment-border italic py-4">
-          No madness
+      </section>
+
+      <%# Madness %>
+      <section class="afflictions-section afflictions-madness">
+        <div class="section-header">
+          <h3 class="section-title">Madness</h3>
+          <span class="section-count"><%= hero.madnesses.count %></span>
         </div>
-      <% end %>
-      
-      <div class="mt-4">
-        <%= render "madnesses/form", hero: hero %>
-      </div>
-    </div>
-  </div>
-  
-  <%# Mutations Section %>
-  <div class="p-6 pt-0">
-    <div class="afflictions-section afflictions-mutations">
-      <div class="flex items-center justify-between border-b-2 border-mutation-border pb-2 mb-4">
-        <h3 class="font-western text-lg text-mutation">Mutations</h3>
-        <span class="font-serif text-sm text-mutation"><%= hero.mutations.count %> total</span>
-      </div>
-      
-      <% if hero.mutations.any? %>
-        <div class="afflictions-list">
-          <%= render hero.mutations.order(:created_at) %>
+
+        <% if hero.madnesses.any? %>
+          <div class="afflictions-list">
+            <%= render hero.madnesses.order(:created_at) %>
+          </div>
+        <% else %>
+          <p class="empty-state">No madness</p>
+        <% end %>
+
+        <div class="mt-4">
+          <%= render "madnesses/form", hero: hero %>
         </div>
-      <% else %>
-        <div class="text-center text-parchment-border italic py-4">
-          No mutations
+      </section>
+
+      <%# Mutations %>
+      <section class="afflictions-section afflictions-mutations">
+        <div class="section-header">
+          <h3 class="section-title">Mutations</h3>
+          <span class="section-count"><%= hero.mutations.count %></span>
         </div>
-      <% end %>
-      
-      <div class="mt-4">
-        <%= render "mutations/form", hero: hero %>
-      </div>
+
+        <% if hero.mutations.any? %>
+          <div class="afflictions-list">
+            <%= render hero.mutations.order(:created_at) %>
+          </div>
+        <% else %>
+          <p class="empty-state">No mutations</p>
+        <% end %>
+
+        <div class="mt-4">
+          <%= render "mutations/form", hero: hero %>
+        </div>
+      </section>
     </div>
   </div>
 </div>

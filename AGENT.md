@@ -59,6 +59,8 @@ Custom fonts:
 - **Turbo Drive**: Enabled by default for fast page navigation
 - **Turbo Frames**: Use `<%= turbo_frame_tag %>` for partial page updates
 - **Turbo Streams**: Use for real-time updates over WebSockets or after form submissions
+  - Hero sub-resource actions re-render the whole sheet with `turbo_stream.replace dom_id(@hero), method: :morph` so scroll, focus, and open dialogs survive
+- **Modals**: Native `<dialog>` wrapped in the `dialog` Stimulus controller (`dialog#open`, `dialog#close`, `closeOnBackdrop`, `closeOnSuccess`); no inline `onclick`
 - **Stimulus**: JavaScript controllers in `app/javascript/controllers/`
   - Name convention: `hello_controller.js` → `data-controller="hello"`
   - Register in `app/javascript/controllers/index.js`

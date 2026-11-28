@@ -1,8 +1,13 @@
 module HeroesHelper
   def available_portraits
-    Dir.glob(Rails.root.join("app/assets/images/portraits/*.jpg")).map do |path|
+    @available_portraits ||= Dir.glob(Rails.root.join("app/assets/images/portraits/*.jpg")).map do |path|
       File.basename(path, ".jpg")
     end.sort
+  end
+
+  # Portrait names can outlive their image files; only render ones that exist.
+  def hero_portrait?(hero)
+    hero.portrait.present? && available_portraits.include?(hero.portrait)
   end
 
   # Returns portraits for a specific hero class as a hash with :male and :female keys
@@ -43,6 +48,10 @@ module HeroesHelper
     end
     
     portraits_by_class
+  end
+
+  def hero_class_display_name(hero)
+    hero.hero_class.presence&.titleize || "Unknown Class"
   end
 
   def portrait_display_name(portrait)

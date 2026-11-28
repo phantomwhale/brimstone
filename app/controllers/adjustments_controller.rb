@@ -13,7 +13,7 @@ class AdjustmentsController < ApplicationController
     else
       respond_to do |format|
         format.html { redirect_to @hero, alert: "Could not create adjustment: #{@adjustment.errors.full_messages.join(', ')}" }
-        format.turbo_stream { render turbo_stream: turbo_stream.replace("adjustment-form", partial: "adjustments/form", locals: { hero: @hero, adjustment: @adjustment }) }
+        format.turbo_stream { render turbo_stream: turbo_stream.replace("adjustment-form-container", partial: "adjustments/form", locals: { hero: @hero, adjustment: @adjustment, open: true }), status: :unprocessable_entity }
       end
     end
   end

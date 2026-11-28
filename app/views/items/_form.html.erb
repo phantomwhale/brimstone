@@ -1,19 +1,21 @@
-<dialog id="item-modal" class="item-modal">
+<div id="item-form-container" data-controller="dialog" data-dialog-open-value="<%= local_assigns.fetch(:open, false) %>">
+<dialog id="item-modal" class="item-modal" data-dialog-target="dialog" data-action="click->dialog#closeOnBackdrop turbo:submit-end->dialog#closeOnSuccess">
   <div class="item-modal-content">
     <div class="item-modal-header">
       <h3 class="font-western text-lg text-gold">
         <%= item.new_record? ? "Add New Item" : "Edit Item" %>
       </h3>
-      <button type="button" onclick="document.getElementById('item-modal').close()" class="item-modal-close">&times;</button>
+      <button type="button" data-action="dialog#close" class="item-modal-close" aria-label="Close">&times;</button>
     </div>
     
     <%= form_with(model: [hero, item], id: "item-form", class: "item-modal-form") do |form| %>
       <div class="item-modal-body">
+        <%= render "shared/form_errors", record: item %>
         <%# Name and Description %>
         <div class="item-form-section">
           <div class="mb-4">
             <%= form.label :name, "Item Name", class: "font-serif text-sm font-bold text-wood-dark block mb-1" %>
-            <%= form.text_field :name, class: "item-name-input", placeholder: "e.g., Revolver, Leather Duster, Bandolier" %>
+            <%= form.text_field :name, class: "item-name-input", placeholder: "e.g., Revolver, Leather Duster, Bandolier", required: true %>
           </div>
           
           <div>
@@ -109,13 +111,14 @@
       </div>
       
       <div class="item-modal-footer">
-        <button type="button" onclick="document.getElementById('item-modal').close()" class="btn-cancel-item">Cancel</button>
+        <button type="button" data-action="dialog#close" class="btn-cancel-item">Cancel</button>
         <%= form.submit item.new_record? ? "Add Item" : "Update Item", class: "btn-add-item" %>
       </div>
     <% end %>
   </div>
 </dialog>
 
-<button type="button" onclick="document.getElementById('item-modal').showModal()" class="btn-open-item-modal">
+<button type="button" data-action="dialog#open" class="btn-open-item-modal">
   + Add Item
 </button>
+</div>

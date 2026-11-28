@@ -7,23 +7,14 @@
         <h1 class="font-western text-2xl text-gold" style="text-shadow: 2px 2px 4px rgba(0,0,0,0.5);">Create New Hero</h1>
         <p class="font-body text-parchment-light text-sm mt-1">A new soul prepares to brave the darkness</p>
       </div>
-      <div class="sheet-header-title">
+      <div class="sheet-header-title hidden sm:block">
         <h2>Shadows of Brimstone</h2>
       </div>
     </header>
 
     <div class="p-6">
       <%= form_with(model: @hero, class: "new-hero-form", data: { controller: "hero-creation" }) do |form| %>
-        <% if @hero.errors.any? %>
-          <div class="bg-red-900/30 border-2 border-health rounded-lg p-4 mb-6">
-            <h2 class="font-western text-health text-lg mb-2"><%= pluralize(@hero.errors.count, "error") %> prohibited this hero from being saved:</h2>
-            <ul class="list-disc list-inside font-body text-parchment-light">
-              <% @hero.errors.each do |error| %>
-                <li><%= error.full_message %></li>
-              <% end %>
-            </ul>
-          </div>
-        <% end %>
+        <%= render "shared/form_errors", record: @hero %>
 
         <div class="space-y-6">
           <%# Hero Name %>

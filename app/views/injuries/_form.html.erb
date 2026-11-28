@@ -1,13 +1,14 @@
 <%# Add Injury Form - Select from chart or custom %>
-<button type="button" onclick="document.getElementById('injury-modal-<%= hero.id %>').showModal()" class="btn-add-affliction btn-add-injury">
+<div data-controller="dialog">
+<button type="button" data-action="dialog#open" class="btn-add-affliction btn-add-injury">
   + Add Injury
 </button>
 
-<dialog id="injury-modal-<%= hero.id %>" class="affliction-modal">
+<dialog id="injury-modal-<%= hero.id %>" class="affliction-modal" data-dialog-target="dialog" data-action="click->dialog#closeOnBackdrop turbo:submit-end->dialog#closeOnSuccess">
   <div class="affliction-modal-content">
     <div class="affliction-modal-header affliction-modal-header-injury">
       <h2 class="font-western text-xl text-gold">Add Injury</h2>
-      <button type="button" onclick="document.getElementById('injury-modal-<%= hero.id %>').close()" class="affliction-modal-close">&times;</button>
+      <button type="button" data-action="dialog#close" class="affliction-modal-close" aria-label="Close">&times;</button>
     </div>
     
     <div class="affliction-modal-body">
@@ -49,3 +50,4 @@
     </div>
   </div>
 </dialog>
+</div>

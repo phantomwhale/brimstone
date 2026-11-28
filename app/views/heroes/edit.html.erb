@@ -1,14 +1,13 @@
-<%= form_with(model: @hero, class: "w-full max-w-4xl mx-auto") do |form| %>
-  <% if @hero.errors.any? %>
-    <div class="bg-red-50 border-2 border-blood rounded p-4 mb-4 text-blood font-body">
-      <h2 class="font-bold"><%= pluralize(@hero.errors.count, "error") %> prohibited this hero from being saved:</h2>
-      <ul class="list-disc list-inside mt-2">
-        <% @hero.errors.each do |error| %>
-          <li><%= error.full_message %></li>
-        <% end %>
-      </ul>
-    </div>
+<% content_for :title, "Edit #{@hero.name.presence || 'Hero'}" %>
+
+<div class="page-toolbar max-w-5xl mx-auto">
+  <%= link_to hero_path(@hero), class: "back-link" do %>
+    <span aria-hidden="true">←</span> Back to <%= @hero.name.presence || "hero" %>
   <% end %>
+</div>
+
+<%= form_with(model: @hero, class: "block w-full max-w-5xl mx-auto") do |form| %>
+  <%= render "shared/form_errors", record: @hero %>
 
   <div class="hero-sheet">
     <%# Header Section %>
@@ -26,26 +25,26 @@
               { class: "hero-class-select" } %>
         </div>
       </div>
-      <div class="sheet-header-title">
+      <div class="sheet-header-title hidden sm:block">
         <h1>Shadows of Brimstone</h1>
         <h2>Hero Sheet</h2>
       </div>
     </header>
 
-    <div class="grid grid-cols-1 md:grid-cols-[240px_1fr] gap-6 p-6">
+    <div class="sheet-core">
       <%# Left Column: Portrait Area %>
-      <aside class="flex flex-col gap-4">
-        <div class="portrait-frame cursor-pointer" onclick="document.getElementById('portrait-modal').showModal()">
-          <% if @hero.portrait.present? %>
+      <aside class="flex flex-col gap-4" data-controller="dialog portrait-picker">
+        <button type="button" class="portrait-frame portrait-frame-button" data-action="dialog#open" data-portrait-picker-target="preview" aria-label="Choose portrait">
+          <% if hero_portrait?(@hero) %>
             <%= image_tag "portraits/#{@hero.portrait}.jpg", class: "portrait-image", alt: portrait_display_name(@hero.portrait) %>
           <% else %>
             <div class="portrait-placeholder">
               <span>Click to<br>Select Portrait</span>
             </div>
           <% end %>
-        </div>
-        <%= form.hidden_field :portrait, id: "hero_portrait_field" %>
-        
+        </button>
+        <%= form.hidden_field :portrait, id: "hero_portrait_field", data: { portrait_picker_target: "field" } %>
+
         <div class="info-box">
           <h3 class="info-box-title">Keywords</h3>
           <div class="min-h-[40px]"></div>
@@ -54,41 +53,34 @@
           <h3 class="info-box-title">Modifiers for the Current Adventure...</h3>
           <div class="min-h-[40px]"></div>
         </div>
+
+        <%# Portrait Selection Modal %>
+        <dialog id="portrait-modal" class="portrait-modal" data-dialog-target="dialog" data-action="click->dialog#closeOnBackdrop">
+          <div class="portrait-modal-content">
+            <div class="portrait-modal-header">
+              <h2 class="font-western text-xl text-gold">Select Portrait</h2>
+              <button type="button" data-action="dialog#close" class="portrait-modal-close" aria-label="Close">&times;</button>
+            </div>
+            <div class="portrait-grid">
+              <% available_portraits.each do |portrait| %>
+                <button type="button" class="portrait-option"
+                        data-action="portrait-picker#select dialog#close"
+                        data-portrait-picker-portrait-param="<%= portrait %>"
+                        data-portrait-picker-url-param="<%= image_path("portraits/#{portrait}.jpg") %>"
+                        data-portrait-picker-name-param="<%= portrait_display_name(portrait) %>">
+                  <%= image_tag "portraits/#{portrait}.jpg", alt: "", class: "portrait-thumbnail", loading: "lazy" %>
+                  <span class="portrait-name"><%= portrait_display_name(portrait) %></span>
+                </button>
+              <% end %>
+            </div>
+          </div>
+        </dialog>
       </aside>
       
-      <%# Portrait Selection Modal %>
-      <dialog id="portrait-modal" class="portrait-modal">
-        <div class="portrait-modal-content">
-          <div class="portrait-modal-header">
-            <h2 class="font-western text-xl text-gold">Select Portrait</h2>
-            <button type="button" onclick="document.getElementById('portrait-modal').close()" class="portrait-modal-close">&times;</button>
-          </div>
-          <div class="portrait-grid">
-            <% available_portraits.each do |portrait| %>
-              <div class="portrait-option" data-portrait="<%= portrait %>" data-portrait-url="<%= image_path("portraits/#{portrait}.jpg") %>" onclick="selectPortrait(this)">
-                <%= image_tag "portraits/#{portrait}.jpg", alt: portrait_display_name(portrait), class: "portrait-thumbnail" %>
-                <span class="portrait-name"><%= portrait_display_name(portrait) %></span>
-              </div>
-            <% end %>
-          </div>
-        </div>
-      </dialog>
-      
-      <script>
-        function selectPortrait(element) {
-          const portrait = element.dataset.portrait;
-          const portraitUrl = element.dataset.portraitUrl;
-          document.getElementById('hero_portrait_field').value = portrait;
-          const frame = document.querySelector('.portrait-frame');
-          frame.innerHTML = '<img src="' + portraitUrl + '" class="portrait-image" alt="' + portrait + '">';
-          document.getElementById('portrait-modal').close();
-        }
-      </script>
-      
       <%# Main Stats Area %>
-      <main class="flex flex-col gap-5">
+      <div class="flex flex-col gap-5 min-w-0">
         <%# Top row: Attributes + Initiative/Corruption %>
-        <div class="flex gap-4">
+        <div class="flex flex-col sm:flex-row gap-4">
           <%# Core Attributes (6 stats in 2 rows of 3) %>
           <section class="attributes-section flex-1">
             <div class="grid grid-cols-3 gap-4 mb-4">
@@ -122,7 +114,7 @@
           </section>
 
           <%# Initiative & Corruption (stacked on right) %>
-          <div class="flex flex-col gap-4">
+          <div class="grid grid-cols-2 sm:grid-cols-1 sm:content-start gap-4">
             <div class="initiative-box">
               <%= form.label :initiative, class: "font-western text-xs text-parchment-light uppercase" %>
               <%= form.number_field :initiative, class: "initiative-input", min: 0 %>
@@ -212,7 +204,7 @@
           </div>
         </section>
         
-      </main>
+      </div>
     </div>
 
     <%# Form Actions %>
@@ -220,7 +212,6 @@
       <div class="flex justify-center gap-4 flex-wrap">
         <%= form.submit "Save Hero", class: "btn-save" %>
         <%= link_to "Cancel", @hero, class: "btn-secondary" %>
-        <%= link_to "Back to Heroes", heroes_path, class: "btn-secondary" %>
       </div>
     </footer>
   </div>

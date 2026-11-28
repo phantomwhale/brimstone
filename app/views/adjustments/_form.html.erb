@@ -1,19 +1,21 @@
-<dialog id="adjustment-modal" class="adjustment-modal">
+<div id="adjustment-form-container" data-controller="dialog" data-dialog-open-value="<%= local_assigns.fetch(:open, false) %>">
+<dialog id="adjustment-modal" class="adjustment-modal" data-dialog-target="dialog" data-action="click->dialog#closeOnBackdrop turbo:submit-end->dialog#closeOnSuccess">
   <div class="adjustment-modal-content">
     <div class="adjustment-modal-header">
       <h3 class="font-western text-lg text-gold">
         <%= adjustment.new_record? ? "Add New Adjustment" : "Edit Adjustment" %>
       </h3>
-      <button type="button" onclick="document.getElementById('adjustment-modal').close()" class="adjustment-modal-close">&times;</button>
+      <button type="button" data-action="dialog#close" class="adjustment-modal-close" aria-label="Close">&times;</button>
     </div>
     
     <%= form_with(model: [hero, adjustment], id: "adjustment-form", class: "adjustment-modal-form") do |form| %>
       <div class="adjustment-modal-body">
+        <%= render "shared/form_errors", record: adjustment %>
         <%# Title and Active %>
         <div class="adjustment-form-section">
           <div class="mb-4">
             <%= form.label :title, "Title", class: "font-serif text-sm font-bold text-wood-dark block mb-1" %>
-            <%= form.text_field :title, class: "adjustment-title-input", placeholder: "e.g., Strength Potion, Cursed Ring, Whiskey" %>
+            <%= form.text_field :title, class: "adjustment-title-input", placeholder: "e.g., Strength Potion, Cursed Ring, Whiskey", required: true %>
           </div>
           
           <div class="flex items-center gap-2">
@@ -96,13 +98,14 @@
       </div>
       
       <div class="adjustment-modal-footer">
-        <button type="button" onclick="document.getElementById('adjustment-modal').close()" class="btn-cancel-adjustment">Cancel</button>
+        <button type="button" data-action="dialog#close" class="btn-cancel-adjustment">Cancel</button>
         <%= form.submit adjustment.new_record? ? "Add Adjustment" : "Update Adjustment", class: "btn-add-adjustment" %>
       </div>
     <% end %>
   </div>
 </dialog>
 
-<button type="button" onclick="document.getElementById('adjustment-modal').showModal()" class="btn-open-adjustment-modal">
+<button type="button" data-action="dialog#open" class="btn-open-adjustment-modal">
   + Add Adjustment
 </button>
+</div>

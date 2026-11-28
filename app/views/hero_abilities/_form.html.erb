@@ -1,13 +1,14 @@
 <%# Add Ability Form - Picker Modal %>
-<button type="button" onclick="document.getElementById('ability-modal-<%= hero.id %>').showModal()" class="btn-add-ability">
+<div data-controller="dialog">
+<button type="button" data-action="dialog#open" class="btn-add-ability">
   + Add Ability
 </button>
 
-<dialog id="ability-modal-<%= hero.id %>" class="ability-modal">
+<dialog id="ability-modal-<%= hero.id %>" class="ability-modal" data-dialog-target="dialog" data-action="click->dialog#closeOnBackdrop turbo:submit-end->dialog#closeOnSuccess">
   <div class="ability-modal-content">
     <div class="ability-modal-header">
       <h2 class="font-western text-xl text-gold">Add Ability</h2>
-      <button type="button" onclick="document.getElementById('ability-modal-<%= hero.id %>').close()" class="ability-modal-close">&times;</button>
+      <button type="button" data-action="dialog#close" class="ability-modal-close" aria-label="Close">&times;</button>
     </div>
     
     <div class="ability-modal-body">
@@ -61,3 +62,4 @@
     </div>
   </div>
 </dialog>
+</div>

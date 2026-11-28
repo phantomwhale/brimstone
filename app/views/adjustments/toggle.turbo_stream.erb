@@ -1,9 +1,4 @@
-<%# Replace the adjustment card with updated state %>
-<%= turbo_stream.replace @adjustment do %>
-  <%= render @adjustment %>
-<% end %>
-
-<%# Update the hero stats to reflect the change %>
-<%= turbo_stream.replace dom_id(@hero) do %>
+<%# Re-render the hero: updates the adjustment card and the stats it affects %>
+<%= turbo_stream.replace dom_id(@hero), method: :morph do %>
   <%= render @hero %>
 <% end %>

@@ -23,7 +23,7 @@ class ItemsController < ApplicationController
     else
       respond_to do |format|
         format.html { redirect_to @hero, alert: "Could not create item: #{@item.errors.full_messages.join(', ')}" }
-        format.turbo_stream { render turbo_stream: turbo_stream.replace("item-form", partial: "items/form", locals: { hero: @hero, item: @item }) }
+        format.turbo_stream { render turbo_stream: turbo_stream.replace("item-form-container", partial: "items/form", locals: { hero: @hero, item: @item, open: true }), status: :unprocessable_entity }
       end
     end
   end
@@ -37,7 +37,7 @@ class ItemsController < ApplicationController
     else
       respond_to do |format|
         format.html { redirect_to @hero, alert: "Could not update item." }
-        format.turbo_stream
+        format.turbo_stream { render turbo_stream: turbo_stream.replace("item-form-container", partial: "items/form", locals: { hero: @hero, item: @item, open: true }), status: :unprocessable_entity }
       end
     end
   end
