@@ -115,6 +115,24 @@ RSpec.describe "Heroes", type: :request do
           health: 10, defense: 5, sanity: 12, willpower: 4
         )
       end
+
+      it "gives the hero their class's starting gear, equipped while hands allow" do
+        post heroes_path, params: { hero: { name: "Scout", hero_class: "indian_scout", gender: "male", portrait: "indian_scout_male" } }
+        hero = Hero.last
+
+        expect(hero.items.pluck(:name, :hands_required, :equipped)).to eq(
+          [["Carbine", 2, true], ["Indian Hatchet", 1, false]]
+        )
+      end
+
+      it "applies stat modifiers from equipped starting armor" do
+        post heroes_path, params: { hero: { name: "Samurai", hero_class: "samurai_warrior", gender: "male", portrait: "samurai_warrior_male" } }
+        hero = Hero.last
+
+        expect(hero.items.equipped.pluck(:name)).to contain_exactly("Warrior's Katana", "Samurai Armor", "Samurai Helmet")
+        expect(hero.adjusted_value_for("health")).to eq(hero.health + 2)
+        expect(hero.adjusted_value_for("initiative")).to eq(hero.initiative - 1)
+      end
     end
 
     context "with JSON format" do

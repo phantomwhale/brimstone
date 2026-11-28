@@ -10,7 +10,7 @@ class Item < ApplicationRecord
   validates :weight, numericality: { greater_than_or_equal_to: 0 }
   
   # Available body parts for equipment
-  BODY_PARTS = %w[head face shoulders chest legs].freeze
+  BODY_PARTS = %w[head face shoulders chest coat legs].freeze
   
   after_initialize :set_defaults
   

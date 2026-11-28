@@ -33,8 +33,12 @@ class HeroesController < ApplicationController
       end
     end
 
+    saved = Hero.transaction do
+      @hero.save.tap { |ok| @hero.add_starting_gear! if ok }
+    end
+
     respond_to do |format|
-      if @hero.save
+      if saved
         format.html { redirect_to hero_url(@hero), notice: "Hero was successfully created." }
         format.json { render :show, status: :created, location: @hero }
       else

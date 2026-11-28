@@ -1,0 +1,574 @@
+# Starting gear cards from each class's "Starting Gear and Upgrades" deck,
+# transcribed from the TTS save (reference/TTS-files). Heroes receive the
+# items named in their class's hero_classes.yml starting_items on creation.
+#
+# weight: anvil icons; hands: hand icons; body_parts: Item::BODY_PARTS slots;
+# modifiers: Adjustment::ADJUSTABLE_ATTRIBUTES applied while equipped;
+# restriction: the "X Only" banner; price: nil when the card has none.
+
+bandana:
+  name: Bandana
+  keywords:
+  - Clothing
+  - Face
+  weight: 0
+  hands: 0
+  upgrade_slots: 0
+  price: 50
+  body_parts:
+  - face
+  text: Once per turn, you may Re-roll an Escape test.
+
+carbine:
+  name: Carbine
+  keywords:
+  - Gun
+  - Rifle
+  weight: 1
+  hands: 2
+  upgrade_slots: 2
+  price: 400
+  text: Range 8, Shots 3.
+
+daimyo_pistol:
+  name: Daimyo Pistol
+  keywords:
+  - Gun
+  - Pistol
+  weight: 1
+  hands: 1
+  upgrade_slots: 1
+  price: 400
+  text: Range 4, Shots 2. +1 Damage. Spend 2 Fury to gain +1 Shot. These extra Shots
+    do not generate Fury Tokens.
+
+dark_stone_blade:
+  name: Dark Stone Blade
+  keywords:
+  - Jargono
+  - Dark Stone
+  - Hand Weapon
+  weight: 1
+  hands: 1
+  upgrade_slots: 0
+  price: 475
+  dark_stone: 1
+  text: Your Combat Hits are Critical Hits on the rolls of 5 or 6 (instead of only
+    on 6).
+
+dark_stone_satchel:
+  name: Dark Stone Satchel
+  keywords:
+  - Container
+  - Tribal
+  weight: 1
+  hands: 0
+  upgrade_slots: 0
+  price: 850
+  restriction: Magik
+  text: Holds up to 5 Dark Stone. Any Dark Stone inside is Hidden and does not cause
+    Corruption Hits. Gain D3 Dark Stone here at the start of each Adventure.
+
+docs_bag:
+  name: Doc's Bag
+  keywords:
+  - Container
+  - Medical
+  weight: 1
+  hands: 0
+  upgrade_slots: 0
+  price: 800
+  restriction: Medical
+  text: Holds up to 5 Bandages Tokens. Gain 3 Bandages Tokens at the start of each
+    Adventure.
+
+flintlock_rifle:
+  name: Flintlock Rifle
+  keywords:
+  - Gun
+  - Rifle
+  weight: 1
+  hands: 2
+  upgrade_slots: 3
+  price: 450
+  text: Range 10, Shots 1. Use the Peril Die +1 for Damage. Hits from this Gun may
+    not be assigned to Enemies adjacent to you.
+
+generals_armor:
+  name: General's Armor
+  keywords:
+  - Clothing
+  - Torso
+  - Shoulders
+  weight: 1
+  hands: 0
+  upgrade_slots: 1
+  price: 650
+  restriction: Samurai
+  body_parts:
+  - chest
+  - shoulders
+  modifiers:
+    max_grit: 1
+  text: Armor 5+. +1 Max Grit.
+
+heavy_pick_axe:
+  name: Heavy Pick Axe
+  keywords:
+  - Hand Weapon
+  weight: 1
+  hands: 2
+  upgrade_slots: 2
+  price: 650
+  text: Your Melee Attacks use the D8 To Hit (6, 7, or 8 count as a Critical Hit).
+    Your Combat Hits are +1 Damage. Requires Strength 4 or higher to use.
+
+hidden_dagger:
+  name: Hidden Dagger
+  keywords:
+  - Blade
+  weight: 0
+  hands: 0
+  upgrade_slots: 0
+  price: 300
+  restriction: Stealth
+  text: 'Use any time during your Move. Free Attack (Once per Turn): Do 1 automatic
+    Wound, ignoring Defense, to an adjacent model.'
+
+hold_out_pistol:
+  name: Hold-Out Pistol
+  keywords:
+  - Gun
+  - Pistol
+  - Light
+  weight: 1
+  hands: 0
+  upgrade_slots: 1
+  price: 200
+  restriction: Performer
+  text: Free Attack (Once per Fight). Range 3, Shots 1. Critical Hit on 5 or 6.
+
+holy_book:
+  name: Holy Book
+  keywords:
+  - Book
+  - Holy
+  - Icon
+  weight: 1
+  hands: 1
+  upgrade_slots: 1
+  price: 300
+  restriction: Holy
+  modifiers:
+    combat: 1
+  text: "+1 Faith. +1 Combat."
+
+hunting_rifle:
+  name: Hunting Rifle
+  keywords:
+  - Gun
+  - Rifle
+  weight: 1
+  hands: 2
+  upgrade_slots: 3
+  price: 350
+  text: Range 12, Shots 1. Damage +2.
+
+indian_hatchet:
+  name: Indian Hatchet
+  keywords:
+  - Hand Weapon
+  - Tribal
+  weight: 1
+  hands: 1
+  upgrade_slots: 2
+  price: 250
+  restriction: Tribal, Traveler, or Frontier
+  text: Your Combat Hits are +1 Damage.
+
+kama_knives:
+  name: Kama Knives
+  keywords:
+  - Hand Weapon
+  weight: 1
+  hands: 1
+  upgrade_slots: 2
+  price: 600
+  restriction: Stealth
+  text: Your Combat Hits treat Enemy Defense higher than 2 as only 2. If equipped
+    as two-handed, you are +1 Initiative.
+
+lasso:
+  name: Lasso
+  keywords:
+  - Rope
+  weight: 0
+  hands: 0
+  upgrade_slots: 0
+  price:
+  restriction: Cowboy
+  text: Limit 1. Once per Fight, at any time, choose an Enemy within Range 5 and Line
+    of Sight to 'Rope' with the Lasso. While Roped, that Enemy may not move and is
+    -1 Combat and -1 Defense. At the start of each of that Enemy's Activations, make
+    a Strength 5+ test to keep it Roped (or 6+ if Large, or 6+ with 2 successes if
+    Extra Large or bigger). Enemies with an ability that lets them move through other
+    models automatically break free. If passed, the Enemy remains Roped. If failed,
+    it is released.
+
+marshal_badge:
+  name: Marshal Badge
+  keywords:
+  - Law
+  - Icon
+  weight: 0
+  hands: 0
+  upgrade_slots: 0
+  price:
+  restriction: Law
+  text: Once per Adventure, give all Heroes +2 Shots with a Gun or +2 Combat (they
+    choose) during their next Activation.
+
+miners_canteen:
+  name: Miner's Canteen
+  keywords:
+  - Container
+  weight: 1
+  hands: 0
+  upgrade_slots: 0
+  price: 350
+  restriction: Frontier Heroes
+  text: Once per Adventure, Heal 2D6 Wounds or 2D6 Sanity Damage.
+
+monk_staff:
+  name: Monk Staff
+  keywords:
+  - Hand Weapon
+  - Holy
+  weight: 1
+  hands: 1
+  upgrade_slots: 3
+  price: 400
+  restriction: Holy
+  text: At the end of each turn, you may Heal 1 Wound from every other adjacent Hero.
+    If equipped as two-handed, your Combat Hits may use the D8 for Damage.
+
+ninjato:
+  name: Ninjatō
+  keywords:
+  - Hand Weapon
+  - Blade
+  weight: 1
+  hands: 1
+  upgrade_slots: 2
+  price: 250
+  restriction: Stealth
+  text: Your Combat Hits are Critical Hits on To Hit rolls of 5+.
+
+outlaw_club:
+  name: Outlaw Club
+  keywords:
+  - Hand Weapon
+  weight: 1
+  hands: 1
+  upgrade_slots: 2
+  price: 250
+  restriction: Outlaw
+  text: Your Combat Hits are +1 Damage against Medium Size or smaller Enemies. Gain
+    $10 any time you kill an Enemy.
+
+outlaw_pistol:
+  name: Outlaw Pistol
+  keywords:
+  - Gun
+  - Pistol
+  weight: 1
+  hands: 1
+  upgrade_slots: 3
+  price: 150
+  restriction: Outlaw
+  text: Range 5, Shots 3. May only get Critical Hits against adjacent targets.
+
+parasol:
+  name: Parasol
+  keywords:
+  - Hand Weapon
+  - Parasol
+  weight: 1
+  hands: 1
+  upgrade_slots: 2
+  price: 250
+  restriction: Performer
+  text: Once per Turn, you may Re-roll a single failed Defense or Escape roll. Ignore
+    Weather effects.
+
+peacekeeper_pistol:
+  name: Peacekeeper Pistol
+  keywords:
+  - Gun
+  - Pistol
+  - Law
+  weight: 1
+  hands: 1
+  upgrade_slots: 1
+  price: 250
+  restriction: Law
+  text: Range 6, Shots 3.
+
+pistol:
+  name: Pistol
+  keywords:
+  - Gun
+  - Pistol
+  weight: 1
+  hands: 1
+  upgrade_slots: 2
+  price: 100
+  text: Range 6, Shots 2.
+
+roku_demon_bag:
+  name: Roku Demon Bag
+  keywords:
+  - Magik
+  - Container
+  weight: 0
+  hands: 0
+  upgrade_slots: 0
+  price: 500
+  restriction: Magik
+  text: At the start of each Adventure, remove any Tokens on this Item, then place
+    D6 Arcane Powder Tokens here. You may discard Arcane Powder Tokens from here to
+    add +1 each to the Casting Total of a Spell you are Casting.
+
+sacred_bell:
+  name: Sacred Bell
+  keywords:
+  - Holy
+  - Icon
+  weight: 0
+  hands: 0
+  upgrade_slots: 0
+  price: 500
+  restriction: Holy
+  text: Once per Adventure, you and all Heroes on your Map Tile count as having a
+    Cover 3+ save against ALL Attacks/Damage Sources, until the end of the turn.
+
+samurai_armor:
+  name: Samurai Armor
+  keywords:
+  - Clothing
+  - Torso
+  weight: 1
+  hands: 0
+  upgrade_slots: 2
+  price: 500
+  restriction: Samurai
+  body_parts:
+  - chest
+  modifiers:
+    health: 2
+    initiative: -1
+  text: Armor 5+. +2 Health. -1 Initiative.
+
+samurai_helmet:
+  name: Samurai Helmet
+  keywords:
+  - Clothing
+  - Hat
+  weight: 1
+  hands: 0
+  upgrade_slots: 1
+  price: 300
+  restriction: Samurai
+  body_parts:
+  - head
+  text: Once per turn, when you kill an Enemy, gain 1 Fury.
+
+shaman_staff:
+  name: Shaman Staff
+  keywords:
+  - Icon
+  - Magik
+  - Hand Weapon
+  weight: 1
+  hands: 1
+  upgrade_slots: 2
+  price: 450
+  restriction: Magik
+  dark_stone: 1
+  text: "+1 Magik. Once per turn, you may attempt to cancel a Darkness card as it
+    is played. Roll a D6. On the roll of 5 or 6, the card is canceled. Otherwise,
+    take Peril Die Sanity Damage, ignoring Willpower."
+
+shotgun:
+  name: Shotgun
+  keywords:
+  - Gun
+  - Shotgun
+  weight: 1
+  hands: 2
+  upgrade_slots: 1
+  price: 300
+  text: Range 5, Shots 1. Uses the D8 To Hit and for Damage (6, 7, or 8 count as a
+    Critical Hit).
+
+shoulder_tattoo:
+  name: Shoulder Tattoo
+  keywords:
+  - Tattoo
+  weight: 0
+  hands: 0
+  upgrade_slots: 0
+  price:
+  restriction: Outlaw
+  modifiers:
+    health: 2
+  text: "+2 Health. Once per Adventure, Fully Heal your Health. This Item may not
+    be discarded, traded, or lost in any way."
+
+shuriken:
+  name: Shuriken
+  keywords:
+  - Shuriken
+  weight: 0
+  hands: 0
+  upgrade_slots: 0
+  price: 300
+  restriction: Stealth
+  text: Free Attack (Once per Fight). Range 5, Shots 2. May be used at any time during
+    your Move, but not while adjacent to Enemies.
+
+soldiers_armor:
+  name: Soldier's Armor
+  keywords:
+  - Clothing
+  - Torso
+  weight: 1
+  hands: 0
+  upgrade_slots: 1
+  price: 400
+  body_parts:
+  - chest
+  modifiers:
+    health: 2
+  text: Armor 6+. +2 Health.
+
+sumo_mawashi:
+  name: Sumo Mawashi
+  keywords:
+  - Clothing
+  - Pants
+  weight: 1
+  hands: 0
+  upgrade_slots: 2
+  price: 250
+  restriction: Large Size
+  body_parts:
+  - legs
+  text: Whenever you kill an Enemy, Recover a Grit on the D6 roll of 5 or 6.
+
+tribal_shield:
+  name: Tribal Shield
+  keywords:
+  - Jargono
+  - Shield
+  - Tribal
+  weight: 1
+  hands: 1
+  upgrade_slots: 0
+  price: 650
+  restriction: Tribal
+  text: Armor 5+.
+
+trusty_pistol:
+  name: Trusty Pistol
+  keywords:
+  - Gun
+  - Pistol
+  weight: 1
+  hands: 1
+  upgrade_slots: 2
+  price: 600
+  restriction: Frontier Heroes
+  text: Range 6, Shots equal to the Hero's Agility.
+
+trusty_trench_pistol:
+  name: Trusty Trench Pistol
+  keywords:
+  - Trederra
+  - Gun
+  - Pistol
+  weight: 1
+  hands: 1
+  upgrade_slots: 2
+  price: 250
+  text: Range 5, Shots 2. Damage +1.
+
+veterans_breath_mask:
+  name: Veteran's Breath Mask
+  keywords:
+  - Trederra
+  - Clothing
+  - Face
+  weight: 0
+  hands: 0
+  upgrade_slots: 0
+  price: 500
+  body_parts:
+  - face
+  text: Any time you would take a Corruption Point or gain a Poison marker, roll a
+    D6. Ignore it on the roll of 5+.
+
+wanderers_katana:
+  name: Wanderer's Katana
+  keywords:
+  - Blade
+  - Hand Weapon
+  weight: 1
+  hands: 2
+  upgrade_slots: 2
+  price: 400
+  text: "+2 Max Fury. Once per turn, you may spend 3 Fury to add +D3 Damage to one
+    of your Combat Hits."
+
+warlords_katana:
+  name: Warlord's Katana
+  keywords:
+  - Blade
+  - Hand Weapon
+  weight: 1
+  hands: 1
+  upgrade_slots: 2
+  price: 275
+  text: Once per turn, you may ignore an Enemy's Defense and Armor for a single Combat
+    Hit.
+
+warriors_katana:
+  name: Warrior's Katana
+  keywords:
+  - Hand Weapon
+  - Blade
+  weight: 1
+  hands: 2
+  upgrade_slots: 2
+  price: 400
+  modifiers:
+    combat: 1
+  text: "+1 Combat. Once per turn, spend 2 Fury to add +1 Damage to one of your Combat
+    Hits."
+
+worn_trench_coat:
+  name: Worn Trench Coat
+  keywords:
+  - Trederra
+  - Clothing
+  - Coat
+  weight: 1
+  hands: 0
+  upgrade_slots: 2
+  price: 400
+  body_parts:
+  - coat
+  modifiers:
+    health: 2
+    corrupt_resist: 2
+  text: "+2 Health. While equipped, your Corruption Resistance is increased by 2."

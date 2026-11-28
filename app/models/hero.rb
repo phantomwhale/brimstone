@@ -246,6 +246,17 @@ class Hero < ApplicationRecord
   def weight_capacity_remaining
     weight_capacity - total_item_weight
   end
+
+  # Give the hero their class's starting gear cards, equipping each one that
+  # still fits (hands and body parts) in card order.
+  def add_starting_gear!
+    StartingGear.item_attributes_for(hero_class).each do |attributes|
+      modifiers = attributes.delete(:modifiers)
+      item = items.create!(attributes)
+      item.create_adjustment!(hero: self, title: item.name, active: true, modifiers:) if modifiers.any?
+      item.equip!
+    end
+  end
   
   private
   

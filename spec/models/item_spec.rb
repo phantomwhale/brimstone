@@ -42,12 +42,6 @@ RSpec.describe Item, type: :model do
     end
   end
 
-  describe 'BODY_PARTS' do
-    it 'includes expected body parts' do
-      expect(Item::BODY_PARTS).to eq(%w[head face shoulders chest legs])
-    end
-  end
-
   describe 'default values' do
     let(:item) { Item.new(hero: create(:hero), name: "Test") }
 

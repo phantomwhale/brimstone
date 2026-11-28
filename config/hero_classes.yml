@@ -871,6 +871,7 @@ drifter:
   - Strange
   starting_items:
   - Trusty Pistol
+  starting_cards:
   - "Starting Upgrade: Drifter's Secret"
   abilities:
     starting_abilities:
@@ -1287,6 +1288,7 @@ gambler:
     fortune: 3
   starting_items:
   - Pistol
+  starting_cards:
   - "Gambling Trick: Fortune's Favor"
   abilities:
     starting_abilities:
@@ -2752,7 +2754,8 @@ outlaw:
   - Outlaw
   - Showman
   starting_items:
-  - "2 Outlaw Pistols"
+  - Outlaw Pistol
+  - Outlaw Pistol
   - Bandana
   abilities:
     starting_abilities:
@@ -2962,6 +2965,7 @@ preacher:
     faith: 2
   starting_items:
   - Holy Book
+  starting_cards:
   - "Blessing Sermon: Faith Healing"
   abilities:
     starting_abilities:
@@ -4428,7 +4432,7 @@ us_marshal:
   - Traveler
   starting_items:
   - Shotgun
-  - US Marshal Badge
+  - Marshal Badge
   abilities:
     starting_abilities: {}
     skill_trees:
@@ -4821,6 +4825,7 @@ sorceress:
     mana: 4
   starting_items:
   - Roku Demon Bag
+  starting_cards:
   - "Starting Upgrade: Elemental Blast"
   abilities:
     starting_abilities:
