@@ -1,0 +1,436 @@
+# 2D6 "Leveling Up" Upgrade Bonus charts from each class details page
+# (reference/TTS-files Class Details tiles). Icons are spelled out: the Peril
+# Die as "Peril Die", the anvil as "Weight".
+
+assassin:
+  2: Assassination Target - Once per Adventure, choose an Enemy model at the start
+    of a Fight. If you kill that model, gain double the XP for the killing Hit. If
+    you have this multiple times, must choose different models for each.
+  3: "+1 Initiative"
+  4: "+1 Move"
+  5: "+1 Strength or +1 Agility. Also, gain +D6 Health/Sanity (any mix)"
+  6: "+1 Cunning or +1 Spirit. Also, gain +D6 Sanity"
+  7: "+2 Health and +2 Sanity"
+  8: "+1 Luck or +1 Lore. Also, gain +D6 Sanity"
+  9: "+Peril Die Health"
+  10: "+1 Max Grit"
+  11: "+1 Initiative"
+  12: "+2 Corruption Resistance"
+
+bandido:
+  2: Vendetta - Choose a specific Enemy Type (Tentacles, Stranglers, etc). From now
+    on, any time you collect XP from that Enemy Type, collect an extra +10 XP.
+  3: "+1 Combat"
+  4: "+1 Initiative"
+  5: "+1 Strength. Also, gain +D6 Health/Sanity (any mix)"
+  6: "+1 Cunning or +1 Agility. Also, gain +D6 Health"
+  7: "+D6 Health and +3 Sanity"
+  8: "+1 Lore or +1 Luck. Also, gain +D6 Sanity"
+  9: "+2 Side Bag Token Capacity."
+  10: "+1 Initiative"
+  11: "+1 Combat"
+  12: Cunnin’ Plan - When Holding Up the Outpost Bank in Town, you now steal +$50
+    for every 5+ rolled.
+
+cowboy:
+  2: Frontier Vendetta - Choose an Enemy Keyword (Demon, Undead, etc). From now on,
+    any time you collect XP from those Enemies, collect an extra +10 XP.
+  3: "+1 Strength"
+  4: "+1 Initiative"
+  5: "+1 Agility or +1 Luck. Also, gain +D6 Sanity"
+  6: "+1 Cunning or +1 Spirit. Also, gain +D6 Health/Sanity (any mix)"
+  7: "+D6 Health and +D6 Sanity"
+  8: "+1 Lore or +1 Spirit. Also, gain +D6 Health/Sanity (any mix)"
+  9: "+2 Side Bag Token Capacity. Also, gain +D6 Health"
+  10: "+1 Max Grit"
+  11: "+1 Strength"
+  12: Dark Stone Resistance - You can now hold 2 more Corruption Points before getting
+    a Mutation.
+
+dark_stone_shaman:
+  2: Ancient Rivals - You are +1 Damage on all Attacks against Void Enemies, and any
+    time you collect XP from a Void Enemy, collect an extra +5 XP.
+  3: "+1 Strength"
+  4: "+1 Move"
+  5: "+1 Agility. Also, gain +D6 Sanity"
+  6: "+1 Lore or +1 Spirit. Also, gain +D6 Health/Sanity (any mix)"
+  7: "+D6 Health and +D6 Sanity"
+  8: "+1 Cunning or +1 Luck. Also, gain +D6 Health/Sanity (any mix)"
+  9: "+2 Side Bag Token Capacity. Also, gain +D6 Health"
+  10: "+1 Max Grit"
+  11: "+1 Initiative"
+  12: Dark Stone Resistance - You can now hold 2 more Corruption Points before getting
+    a Mutation.
+
+drifter:
+  2: Grizzled by Time - At the end of every successful Mission, roll a D6. On the
+    roll of 5+, you gain +1 Health.
+  3: "+1 Agility"
+  4: "+1 Initiative"
+  5: "+1 Strength. Also, gain +2 Sanity"
+  6: "+1 Cunning or +1 Spirit. Also, gain +D6 Health"
+  7: "+3 Health"
+  8: "+1 Lore or +1 Luck. Also, gain +D6 Health"
+  9: "+2 Side Bag Token Capacity. Also, gain +2 Sanity"
+  10: "+1 Max Grit"
+  11: "+1 Agility"
+  12: Dark Stone Resistance - You can now hold 2 more Corruption Points before getting
+    a Mutation.
+
+frontier_doc:
+  2: Doc’s Specialty - Choose another Hero Class. From now on, any time you Heal Wounds
+    from a Hero of that Class, Heal an extra +1 Wound and +1 Sanity Damage from them.
+  3: "+1 Initiative"
+  4: "+1 Strength"
+  5: "+1 Move. Also, gain +D8 Sanity"
+  6: "+1 Luck or +1 Spirit. Also, gain +D6 Health"
+  7: "+2D6 Health/Sanity (any mix)"
+  8: "+1 Lore or +1 Agility. Also, gain +D6 Sanity"
+  9: "+2 Side Bag Token Capacity. Also, gain +D8 Health"
+  10: "+1 Max Grit"
+  11: Dark Stone Resistance - You can now hold 2 more Corruption Points before getting
+    a Mutation.
+  12: Explorer’s Notes - Choose an OtherWorld. From now on, any time you collect XP
+    in that world, collect an extra +5 XP.
+
+gambler:
+  2: 'Of Many Talents - At the start of each Adventure, choose one of the following
+    Keywords to have until the end of that Adventure/Town Stay: Traveler, Frontier,
+    Outlaw, Soldier, Strange'
+  3: "+1 Cunning"
+  4: "+1 Initiative"
+  5: "+1 Strength. Also, gain +D6 Health/Sanity (any mix)"
+  6: "+1 Move or +1 Spirit. Also, gain +D6 Health"
+  7: "+D6 Health and +D6 Sanity"
+  8: "+1 Move or +1 Lore. Also, gain +D6 Sanity"
+  9: "+2 Side Bag Token Capacity. Also, gain +D6 Health"
+  10: "+1 Max Grit"
+  11: "+1 Luck"
+  12: Dark Stone Resistance - You can now hold 2 more Corruption Points before getting
+    a Mutation.
+
+geisha:
+  2: Hired Kill - Once per Adventure, choose an Enemy model at the start of a Fight.
+    If you kill that model, gain D6 x $50.
+  3: "+1 Initiative"
+  4: "+1 Move"
+  5: "+1 Strength or +1 Cunning. Also, gain +D6 Health/Sanity (any mix)"
+  6: "+1 Agility or +1 Spirit. Also, gain +D6 Sanity"
+  7: "+3 Health and +3 Sanity"
+  8: "+1 Luck or +1 Lore. Also, gain +D6 Sanity"
+  9: "+Peril Die Health"
+  10: "+1 Max Grit"
+  11: "+2 Corruption Resistance"
+  12: Fame - Once per Town Stay, Re-roll any single die.
+
+gunslinger:
+  2: Vendetta - Choose a specific Enemy Type (Tentacles, Stranglers, etc). From now
+    on, any time you collect XP from that Enemy Type, collect an extra +10 XP.
+  3: "+D6 Health"
+  4: "+1 Move"
+  5: "+1 Strength or +1 Initiative. Also, gain +D6 Sanity"
+  6: "+1 Cunning or +1 Spirit. Also, gain +D6 Sanity"
+  7: "+2 Health and +2 Sanity"
+  8: "+1 Lore or +1 Luck. Also, gain +D6 Sanity"
+  9: "+1 Side Bag Token Capacity. Also, gain +D6 Sanity"
+  10: "+1 Max Grit"
+  11: "+D6 Health"
+  12: Dark Stone Resistance - You can now hold 2 more Corruption Points before getting
+    a Mutation.
+
+indian_scout:
+  2: Vendetta - Choose a specific Enemy Type (Tentacles, HellBats, etc). From now
+    on, any time you collect XP from that Enemy Type, collect an extra +10 XP.
+  3: "+1 Max Grit"
+  4: "+1 Move"
+  5: "+1 Strength or +1 Agility. Also, gain +2 Health or +2 Sanity"
+  6: "+1 Cunning or +1 Spirit. Also, gain +2 Health or +2 Sanity"
+  7: "+3 Health and +3 Sanity"
+  8: "+1 Lore or +1 Luck. Also, gain +2 Health or +2 Sanity"
+  9: "+2 Side Bag Token Capacity"
+  10: "+1 Move"
+  11: "+1 Max Grit"
+  12: Dark Stone Resistance - You can now hold 2 more Corruption Points before getting
+    a Mutation.
+
+jargono_native:
+  2: Fighting Style - Choose a Specific Enemy Type (HellBats, Trederran Raiders, etc).
+    From now on, you take 1 less Damage from any Attack made by an Enemy of that Type
+    (minimum of 1).
+  3: "+1 Strength"
+  4: "+1 Move"
+  5: "+1 Lore or +1 Luck. Also, gain +D6 Health"
+  6: "+1 Cunning or +1 Spirit. Also, gain +D6 Health/Sanity (any mix)"
+  7: "+D6 Health and +D6 Sanity"
+  8: "+1 Lore or +1 Agility. Also, gain +D6 Health/Sanity (any mix)"
+  9: "+2 Side Bag Token Capacity. Also, gain +D6 Sanity"
+  10: "+1 Max Grit"
+  11: "+1 Initiative"
+  12: Dark Stone Resistance - You can now hold 2 more Corruption Points before getting
+    a Mutation.
+
+lawman:
+  2: Vendetta - Choose a specific Enemy Type (Tentacles, HellBats, etc). From now
+    on, any time you collect XP from that Enemy Type, collect an extra +10 XP.
+  3: "+1 Combat"
+  4: "+1 Move"
+  5: "+1 Strength or +1 Agility. Also, gain +D6 Health/Sanity (any mix)"
+  6: "+1 Cunning or +1 Spirit. Also, gain +D6 Health/Sanity (any mix)"
+  7: "+D6 Health and +D6 Sanity"
+  8: "+1 Lore or +1 Luck. Also, gain +D6 Health/Sanity (any mix)"
+  9: "+1 Side Bag Token Capacity. Also, gain +D6 Health/Sanity (any mix)"
+  10: "+1 Max Grit"
+  11: "+1 Initiative"
+  12: Dark Stone Resistance - You can now hold 2 more Corruption Points before getting
+    a Mutation.
+
+orphan:
+  2: Hardened by the World - You are now +1 Damage on your To Hit rolls of 6+.
+  3: "+D6 Health"
+  4: "+1 Initiative"
+  5: "+1 Strength or +1 Luck. Also, gain +D6 Sanity"
+  6: "+1 Cunning or +1 Agility. Also, gain +D6 Sanity"
+  7: "+2 Health and +2 Sanity"
+  8: "+1 Lore or +1 Spirit. Also, gain +D6 Sanity"
+  9: "+1 Side Bag Token Capacity. Also, gain +D6 Sanity"
+  10: "+1 Max Grit"
+  11: "+D6 Health"
+  12: Dark Stone Resistance - You can now hold 2 more Corruption Points before getting
+    a Mutation.
+
+outlaw:
+  2: Wanted Posters - You’ve made a habit of collecting Wanted Posters of yourself
+    and spreading them around to increase your legend! Once per Adventure, while in
+    an Otherworld, use 1 Grit to pin up a Wanted Poster of yourself to gain Peril
+    Die x 10XP.
+  3: "+D6 Health"
+  4: "+1 Initiative"
+  5: "+1 Strength or +1 Luck. Also, gain +D6 Sanity"
+  6: "+1 Cunning or +1 Agility. Also, gain +D6 Sanity"
+  7: "+2 Health and +2 Sanity"
+  8: "+1 Lore or +1 Spirit. Also, gain +D6 Sanity"
+  9: "+1 Side Bag Token Capacity. Also, gain +D6 Sanity"
+  10: "+1 Max Grit"
+  11: "+D6 Health"
+  12: Dark Stone Resistance - You can now hold 2 more Corruption Points before getting
+    a Mutation.
+
+preacher:
+  2: 'Crush the Forsaken - Choose from: Undead, Demon, or Void. From now on, any time
+    you collect XP from that kind of Enemy, collect an extra +5 XP.'
+  3: "+1 Initiative"
+  4: "+1 Move"
+  5: "+1 Strength or +1 Agility. Also, gain +D6 Health/Sanity (any mix)"
+  6: "+1 Spirit. Also, gain +D6 Sanity"
+  7: "+D6 Health and +D6 Sanity"
+  8: "+1 Lore. Also, gain +D6 Health"
+  9: "+1 Side Bag Token Capacity. Also, gain +D6 Health/Sanity (any mix)"
+  10: "+1 Max Grit"
+  11: "+1 Initiative"
+  12: Keep the Faith - You may choose one Injury/Mutation/Madness to immediately Heal.
+    If you have none, gain +1 Faith.
+
+prospector:
+  2: Miner’s Vendetta - Choose an Enemy Keyword (Demon, Undead, etc). From now on,
+    any time you collect XP from those Enemies, collect an extra +10 XP.
+  3: "+1 Initiative"
+  4: "+1 Move"
+  5: "+1 Strength and +1 Luck. Also, gain +D6 Sanity"
+  6: "+1 Cunning or +1 Spirit. Also, gain +D6 Health/Sanity (any mix)"
+  7: "+D6 Health and +D6 Sanity"
+  8: "+1 Lore or +1 Agility. Also, gain +D6 Health/Sanity (any mix)"
+  9: "+2 Side Bag Token Capacity. Also, gain +D6 Health"
+  10: "+1 Max Grit"
+  11: "+1 Initiative"
+  12: Dark Stone Resistance - You can now hold 2 more Corruption Points before getting
+    a Mutation.
+
+rancher:
+  2: Vendetta - Choose a specific Enemy Type (Tentacles, HellBats, etc). From now
+    on, any time you collect XP from that Enemy Type, collect an extra +10 XP.
+  3: "+1 Combat"
+  4: "+1 Move"
+  5: "+1 Strength or +1 Agility. Also, gain +D6 Health/Sanity (any mix)"
+  6: "+1 Cunning or +1 Spirit. Also, gain +D6 Health/Sanity (any mix)"
+  7: "+D6 Health and +D6 Sanity"
+  8: "+1 Lore or +1 Luck. Also, gain +D6 Health/Sanity (any mix)"
+  9: "+1 Max Grit"
+  10: "+1 Initiative"
+  11: "+1 Max Grit or +1 Initiative"
+  12: Dark Stone Resistance - You can now hold 2 more Corruption Points before getting
+    a Mutation.
+
+saloon_girl:
+  2: Vendetta - Choose a specific Enemy Type (Tentacles, Stranglers, etc). From now
+    on, any time you collect XP from that Enemy Type, collect an extra +10 XP.
+  3: "+1 Initiative"
+  4: "+1 Move"
+  5: "+1 Strength or +1 Agility. Also, gain +D6 Health/Sanity (any mix)"
+  6: "+1 Cunning or +1 Lore. Also, gain +D6 Health"
+  7: "+3 Health and +3 Sanity"
+  8: "+1 Luck or +1 Lore. Also, gain +D6 Sanity"
+  9: Dark Stone Resistance - You can now hold 2 more Corruption Points before getting
+    a Mutation.
+  10: "+1 Max Grit"
+  11: "+1 Initiative"
+  12: "+1 Combat"
+
+samurai_warrior:
+  2: Honorable Vendetta - Choose an Enemy Keyword (Demon, Undead, etc). From now on,
+    any time you collect XP from those Enemies, collect an extra +10 XP.
+  3: "+1 Max Fury"
+  4: "+1 Move"
+  5: "+1 Strength or +1 Agility. Also, gain +D6 Health/Sanity (any mix)"
+  6: "+1 Cunning or +1 Spirit. Also, gain +D6 Health/Sanity (any mix)"
+  7: "+D6 Health and +D6 Sanity"
+  8: "+1 Lore or +1 Luck. Also, gain +D6 Health/Sanity (any mix)"
+  9: "+2 Side Bag Token Capacity. Also, gain +D6 Health/Sanity (any mix)"
+  10: "+1 Max Grit"
+  11: "+1 Initiative"
+  12: "+2 Corruption Resistance."
+
+soldier:
+  2: Battlefield Rivalry - Choose an Enemy Keyword (Demon, Undead, etc). From now
+    on, any time you kill one of those Enemies, Heal 1 Wound or Sanity.
+  3: "+1 Move"
+  4: "+2 Side Bag Token Capacity. Also, gain +D6 Health/Sanity (any mix)"
+  5: "+1 Strength or +1 Luck. Also, gain +D6 Health/Sanity (any mix)"
+  6: "+1 Cunning or +1 Lore. Also, gain +D6 Health/Sanity (any mix)"
+  7: "+D6 Health and +D6 Sanity"
+  8: "+1 Agility or +1 Spirit. Also, gain +D6 Health/Sanity (any mix)"
+  9: "+2 Side Bag Token Capacity. Also, gain +D6 Health/Sanity (any mix)"
+  10: "+1 Max Grit"
+  11: "+1 Initiative"
+  12: "+2 Corruption Resistance"
+
+traveling_monk:
+  2: Sacred Vow - Choose an Enemy Keyword (Demon, Undead, etc). From now on, any time
+    you kill an Enemy with that Keyword, collect an extra +10 XP and Heal 1 Wound
+    (or +20 XP and Heal D3 Wounds if Large Size or bigger).
+  3: "+1 Initiative"
+  4: "+1 Move"
+  5: "+1 Strength or +1 Agility. Also, gain +D6 Health/Sanity (any mix)"
+  6: "+1 Cunning or +1 Lore. Also, gain +D6 Health"
+  7: "+D6 Health and +D6 Sanity"
+  8: "+1 Lore or +1 Luck. Also, gain +D6 Sanity"
+  9: "+2 Side Bag Token Capacity."
+  10: "+2 Corruption Resistance"
+  11: "+1 Max Ki"
+  12: Sacred Duty - Once per Adventure, Recover 1 Grit.
+
+us_marshal:
+  2: Vendetta - Choose a specific Enemy Type (Tentacles, Stranglers, etc). From now
+    on, any time you collect XP from that Enemy Type, collect an extra +10 XP.
+  3: "+1 Combat"
+  4: "+1 Move"
+  5: "+1 Strength or +1 Agility. Also, gain +D6 Health/Sanity (any mix)"
+  6: "+1 Cunning or +1 Spirit. Also, gain +D6 Health/Sanity (any mix)"
+  7: "+D6 Health and +D6 Sanity"
+  8: "+1 Lore or +1 Luck. Also, gain +D6 Health/Sanity (any mix)"
+  9: "+1 Side Bag Token Capacity. Also, gain +D6 Health/Sanity (any mix)"
+  10: "+1 Max Grit"
+  11: "+1 Initiative"
+  12: Dark Stone Resistance - You can now hold 2 more Corruption Points before getting
+    a Mutation.
+
+wandering_samurai:
+  2: Honorable Vendetta - Choose an Enemy Keyword (Demon, Undead, etc). From now on,
+    any time you collect XP from those Enemies, collect an extra +10 XP.
+  3: "+1 Max Fury"
+  4: "+1 Move"
+  5: "+1 Strength and +1 Lore. Also, gain +D6 Sanity"
+  6: "+1 Cunning or +1 Spirit. Also, gain +D6 Health/Sanity (any mix)"
+  7: "+D6 Health and +D6 Sanity"
+  8: "+1 Agility or +1 Luck. Also, gain +D6 Health/Sanity (any mix)"
+  9: "+2 Side Bag Token Capacity. Also, gain +D6 Health"
+  10: "+1 Max Grit"
+  11: "+1 Initiative"
+  12: Dark Stone Resistance - You can now hold 2 more Corruption Points before getting
+    a Mutation.
+
+sorceress:
+  2: Touched by the Void - Each time the Darkness marker on the Depth Track crosses
+    into a new Stage, heal D6 Wounds and take 1 Corruption Hit.
+  3: Arcane Powder - Start each Adventure with +1 Arcane Powder Token in your Roku
+    Demon Bag.
+  4: "+1 Move"
+  5: "+1 Strength or +1 Initiative. Also, gain +D6 Health"
+  6: "+1 Cunning or +1 Agility. Also, gain +D6 Sanity"
+  7: "+3 Health and +1 Sanity"
+  8: "+1 Spirit or +1 Luck. Also, gain +D6 Sanity"
+  9: "+2 Side Bag Token Capacity. Also, gain +D6 Health"
+  10: "+1 Max Grit"
+  11: "+2 Corruption Resistance"
+  12: Dragon Spirit - Once per Adventure, add +2 Damage to one of your Hits.
+
+daimyo:
+  2: Honorable Vendetta - Choose an Enemy Keyword (Demon, Undead, etc). From now on,
+    any time you collect XP from those Enemies, collect an extra +10 XP.
+  3: "+1 Max Fury"
+  4: "+1 Move"
+  5: "+1 Strength or +1 Cunning. Also, gain +D6 Sanity"
+  6: "+1 Spirit or +1 Agility. Also, gain +D6 Health/Sanity (any mix)"
+  7: "+D6 Health and +D6 Sanity"
+  8: "+1 Lore or +1 Luck. Also, gain +D6 Health/Sanity (any mix)"
+  9: "+2 Side Bag Token Capacity. Also, gain +D6 Health"
+  10: "+1 Max Grit"
+  11: "+1 Initiative"
+  12: "+2 Corruption Resistance"
+
+sumo:
+  2: Honorable Vendetta - Choose an Enemy Keyword (Demon, Undead, etc). From now on,
+    any time you collect XP from those Enemies, collect an extra +10 XP.
+  3: "+1 Max Grit"
+  4: "+2 Side Bag Token Capacity. Also, gain +D6 Sanity"
+  5: "+1 Strength. Also, gain +D6 Sanity"
+  6: "+1 Cunning or +1 Agility. Also, gain Peril Die Health"
+  7: "+D6 Health and +D6 Sanity"
+  8: "+1 Lore or +1 Luck. Also, gain Peril Die Health"
+  9: "+2 Side Bag Token Capacity"
+  10: "+1 Max Grit"
+  11: "+2 Corruption Resistance"
+  12: You may carry 1 extra Weight.
+
+trederran_veteran:
+  2: Dark Stone Hunter - Any time you gain 1 or more Dark Stone, you may gain 1 extra.
+  3: "+1 Corruption Resistance"
+  4: "+1 Move"
+  5: "+1 Strength or +1 Cunning. Also, gain +D6 Sanity"
+  6: "+1 Lore or +1 Spirit. Also, gain +D6 Sanity"
+  7: "+3 Health and +3 Sanity"
+  8: "+1 Agility or +1 Spirit. Also, gain +D6 Health"
+  9: "+1 Initiative"
+  10: "+1 Max Grit"
+  11: "+2 Side Bag Token Capacity"
+  12: Personalized Gear - Choose any Item you have to gain an extra Upgrade Slot (Limit
+    once per Item).
+
+enforcer:
+  2: Proud Scars - Every time you successfully remove an Injury, Mutation, or Parasite
+    roll a D6. On the roll of 5+, gain 1 Sanity.
+  3: "+2 Side Bag Token Capacity."
+  4: "+1 Move"
+  5: "+1 Spirit or +1 Agility. Also, gain +D3 Sanity"
+  6: "+1 Cunning or +1 Lore. Also, gain +D6 Health"
+  7: "+D6 Health and 2 Sanity"
+  8: "+1 Lore or +1 Luck. Also, gain +D3 Sanity"
+  9: Tribute - At the start of every Town Stay, gain D6 x $10.
+  10: "+2 Side Bag Token Capacity."
+  11: "+1 Initiative"
+  12: You may carry 1 extra Weight.
+
+kitsune:
+  2: Guardian Traveler - Choose an OtherWorld. While in that OtherWorld, you are +1
+    Move and +1 Lore.
+  3: "+2 Corruption Resistance"
+  4: "+1 Move"
+  5: "+1 Strength or +1 Initiative. Also, gain D3+1 Health"
+  6: "+1 Cunning or +1 Agility. Also, gain D3+1 Sanity"
+  7: "+D8 Health/Sanity (any mix)"
+  8: "+1 Cunning or +1 Lore. Also, gain D3+1 Health"
+  9: "+2 Side Bag Token Capacity. Also, gain D3+1 Sanity"
+  10: "+1 Max Grit"
+  11: "+2 Corruption Resistance"
+  12: Fox Trick - Choose an Enemy Keyword (Demon, Undead, etc). From now on, you take
+    -1 Damage from any Attack made by one of those Enemies (minimum of 1) (Limit once
+    per Keyword).

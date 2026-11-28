@@ -29,6 +29,16 @@ RSpec.describe "Heroes", type: :request do
       get hero_path(hero)
       expect(response.body).to include("Test Hero")
     end
+
+    it "shows the class's resources and 2D6 level-up chart" do
+      samurai = create(:hero, hero_class: "samurai_warrior")
+
+      get hero_path(samurai)
+
+      page = Nokogiri::HTML(response.body)
+      expect(page.css(".class-resources div").map { |r| r.text.squish }).to eq(["Max Fury 6"])
+      expect(page.css(".level-up-chart tr").map { |r| r.text.squish }).to include("3 +1 Max Fury", "10 +1 Max Grit")
+    end
   end
 
   describe "GET /heroes/new" do

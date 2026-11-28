@@ -31,4 +31,21 @@ module HeroClasses
   def self.keywords_for(class_name)
     all.dig(class_name.to_s, 'keywords') || []
   end
+
+  # Class pools such as Mana, Fury or Faith ({ "max_fury" => 6 }).
+  def self.resources_for(class_name)
+    all.dig(class_name.to_s, 'class_resources') || {}
+  end
+
+  # Non-gear cards from the class's starting deck (blessings, tricks, upgrades).
+  def self.starting_cards_for(class_name)
+    all.dig(class_name.to_s, 'starting_cards') || []
+  end
+
+  # 2D6 roll => Upgrade Bonus text from the class's "Leveling Up" chart
+  # (config/level_up_charts.yml); empty when not transcribed.
+  def self.level_up_chart_for(class_name)
+    @level_up_charts ||= YAML.load_file('config/level_up_charts.yml')
+    @level_up_charts[class_name.to_s] || {}
+  end
 end

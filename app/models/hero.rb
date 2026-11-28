@@ -106,6 +106,14 @@ class Hero < ApplicationRecord
     HeroClasses.keywords_for(hero_class)
   end
 
+  def class_resources
+    HeroClasses.resources_for(hero_class)
+  end
+
+  def starting_cards
+    HeroClasses.starting_cards_for(hero_class)
+  end
+
   # ==================
   # Abilities Methods
   # ==================

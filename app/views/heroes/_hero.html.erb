@@ -31,6 +31,28 @@
           <p class="text-center text-sm text-parchment-border italic">No keywords assigned</p>
         <% end %>
       </div>
+      <% if hero.class_resources.any? || hero.starting_cards.any? %>
+        <div class="info-box">
+          <h3 class="info-box-title">Class</h3>
+          <% if hero.class_resources.any? %>
+            <dl class="class-resources">
+              <% hero.class_resources.each do |resource, amount| %>
+                <div>
+                  <dt><%= resource.humanize.titleize %></dt>
+                  <dd><%= amount %></dd>
+                </div>
+              <% end %>
+            </dl>
+          <% end %>
+          <% if hero.starting_cards.any? %>
+            <ul class="starting-cards">
+              <% hero.starting_cards.each do |card| %>
+                <li><%= card %></li>
+              <% end %>
+            </ul>
+          <% end %>
+        </div>
+      <% end %>
     </aside>
 
     <%# Main Stats Area %>
@@ -353,6 +375,22 @@
         </div>
 
         <%= render "hero_abilities/form", hero: hero %>
+
+        <% if (chart = HeroClasses.level_up_chart_for(hero.hero_class)).any? %>
+          <details class="level-up-chart">
+            <summary class="subsection-title">Level-up roll (2D6)</summary>
+            <table>
+              <tbody>
+                <% chart.each do |roll, bonus| %>
+                  <tr>
+                    <th scope="row"><%= roll %></th>
+                    <td><%= bonus %></td>
+                  </tr>
+                <% end %>
+              </tbody>
+            </table>
+          </details>
+        <% end %>
       </section>
 
       <%# Injuries %>

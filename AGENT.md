@@ -20,6 +20,7 @@
 - **WebSockets**: Solid Cable (database-backed Action Cable)
 - **Main resource**: Heroes with extensive attributes (health, sanity, agility, cunning, etc.)
 - **Hero classes**: YAML configuration system in config/hero_classes.yml with 55+ predefined character classes
+- **Card data**: config/starting_gear.yml (class starting gear cards, granted on hero create) and config/level_up_charts.yml (2D6 level-up charts), transcribed from reference/TTS-files
 - **Key files**: app/models/hero.rb, app/controllers/heroes_controller.rb, config/routes.rb
 
 ## Code Style
