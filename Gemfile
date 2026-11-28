@@ -1,9 +1,9 @@
 source "https://rubygems.org"
 
-ruby "3.4.4"
+ruby "4.0.10"
 
-# Rails 8.0
-gem "rails", "~> 8.0.0"
+# Rails 8.1
+gem "rails", "~> 8.1.0"
 
 # Database
 gem "sqlite3", ">= 2.1"
@@ -58,8 +58,8 @@ end
 group :test do
   gem "capybara"
   gem "selenium-webdriver"
-  gem "rspec-rails", "~> 7.0"
+  gem "rspec-rails", "~> 8.1"
   gem "factory_bot_rails"
-  gem "shoulda-matchers", "~> 6.0"
+  gem "shoulda-matchers", "~> 8.0"
   gem "database_cleaner-active_record"
 end

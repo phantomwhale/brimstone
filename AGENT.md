@@ -11,7 +11,7 @@
 - **Background jobs**: `bin/jobs` (runs Solid Queue worker)
 
 ## Architecture
-- **Framework**: Ruby on Rails 8.0 on Ruby 3.4.4
+- **Framework**: Ruby on Rails 8.1 on Ruby 4.0.10
 - **Database**: SQLite3 (stored in `storage/` directory)
 - **Asset Pipeline**: Propshaft (modern, zero-config asset serving)
 - **Frontend**: Tailwind CSS v4, Stimulus, Turbo, Importmaps
