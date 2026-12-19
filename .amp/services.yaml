@@ -1,0 +1,8 @@
+services:
+  web:
+    command: bin/rails server --binding 0.0.0.0 --port "$PORT"
+    health: /up
+    portal:
+      title: Brimstone
+  css:
+    command: bin/rails "tailwindcss:watch[always]"

@@ -64,4 +64,7 @@ Rails.application.configure do
 
   # Raise error when a before_action's only/except options reference missing actions.
   config.action_controller.raise_on_missing_callback_actions = true
+
+  # Allow the public hostname of an Amp orb portal, which Amp passes in PUBLIC_URL.
+  config.hosts << URI(ENV["PUBLIC_URL"]).host if ENV["PUBLIC_URL"]
 end

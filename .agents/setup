@@ -1,0 +1,54 @@
+#!/usr/bin/env bash
+# Prepares a fresh Amp orb: Ruby from .ruby-version, gems, databases, and Tailwind CSS.
+# Safe to rerun; a warm run only checks what is already installed.
+set -euo pipefail
+
+cd "$(dirname "${BASH_SOURCE[0]}")/.."
+
+step() {
+  local start=$SECONDS
+  echo "==> $1"
+  shift
+  "$@"
+  echo "    done in $((SECONDS - start))s"
+}
+
+mise_bin="$HOME/.local/bin/mise"
+shims="$HOME/.local/share/mise/shims"
+
+install_mise() {
+  if [ ! -x "$mise_bin" ]; then
+    curl -fsSL --compressed https://mise.run | MISE_QUIET=1 sh
+  fi
+}
+
+install_ruby() {
+  local version
+  version="$(sed 's/^ruby-//' .ruby-version)"
+  # mise downloads a precompiled Ruby, so this takes seconds instead of a compile.
+  "$mise_bin" use --global --yes "ruby@$version"
+}
+
+persist_path() {
+  local line="export PATH=\"$shims:\$PATH\""
+  local file
+  for file in "$HOME/.bash_profile" "$HOME/.bashrc"; do
+    grep -Fqx "$line" "$file" 2>/dev/null || echo "$line" >>"$file"
+  done
+}
+
+install_gems() {
+  local bundler_version
+  bundler_version="$(awk '/^BUNDLED WITH/ { getline; print $1 }' Gemfile.lock)"
+  gem install bundler --version "$bundler_version" --conservative --no-document
+  "$mise_bin" reshim
+  bundle check >/dev/null || bundle install --jobs "$(nproc)"
+}
+
+step "Installing mise" install_mise
+step "Installing Ruby" install_ruby
+export PATH="$shims:$PATH"
+step "Adding Ruby to PATH" persist_path
+step "Installing gems" install_gems
+step "Preparing databases" bin/rails db:prepare
+step "Building Tailwind CSS" bin/rails tailwindcss:build

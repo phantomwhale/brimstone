@@ -51,3 +51,7 @@ playwright.output
 
 # Session notes (local development notes)
 session-*.md
+
+# Amp orb portal state and scratch files
+/.amp/portals/
+/.amp/in/
