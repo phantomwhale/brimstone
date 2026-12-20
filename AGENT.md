@@ -2,9 +2,9 @@
 
 ## Commands
 - **Start dev server**: `bin/dev` (runs Rails + Tailwind watcher) or `bin/rails server` (Rails only)
-- **Run tests**: `bin/rails test` (or `bin/rails t`)
-- **Run single test**: `bin/rails test test/controllers/heroes_controller_test.rb`
-- **Run system tests**: `bin/rails test:system`
+- **Run tests**: `bundle exec rspec`
+- **Run single test**: `bundle exec rspec spec/requests/heroes_spec.rb`
+- **Run system tests**: `bundle exec rspec spec/system` (Cuprite, needs Chrome on PATH)
 - **Database operations**: `bin/rails db:migrate`, `bin/rails db:seed`, `bin/rails db:prepare`
 - **Generate code**: `bin/rails generate controller Heroes` or `bin/rails g model Hero`
 - **Console**: `bin/rails console` (or `bin/rails c`)
@@ -27,8 +27,8 @@
 - **Ruby**: Follow Rails conventions, snake_case for variables/methods, CamelCase for classes
 - **Controllers**: Use before_action filters, strong parameters, respond_to blocks for JSON/HTML
 - **Models**: Inherit from ApplicationRecord, use Rails callbacks and validations
-- **Testing**: Use Rails test framework with fixtures, parallelize tests, inherit from ActionDispatch::IntegrationTest
-- **File organization**: Standard Rails directory structure (app/models, app/controllers, app/views, test/)
+- **Testing**: RSpec with FactoryBot; model, request, and system specs under spec/
+- **File organization**: Standard Rails directory structure (app/models, app/controllers, app/views, spec/)
 - **Configuration**: Use YAML files for data (hero_classes.yml), Rails initializers for app config
 
 ## Frontend Practices (Rails 8 Modern Stack)
