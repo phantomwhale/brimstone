@@ -379,13 +379,17 @@ RSpec.describe Hero, type: :model do
     end
   end
 
-  describe '#initialize_dup' do
-    let(:original) { create(:hero, health: 10) }
+  describe '#dup' do
+    let(:original) { create(:hero, name: 'Original', health: 10, sanity: 7) }
 
-    it 'raises NoMethodError because max_hit_points is not defined' do
-      # NOTE: The initialize_dup method references max_hit_points which doesn't exist
-      # This test documents the current (buggy) behavior
-      expect { original.dup }.to raise_error(NoMethodError, /max_hit_points/)
+    it 'copies the hero as a new record that saves independently' do
+      copy = original.dup
+      copy.name = 'Copy'
+      copy.save!
+
+      expect(copy).to have_attributes(health: 10, sanity: 7, hero_class: original.hero_class)
+      expect(copy.id).not_to eq(original.id)
+      expect(original.reload.name).to eq('Original')
     end
   end
 

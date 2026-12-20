@@ -22,11 +22,6 @@ class Hero < ApplicationRecord
   
   after_initialize :set_default_sidebag
   
-  def initialize_dup(prototype)
-    self.health = prototype.max_hit_points
-    super
-  end
-  
   # Returns array of token names in the sidebag
   def sidebag_tokens
     sidebag_contents || []
