@@ -49,6 +49,6 @@ RSpec.configure do |config|
 
   # Configure Capybara for system tests
   config.before(:each, type: :system) do
-    driven_by(:selenium_chrome_headless)
+    driven_by(:cuprite)
   end
 end

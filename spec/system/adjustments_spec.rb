@@ -2,7 +2,7 @@ require 'rails_helper'
 
 RSpec.describe "Adjustments", type: :system do
   before do
-    driven_by(:selenium_chrome_headless)
+    driven_by(:cuprite)
   end
 
   let!(:hero) { create(:hero, name: "Adjustment Test Hero", strength: 3, agility: 4) }

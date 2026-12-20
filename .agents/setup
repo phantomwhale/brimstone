@@ -45,6 +45,19 @@ install_gems() {
   bundle check >/dev/null || bundle install --jobs "$(nproc)"
 }
 
+# System specs use Cuprite, which looks for Chrome on PATH. Orbs ship Chrome for
+# Testing with agent-browser but not on PATH, so link the newest one in.
+link_chrome() {
+  local chrome
+  chrome="$(ls -d "$HOME"/.agent-browser/browsers/chrome-*/chrome 2>/dev/null | sort -V | tail -n 1)"
+  if [ -n "$chrome" ]; then
+    mkdir -p "$HOME/.local/bin"
+    ln -sf "$chrome" "$HOME/.local/bin/google-chrome"
+  else
+    echo "    no agent-browser Chrome found; system specs need Chrome on PATH"
+  fi
+}
+
 step "Installing mise" install_mise
 step "Installing Ruby" install_ruby
 export PATH="$shims:$PATH"
@@ -52,3 +65,4 @@ step "Adding Ruby to PATH" persist_path
 step "Installing gems" install_gems
 step "Preparing databases" bin/rails db:prepare
 step "Building Tailwind CSS" bin/rails tailwindcss:build
+step "Linking Chrome for system specs" link_chrome

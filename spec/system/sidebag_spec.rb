@@ -2,7 +2,7 @@ require 'rails_helper'
 
 RSpec.describe "Sidebag", type: :system do
   before do
-    driven_by(:selenium_chrome_headless)
+    driven_by(:cuprite)
   end
 
   let!(:hero) { create(:hero, name: "Sidebag Test Hero", sidebag_capacity: 5, sidebag_contents: []) }

@@ -57,7 +57,7 @@ end
 
 group :test do
   gem "capybara"
-  gem "selenium-webdriver"
+  gem "cuprite"
   gem "rspec-rails", "~> 8.1"
   gem "factory_bot_rails"
   gem "shoulda-matchers", "~> 8.0"

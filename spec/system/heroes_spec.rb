@@ -2,7 +2,7 @@ require 'rails_helper'
 
 RSpec.describe "Heroes", type: :system do
   before do
-    driven_by(:selenium_chrome_headless)
+    driven_by(:cuprite)
   end
 
   describe "viewing the heroes index" do
@@ -27,21 +27,25 @@ RSpec.describe "Heroes", type: :system do
       visit new_hero_path
 
       fill_in "Name", with: "New Test Hero"
-      
+      select "Assassin", from: "Hero Class"
+      find("[data-hero-creation-target='femaleOption']").click
+
       click_button "Create Hero"
 
       expect(page).to have_content("Hero was successfully created")
       expect(page).to have_content("New Test Hero")
+      expect(Hero.last).to have_attributes(hero_class: "assassin", gender: "female", portrait: "assassin_female")
     end
 
-    it "shows validation errors for invalid data" do
+    it "keeps Create Hero disabled until a portrait is chosen" do
       visit new_hero_path
-      
-      # Don't fill in name, try to create
-      click_button "Create Hero"
+      expect(page).to have_button("Create Hero", disabled: true)
 
-      # Hero should still be created (no validation on name in the model)
-      expect(Hero.count).to be >= 0
+      select "Assassin", from: "Hero Class"
+      expect(page).to have_button("Create Hero", disabled: true)
+
+      find("[data-hero-creation-target='maleOption']").click
+      expect(page).to have_button("Create Hero", disabled: false)
     end
   end
 
