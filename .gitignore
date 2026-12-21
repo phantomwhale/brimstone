@@ -55,3 +55,9 @@ session-*.md
 # Amp orb portal state and scratch files
 /.amp/portals/
 /.amp/in/
+
+# Rulebooks, tokens and Tabletop Simulator files: copyrighted and large.
+/reference/
+
+# Scraper debug screenshots can show the logged-in account.
+/scripts/screenshots/
